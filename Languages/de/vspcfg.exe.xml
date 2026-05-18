@@ -115,6 +115,7 @@
   <Message key="IgnoreTxClear" value="Virtuelle serielle Geräte ignorieren serielle Bereinigungsanforderungen mit TXCLEAR-Flag. Dies verhindert unerwünschtes Verhalten, wenn die Anforderung fälschlicherweise von der Anwendung gesendet wird, während sich noch Daten in der Sendewarteschlange befinden." revision="0" />
   <Message key="ForceSyncWrites" value="Stellt sicher, dass alle Schreibanforderungen synchron ausgeführt werden. Dies behebt Probleme bei älteren Anwendungen und Bibliotheken, die asynchrone Schreibanforderungen ausgeben, aber nie auf deren Abschluss warten, da sie davon ausgehen, dass diese immer synchron ausgeführt werden. Insbesondere die Implementierung der seriellen Schnittstelle in der VB6-Laufzeitbibliothek weist ein solches fehlerhaftes Verhalten auf." revision="0" />
   <Message key="CompatibilityGlobalNote" value="Die in diesem Fenster konfigurierten Optionen gelten für alle künftigen virtuellen seriellen Schnittstellen und können bei der Erstellung eines bestimmten Ports überschrieben werden." revision="0" />
+  <Message key="CompatibilityEdit" value="Die Kompatibilitätsoptionen können für ein bereits vorhandenes Gerät nicht geändert werden." revision="0" />
   <Message key="All" value="Alle" revision="0" />
   <Message key="Firewall rule" value="HHD Software Virtual Serial Port TCP {address}:{port}" revision="0" />
   <Message key="Firewall rule description" value="HHD Software Virtual Serial Port hört auf TCP {address}:{port}" revision="0" />

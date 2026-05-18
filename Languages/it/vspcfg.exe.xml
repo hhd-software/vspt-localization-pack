@@ -115,6 +115,7 @@
   <Message key="IgnoreTxClear" value="I dispositivi seriali virtuali ignorano le richieste di spurgo seriale con il flag TXCLEAR. Ciò impedisce un comportamento indesiderato se la richiesta viene erroneamente inviata dall'applicazione mentre ci sono ancora dati nella coda di trasmissione." revision="0" />
   <Message key="ForceSyncWrites" value="Garantisce che tutte le richieste di scrittura vengano completate in modo sincrono. Ciò risolve il problema delle applicazioni e delle librerie legacy difettose che inviano richieste di scrittura asincrone senza mai attendere il loro completamento, partendo dal presupposto che queste vengano sempre completate in modo sincrono. In particolare, l'implementazione della porta seriale nella libreria di runtime di VB6 presenta questo comportamento errato." revision="0" />
   <Message key="CompatibilityGlobalNote" value="Le opzioni configurate in questa finestra si applicheranno a tutte le future porte seriali virtuali e possono essere modificate per una porta specifica al momento della sua creazione." revision="0" />
+  <Message key="CompatibilityEdit" value="Non è possibile modificare le opzioni di compatibilità per un dispositivo già esistente." revision="0" />
   <Message key="All" value="Tutti" revision="0" />
   <Message key="Firewall rule" value="HHD Software Virtual Serial Port TCP {address}:{port}" revision="0" />
   <Message key="Firewall rule description" value="HHD Software Virtual Serial Port in ascolto su TCP {address}:{port}" revision="0" />

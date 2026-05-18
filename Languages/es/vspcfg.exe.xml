@@ -115,6 +115,7 @@
   <Message key="IgnoreTxClear" value="Los dispositivos serie virtuales ignorarán las peticiones de purga serie con la bandera TXCLEAR. Esto evita comportamientos no deseados si la solicitud es enviada erróneamente por la aplicación mientras todavía hay datos en la cola de transmisión." revision="0" />
   <Message key="ForceSyncWrites" value="Garantiza que todas las solicitudes de escritura se completen de forma sincrónica. Esto soluciona el problema de las aplicaciones y bibliotecas heredadas defectuosas que envían solicitudes de escritura asincrónicas pero nunca esperan a que se completen, dando por sentado que siempre se completan de forma sincrónica. Cabe destacar que la implementación del puerto serie en la biblioteca de tiempo de ejecución de VB6 presenta este comportamiento erróneo." revision="0" />
   <Message key="CompatibilityGlobalNote" value="Las opciones configuradas en esta ventana afectarán a todos los puertos serie virtuales futuros y pueden anularse para un puerto concreto en el momento de su creación." revision="0" />
+  <Message key="CompatibilityEdit" value="Las opciones de compatibilidad no se pueden modificar en un dispositivo ya existente." revision="0" />
   <Message key="All" value="Todos" revision="0" />
   <Message key="Firewall rule" value="HHD Software Virtual Serial Port TCP {address}:{port}" revision="0" />
   <Message key="Firewall rule description" value="HHD Software Virtual Serial Port escuchando en TCP {address}:{port}" revision="0" />
