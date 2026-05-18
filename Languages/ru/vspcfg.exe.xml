@@ -113,6 +113,8 @@
   <Message key="RemoteHostCue" value="192.168.0.1 или example.com" revision="0" />
   <Message key="IgnoreInvalidSpecialChars" value="Устройства виртуального последовательного порта будут игнорировать недействительные запросы, в которых указаны одинаковые символы XON и XOFF.\n\nПо умолчанию попытка установить XON = XOFF приводит к ошибке (согласно спецификации), и это может помешать устаревшим приложениям успешно открывать виртуальные порты." revision="0" />
   <Message key="IgnoreTxClear" value="Виртуальные последовательные устройства будут игнорировать запросы на очистку последовательного интерфейса с флагом TXCLEAR. Это предотвращает нежелательное поведение, если запрос будет ошибочно отправлен приложением, когда в очереди на передачу ещё есть данные." revision="0" />
+  <Message key="ForceSyncWrites" value="Обеспечивает синхронное выполнение всех запросов на запись. Это позволяет исправить некорректную работу устаревших приложений и библиотек, которые отправляют асинхронные запросы на запись, но никогда не дожидаются их завершения, полагая, что они всегда выполняются синхронно. В частности, подобное некорректное поведение наблюдается в реализации последовательного порта в библиотеке выполнения VB6." revision="0" />
+  <Message key="CompatibilityGlobalNote" value="Параметры, настроенные в этом окне, будут применяться ко всем будущим виртуальным последовательным портам, их настройки можно переопределить для конкретного порта при его создании." revision="0" />
   <Message key="All" value="Все" revision="0" />
   <Message key="Firewall rule" value="HHD Software Virtual Serial Port TCP {address}:{port}" revision="0" />
   <Message key="Firewall rule description" value="HHD Software Virtual Serial Port, слушающий на TCP {address}:{port}" revision="0" />
@@ -240,7 +242,9 @@
   <Message key="Extend your upgrade plan" value="Продлить план обновлений" revision="0" />
   <Message key="Some extended features or Virtual Serial Port Tools are trial and will expire soon." value="Некоторые расширенные возможности Virtual Serial Port Tools являются пробными и скоро закончатся." revision="0" />
   <Message key="You may continue with limited functionality or upgrade to the extended version. Purchasing extended functionality will remove this screen." value="Вы можете продолжить работу с ограниченной функциональностью или перейти на расширенную версию. Приобретение расширенной функциональности уберёт это окно." revision="0" />
+  <Message key="Device Compatibility" value="Совместимость устройства" revision="0" />
   <Message key="Compatibility Options" value="Параметры совместимости" revision="0" />
+  <Message key="Default Compatibility Options" value="Параметры &amp;совместимости по умолчанию" revision="0" />
   <Message key="Ignore invalid special characters" value="Игнорировать недопустимые специальные символы" revision="0" />
   <Message key="Ignore transmit queue clear purge requests" value="Игнорирование запросов на очистку выходного буфера" revision="0" />
   <Message key="ScriptValidationError" value="Проверка скрипта не удалась со следующими ошибками:\n\n{errors}" revision="0" />
@@ -251,7 +255,7 @@
   <Message key="Error editing device" value="Операция модификации устройства завершилась со следующей ошибкой:\r\n\n {text} ({code})" revision="0" />
   <Message key="New" value="Новинка" revision="0" />
   <Message key="Device name" value="Имя устройства" revision="0" />
-  <Message key="DeviceNameTemplate" value="По умолчанию ({default name})" revision="0" />
+  <Message key="DeviceNameTemplate" value="{default name}{is legacy?} (Legacy){?is legacy}" revision="1" />
   <Message key="DeviceNameTooLongError" value="Имя устройства должно содержать не более {max} символов." revision="0" />
   <Message key="DeleteRebootPending" value="Устройство было отмечено для удаления, но для завершения процедуры требуется перезагрузить систему. Чтобы избежать необходимости перезагружать компьютер при удалении виртуальных последовательных портов, пожалуйста, убедитесь, что удаляемое устройство не используется другими приложениями или [[[bоткрытыми]]] виртуальными портами.\n\nХотите перезагрузить компьютер прямо сейчас, чтобы завершить удаление устройства?\n\n[[[iЕсли вы нажмете «Нет», виртуальные последовательные порты могут работать некорректно до тех пор, пока система не будет перезагружена.]]]" revision="0" />
   <Message key="ErrorDeletingDevice" value="Ошибка удаления устройства: {error} ({code})" revision="0" />
@@ -320,8 +324,8 @@
     <Item value="Обновить список устройств" revision="0" />
   </Enumeration>
   <Enumeration key="ViewOptions">
-    <Item value="Параметры совместимости…" revision="0" />
-    <Item value="Настройка параметров совместимости " revision="0" />
+    <Item value="Параметры &amp;совместимости по умолчанию…" revision="1" />
+    <Item value="Настройка параметров совместимости VSPT по умолчанию" revision="1" />
   </Enumeration>
   <Enumeration key="HelpView">
     <Item value="&amp;Посмотреть справку…" revision="0" />

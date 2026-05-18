@@ -113,6 +113,8 @@
   <Message key="RemoteHostCue" value="192.168.0.1 ou example.com" revision="0" />
   <Message key="IgnoreInvalidSpecialChars" value="Les dispositifs de port série virtuels ignorent les demandes non valides qui spécifient les mêmes caractères XON et XOFF.\n\nPar défaut, une tentative de définir XON = XOFF entraîne une erreur (conformément à la spécification), ce qui peut empêcher les applications existantes d'ouvrir avec succès des ports virtuels." revision="0" />
   <Message key="IgnoreTxClear" value="Les périphériques série virtuels ignorent les demandes de purge série avec l'indicateur TXCLEAR. Cela permet d'éviter un comportement indésirable si la demande est envoyée par erreur par l'application alors qu'il y a encore des données dans la file d'attente de transmission." revision="0" />
+  <Message key="ForceSyncWrites" value="Garantit que toutes les requêtes d'écriture s'exécutent de manière synchrone. Cela permet de corriger les applications et bibliothèques héritées défectueuses qui émettent des requêtes d'écriture asynchrones sans jamais attendre leur achèvement, en partant du principe qu'elles s'exécutent toujours de manière synchrone. Il convient de noter que l'implémentation du port série dans la bibliothèque d'exécution VB6 présente ce type de comportement erroné." revision="0" />
+  <Message key="CompatibilityGlobalNote" value="Les options configurées dans cette fenêtre s'appliqueront à tous les futurs ports série virtuels et peuvent être modifiées pour un port spécifique lors de sa création." revision="0" />
   <Message key="All" value="Tous" revision="0" />
   <Message key="Firewall rule" value="HHD Software Virtual Serial Port TCP {address}:{port}" revision="0" />
   <Message key="Firewall rule description" value="HHD Software Virtual Serial Port écoutant sur TCP {address}:{port}" revision="0" />
@@ -240,7 +242,9 @@
   <Message key="Extend your upgrade plan" value="Prolongez votre plan de mise à niveau" revision="0" />
   <Message key="Some extended features or Virtual Serial Port Tools are trial and will expire soon." value="Certaines fonctionnalités étendues de Virtual Serial Port Tools sont à l'essai et expireront bientôt." revision="0" />
   <Message key="You may continue with limited functionality or upgrade to the extended version. Purchasing extended functionality will remove this screen." value="Vous pouvez continuer à utiliser les fonctionnalités limitées ou passer à la version étendue. L'achat de la version étendue supprimera cet écran." revision="0" />
+  <Message key="Device Compatibility" value="Compatibilité de l'appareil" revision="0" />
   <Message key="Compatibility Options" value="Options de compatibilité" revision="0" />
+  <Message key="Default Compatibility Options" value="Options de compatibilité par défaut" revision="0" />
   <Message key="Ignore invalid special characters" value="Ignorer les caractères spéciaux non valides" revision="0" />
   <Message key="Ignore transmit queue clear purge requests" value="Ignorer les demandes d'effacement du tampon de sortie" revision="0" />
   <Message key="ScriptValidationError" value="La validation du script a échoué avec les erreurs suivantes :\n\n{errors}" revision="0" />
@@ -251,7 +255,7 @@
   <Message key="Error editing device" value="L'opération de modification du dispositif a échoué avec l'erreur suivante :\r\n\n {text} ({code})" revision="0" />
   <Message key="New" value="Nouveau" revision="0" />
   <Message key="Device name" value="Nom de l'appareil" revision="0" />
-  <Message key="DeviceNameTemplate" value="Par défaut ({default name})" revision="0" />
+  <Message key="DeviceNameTemplate" value="{default name}{is legacy?} (Legacy){?is legacy}" revision="1" />
   <Message key="DeviceNameTooLongError" value="Le nom de l'appareil ne doit pas dépasser {max} caractères." revision="0" />
   <Message key="DeleteRebootPending" value="Le périphérique a été marqué pour la suppression, mais un redémarrage du système est nécessaire pour terminer le processus. Pour éviter de devoir redémarrer votre ordinateur lors de la suppression des ports série virtuels, veuillez vous assurer que les périphériques que vous supprimez ne sont pas utilisés par d'autres applications ou d'autres ports série virtuels [[[bouverts]]].\n\nSouhaitez-vous redémarrer votre ordinateur maintenant pour terminer la suppression du dispositif ?\n\n[[[iSi vous cliquez sur &quot;Non&quot;, les ports série virtuels risquent de ne pas fonctionner correctement jusqu'à ce que le système soit redémarré.]]]" revision="0" />
   <Message key="ErrorDeletingDevice" value="Erreur lors de la suppression du dispositif : {error} ({code})" revision="0" />
@@ -320,8 +324,8 @@
     <Item value="Actualiser la liste des appareils" revision="0" />
   </Enumeration>
   <Enumeration key="ViewOptions">
-    <Item value="Options de &amp;compatibilité…" revision="0" />
-    <Item value="Configurer les options de compatibilité" revision="0" />
+    <Item value="Options de &amp;compatibilité par défaut…" revision="1" />
+    <Item value="Configurer les options de compatibilité par défaut de VSPT" revision="1" />
   </Enumeration>
   <Enumeration key="HelpView">
     <Item value="&amp;Afficher l'aide…" revision="0" />

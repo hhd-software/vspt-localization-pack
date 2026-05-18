@@ -113,6 +113,8 @@
   <Message key="RemoteHostCue" value="192.168.0.1 ou example.com" revision="0" />
   <Message key="IgnoreInvalidSpecialChars" value="Os dispositivos de porta série virtual ignoram os pedidos inválidos que especificam os mesmos caracteres XON e XOFF.\n\nPor defeito, uma tentativa de definir XON = XOFF resulta em erro (de acordo com a especificação), o que pode impedir as aplicações antigas de abrirem portas virtuais com êxito." revision="0" />
   <Message key="IgnoreTxClear" value="Os dispositivos de série virtuais ignorarão os pedidos de purga de série com o sinalizador TXCLEAR. Isto evita um comportamento indesejado se o pedido for erradamente enviado pela aplicação enquanto ainda existirem dados na fila de transmissão." revision="0" />
+  <Message key="ForceSyncWrites" value="Assegura que todos os pedidos de gravação sejam concluídos de forma síncrona. Isto corrige aplicações e bibliotecas antigas com falhas que emitem pedidos de gravação assíncronos, mas nunca aguardam a sua conclusão, partindo do princípio de que estes são sempre concluídos de forma síncrona. É de salientar que a implementação da porta série na biblioteca de tempo de execução do VB6 apresenta esse comportamento errado." revision="0" />
+  <Message key="CompatibilityGlobalNote" value="As opções configuradas nesta janela afetarão todas as futuras portas seriais virtuais e podem ser substituídas para uma porta específica no momento da sua criação." revision="0" />
   <Message key="All" value="Todos" revision="0" />
   <Message key="Firewall rule" value="HHD Software Virtual Serial Port TCP {address}:{port}" revision="0" />
   <Message key="Firewall rule description" value="HHD Software Virtual Serial Portl à escuta em TCP {address}:{port}" revision="0" />
@@ -240,7 +242,9 @@
   <Message key="Extend your upgrade plan" value="Prolongar o seu plano de atualização" revision="0" />
   <Message key="Some extended features or Virtual Serial Port Tools are trial and will expire soon." value="Algumas funcionalidades alargadas do Virtual Serial Port Tools estão a ser testadas e expirarão em breve." revision="0" />
   <Message key="You may continue with limited functionality or upgrade to the extended version. Purchasing extended functionality will remove this screen." value="Pode continuar com a funcionalidade limitada ou atualizar para a versão alargada. A aquisição da funcionalidade alargada eliminará este ecrã." revision="0" />
+  <Message key="Device Compatibility" value="Compatibilidade do dispositivo" revision="0" />
   <Message key="Compatibility Options" value="Opções de compatibilidade" revision="0" />
+  <Message key="Default Compatibility Options" value="Opções de compatibilidade predefinidas" revision="0" />
   <Message key="Ignore invalid special characters" value="Ignorar caracteres especiais inválidos" revision="0" />
   <Message key="Ignore transmit queue clear purge requests" value="Ignorar os pedidos de limpeza da memória intermédia de saída" revision="0" />
   <Message key="ScriptValidationError" value="A validação do guião falhou com o(s) seguinte(s) erro(s):\n\n{errors}" revision="0" />
@@ -251,7 +255,7 @@
   <Message key="Error editing device" value="A operação de modificação do dispositivo falhou com o seguinte erro:\r\n\n {text} ({code})" revision="0" />
   <Message key="New" value="Novo" revision="0" />
   <Message key="Device name" value="Nome do dispositivo" revision="0" />
-  <Message key="DeviceNameTemplate" value="Predefinita ({default name})" revision="0" />
+  <Message key="DeviceNameTemplate" value="{default name}{is legacy?} (Legacy){?is legacy}" revision="1" />
   <Message key="DeviceNameTooLongError" value="O nome do dispositivo não pode ter mais de {max} caracteres." revision="0" />
   <Message key="DeleteRebootPending" value="O dispositivo foi marcado para exclusão, porém é necessário reiniciar o sistema para finalizar o processo. Para eliminar a necessidade de reiniciar o computador ao excluir portas seriais virtuais, assegure-se de que os dispositivos que você exclui não estão sendo usados por outras aplicações nem por outras portas seriais virtuais [[[babertas]]].\n\nDeseja reiniciar o seu computador agora para concluir a exclusão do dispositivo?\n\n[[[iSe você clicar em “Não”, os portas seriais virtuais podem não operar corretamente até que o sistema seja reiniciado.]]]" revision="0" />
   <Message key="ErrorDeletingDevice" value="Erro ao apagar o dispositivo: {error} ({code})" revision="0" />
@@ -320,8 +324,8 @@
     <Item value="Atualizar a lista de dispositivos" revision="0" />
   </Enumeration>
   <Enumeration key="ViewOptions">
-    <Item value="Opções de &amp;compatibilidade…" revision="0" />
-    <Item value="Configurar opções de compatibilidade" revision="0" />
+    <Item value="Opções de &amp;compatibilidade predefinidas…" revision="1" />
+    <Item value="Configurar as opções de compatibilidade predefinidas do VSPT" revision="1" />
   </Enumeration>
   <Enumeration key="HelpView">
     <Item value="&amp;Ver Ajuda…" revision="0" />
