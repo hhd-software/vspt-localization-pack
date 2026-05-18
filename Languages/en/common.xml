@@ -9,6 +9,7 @@
 	<Message key="Ignore" description="Button: Ignore"/>
 	<Message key="Help" description="Button: Help"/>
 	<Message key="Create" description="Button: Create" />
+	<Message key="Update" description="Button: Update" />
 	<Message key="Options" description="Button: Options" value="Options…" />
 	<Message key="Delete" description="Button: Delete" />
 	<Message key="Add" description="Button: Add" />
@@ -46,7 +47,7 @@
 	<Message key="Apply" description="Button: Apply"/>
 
 	<!-- About -->
-<Message key="AboutText" value="[[[b[[[s:120:{name}]]]]]]\nVersion {major}.{minor}.{revision}.{build}\n\n{license}\n\nCopyright ©2018 - 2025 HHD Software Ltd.\nAll rights reserved.\n[[[hhttps://hhdsoftware.com]]]" description="About" revision="2">
+<Message key="AboutText" value="[[[b[[[s:120:{name}]]]]]]\nVersion {major}.{minor}.{revision}.{build}\n\n{license}\n\nCopyright ©2018 - 2026 HHD Software Ltd.\nAll rights reserved.\n[[[hhttps://hhdsoftware.com]]]" description="About" revision="3">
 	<Param name="name"/>
 	<Param name="major"/>
 	<Param name="minor" format="w2arf0"/>
