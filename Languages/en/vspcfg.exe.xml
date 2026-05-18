@@ -561,6 +561,7 @@
 	<Message key="ForceSyncWrites" description="Force synchronous writes" value="Ensures that all write requests complete synchronously. This fixes broken legacy applications and libraries that issue asynchronous write requests but never wait for their completion, assuming they always complete synchronously. Notably, serial port implementation in VB6 runtime library has such erroneous behavior."/>
 
 	<Message key="CompatibilityGlobalNote" description="Compatibility Options global note" value="Options configured in this window will affect all future virtual serial ports and can be overridden for a specific port when it is created."/>
+	<Message key="CompatibilityEdit" description="Compatibility Options editing note" value="Compatibility options cannot be changed for an existing device."/>
 			
 	<Enumeration key="TcpProtocols" description="Supported TCP port protocols">
 		<Item text="RFC2217" />
