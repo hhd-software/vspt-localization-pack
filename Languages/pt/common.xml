@@ -6,10 +6,10 @@
   <Message key="No" value="Não" revision="0" />
   <Message key="Retry" value="Repetir" revision="0" />
   <Message key="Abort" value="Abortar" revision="0" />
-  <Message key="Ignore" value="Ignorar " revision="0" />
+  <Message key="Ignore" value="Ignorar" revision="0" />
   <Message key="Help" value="Ajuda" revision="0" />
   <Message key="Create" value="Criar" revision="0" />
-  <Message key="Update" value="Atualização" revision="0" />
+  <Message key="Update" value="Atualizar" revision="0" />
   <Message key="Options" value="Opções…" revision="0" />
   <Message key="Delete" value="Eliminar" revision="0" />
   <Message key="Add" value="Adicionar" revision="0" />
@@ -20,7 +20,7 @@
   <Message key="Flow control" value="Controlo do fluxo" revision="0" />
   <Message key="PParity" value="Paridade" revision="0" />
   <Message key="Do not display this message anymore" value="Não mostrar mais esta mensagem" revision="0" />
-  <Message key="Install" value="Instalar&amp;" revision="0" />
+  <Message key="Install" value="&amp;Instalar" revision="0" />
   <Message key="Start" value="&amp;Iniciar" revision="0" />
   <Message key="Error" value="Erro de operação" revision="0" />
   <Message key="OperationError" value="Erro {message} ({code})" revision="0" />
@@ -34,7 +34,7 @@
   <Message key="Free license" value="Licença gratuita" revision="0" />
   <Message key="Trial License" value="Licença de avaliação. {days} dias restantes." revision="0" />
   <Message key="There was an error installing a license file." value="Ocorreu um erro ao instalar um ficheiro de licença. O ficheiro pode estar corrompido ou expirado. Verifique a licença do produto e o plano de atualização, inicie sessão na sua conta e transfira um novo ficheiro de licença." revision="0" />
-  <Message key="Invalid buffer size specified" value="Tamanho de memória intermédia inválido especificado. Tamanho da memória intermédia suportado: 4KB .. 10MB." revision="0" />
+  <Message key="Invalid buffer size specified" value="Tamanho do buffer inválido especificado. Tamanho do buffer suportado: 4KB .. 10MB." revision="0" />
   <Message key="Buffer size hint" value="Tamanho opcional do buffer TCP, em bytes" revision="0" />
   <Message key="TCP buffer size" value="Tamanho do buffer TCP" revision="0" />
   <Message key="LangChanged" value="É necessário reiniciar o {name} para aplicar a alteração de idioma. Deseja reiniciar agora?" revision="0" />

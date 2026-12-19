@@ -2,12 +2,12 @@
 <Language xmlns="http://www.hhdsoftware.com/schemas/langset/1.0.xsd">
   <Message key="Remote Serial Ports Server Security" value="Sécurité pour le Remote Serial Ports Server" revision="0" />
   <Message key="Connect to server" value="Connexion au serveur" revision="0" />
-  <Message key="UpgradeNotice" value="La version {major}.{minor}.{revision}.{build} du Serveur de Ports Série à Distance est disponible. Voulez-vous mettre à jour maintenant ?" revision="0" />
-  <Message key="HHD Software Remote Ports Server Control" value="Contrôle du Serveur de Ports à Distance" revision="0" />
+  <Message key="UpgradeNotice" value="La version {major}.{minor}.{revision}.{build} du Remote Serial Ports Server est disponible. Voulez-vous mettre à jour maintenant ?" revision="0" />
+  <Message key="HHD Software Remote Ports Server Control" value="Contrôle du HHD Software Remote Ports Server" revision="0" />
   <Message key="Settings" value="Paramètres" revision="0" />
   <Message key="Share all ports" value="Partager tous les ports" revision="0" />
   <Message key="Share the following ports:" value="Partager les ports suivants :" revision="0" />
   <Message key="Enable auto-discovery" value="Activer la découverte automatique" revision="0" />
   <Message key="Security..." value="Sécurité…" revision="0" />
-  <Message key="About Remote Serial Ports Server" value="A propos de Remote Serial Ports Server" revision="0" />
+  <Message key="About Remote Serial Ports Server" value="À propos de Remote Serial Ports Server" revision="0" />
 </Language>

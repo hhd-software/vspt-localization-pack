@@ -12,7 +12,7 @@
   <Message key="Share New Port" value="Neuen Port teilen" revision="0" />
   <Message key="Confirm creation of time-limited shared ports." value="Bestätigen Sie die Erstellung von zeitlich begrenzten geteilten Ports." revision="0" />
   <Message key="FreeNotice" value="Mit der kostenlosen Version geteilte Ports funktionieren nur für 30 Minuten, nachdem sie verbunden wurden. Nach dieser Zeit muss die Verbindung neu aufgebaut werden." revision="0" />
-  <Message key="Try extended functionality" value="Erweiterte Funktionalität ausprobieren" revision="0" />
+  <Message key="Try extended functionality" value="Erweiterte Funktion testen" revision="0" />
   <Message key="Share Port" value="Teilen des Ports" revision="0" />
   <Message key="Local serial port" value="Lokaler serieller Port" revision="0" />
   <Message key="TCP Port" value="TCP-Port" revision="0" />
@@ -23,7 +23,7 @@
   <Message key="About" value="&amp;Info" revision="0" />
   <Message key="Shared serial ports" value="Gemeinsam genutzte serielle Ports" revision="0" />
   <Message key="Install License..." value="Lizenz installieren…" revision="0" />
-  <Message key="Specify default port parameters" value="Festlegen der Standard-Anschlussparameter" revision="0" />
+  <Message key="Specify default port parameters" value="Festlegen der Standard-Portparameter" revision="0" />
   <Message key="About TCP/IP Serial Ports Server" value="Info über TCP/IP Serial Ports Server" revision="0" />
   <Enumeration key="FlowControl">
     <Item value="Keine" revision="0" />
@@ -31,10 +31,10 @@
     <Item value="Hardware" revision="0" />
   </Enumeration>
   <Enumeration key="Parity">
-    <Item />
-    <Item />
-    <Item />
-    <Item />
-    <Item />
+    <Item value="Keine" revision="0" />
+    <Item value="Ungerade" revision="0" />
+    <Item value="Gerade" revision="0" />
+    <Item value="Mark" revision="0" />
+    <Item value="Space" revision="0" />
   </Enumeration>
 </Language>

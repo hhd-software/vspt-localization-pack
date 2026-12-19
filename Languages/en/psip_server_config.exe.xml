@@ -38,7 +38,7 @@
 	<Message key="Share New Port" description="Window title: Share New Port" />
 	<Message key="Confirm creation of time-limited shared ports." description="Checkbox: Confirm creation of time-limited shared ports." />
 	<Message key="FreeNotice" value="Ports shared with free version will only work for 30 minutes after being connected to. After that time, a connection must be re-established." description="Ports shared with free version will only work for 30 minutes after being connected to. After that time, a connection must be re-established." />
-	<Message key="Try extended functionality" description="Button: Try extended functionality" />
+	<Message key="Try extended functionality" description="Button: Try extended functionality. Keep it short: the button has limited horizontal space in the UI." />
 
 	<!-- New Port Dialog -->
 	<Message key="Share Port" description="Window title: Share Port"/>

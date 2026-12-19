@@ -4,18 +4,18 @@
   <Message key="Remote port is already connected." value="Le port distant est déjà connecté." revision="0" />
   <Message key="CredentialsInvalid" value="Les informations d'identification fournies ne sont pas valides : {message} ({code})\n\nVoulez-vous toujours les utiliser ?" revision="0" />
   <Message key="ErrorConnectingServer" value="Erreur {code} lors de la connexion au serveur {name}: {message}" revision="0" />
-  <Message key="ErrorCreatingDevice" value="Erreur lors de la création du dispositif : {message} ({code})" revision="0" />
+  <Message key="ErrorCreatingDevice" value="Erreur lors de la création du périphérique : {message} ({code})" revision="0" />
   <Message key="open.cat.ViewShowVsp" value="Ouvrir Ports virtuels" revision="0" />
   <Message key="open.cat.ViewShowRsp" value="Ouvrir Ports distants" revision="0" />
   <Message key="open.cat.ViewShowSsp" value="Ouvrir Ports partagés" revision="0" />
   <Message key="open.cat.ViewShowNsp" value="Ouvrir Ports réseau" revision="0" />
   <Message key="open.cat.ViewShowCsp" value="Ouvrir Ports personnalisés" revision="0" />
   <Message key="open.cat.ViewShowAds" value="Ouvrir Produits connexes" revision="0" />
-  <Message key="About title" value="A propos de {product}" revision="0" />
+  <Message key="About title" value="À propos de {product}" revision="0" />
   <Message key="Title" value="HHD Software Virtual Serial Port Tools" revision="0" />
   <Message key="SharedPortDescription" value="Le nouveau [[[bCOM{local port}]]] se comportera comme le [[[b{source device}]]] existant, mais il peut être ouvert plusieurs fois." revision="0" />
   <Message key="AliasPortDescription" value="Le [[[bCOM{local port}]]] nouvellement créé servira d'alias à [[[b{source device}]]]." revision="0" />
-  <Message key="CannotSharePortDescription" value="Le dispositif sélectionné est déjà partagé en tant que [[[bCOM{port}]]]." revision="0" />
+  <Message key="CannotSharePortDescription" value="Le périphérique sélectionné est déjà partagé en tant que [[[bCOM{port}]]]." revision="0" />
   <Message key="AlreadySharedEntry" value="{device} (partagé comme COM{shared port})" revision="0" />
   <Message key="Full Control" value="Contrôle total" revision="0" />
   <Message key="Connect to server" value="Connecter" revision="0" />
@@ -25,10 +25,10 @@
   <Message key="PinSchemes" value="Configuration des broches" revision="0" />
   <Message key="Predefined scheme can't be overwritten" value="Erreur : le schéma prédéfini ne peut pas être écrasé." revision="0" />
   <Message key="OverwriteScheme" value="Voulez-vous écraser le schéma {scheme} ?" revision="0" />
-  <Message key="SchemeNameTooLong" value="Erreur : le nom du programme est trop long. La longueur maximale du nom du régime est de 100 caractères." revision="0" />
+  <Message key="SchemeNameTooLong" value="Erreur : le nom du schéma est trop long. La longueur maximale du nom du schéma est de 100 caractères." revision="0" />
   <Message key="DeleteSchemeError" value="Erreur : le schéma prédéfini ne peut pas être supprimé." revision="0" />
   <Message key="Don't override" value="Ne pas remplacer" revision="0" />
-  <Message key="Banner" value="Utiliser le défaut" revision="0" />
+  <Message key="Banner" value="Utiliser la valeur par défaut" revision="0" />
   <Message key="Pipe name banner" value="Format du nom du pipe : \\\\&lt;servername&gt;\pipe\&lt;pipename&gt;" revision="0" />
   <Message key="NagFreeTitle" value="Fonctionnalité non disponible" revision="0" />
   <Message key="Purchase extended version" value="Obtenir la version étendue" revision="0" />
@@ -37,7 +37,7 @@
   <Message key="FreeVersionNagText2" value="La fonction {feature} n'est pas incluse dans la version gratuite.\n\nVous pouvez continuer à utiliser les fonctionnalités limitées de la version Gratuite ou vous pouvez passer à la version Étendue." revision="0" />
   <Message key="PurchasedVersionNagText" value="La fonctionnalité {feature} n'est pas incluse dans l'édition actuelle.\n\nVous pouvez continuer à utiliser les fonctionnalités de l'édition actuelle ou passer à la version étendue." revision="0" />
   <Message key="UpgradePlanExpiredNagText" value="Votre plan de mise à niveau a expiré. Si vous continuez à utiliser la version actuelle, seules les fonctionnalités de l'édition gratuite seront disponibles. La fonctionnalité {feature} n'est pas incluse dans l'édition gratuite.\n\nVous pouvez continuer à utiliser les fonctionnalités de l'édition gratuite ou prolonger votre plan de mise à niveau." revision="0" />
-  <Message key="Trial text: free" value="Certaines fonctions étendues des Ports Série Virtuels sont à l'essai ou expirées.\n\nVous pouvez continuer à utiliser les fonctionnalités limitées de la version gratuite ou passer à la version étendue.\nL'achat d'une fonctionnalité étendue supprimera cet écran." revision="0" />
+  <Message key="Trial text: free" value="Certaines fonctions étendues des Virtual Serial Ports sont à l'essai ou expirées.\n\nVous pouvez continuer à utiliser les fonctionnalités limitées de la version gratuite ou passer à la version étendue.\nL'achat d'une fonctionnalité étendue supprimera cet écran." revision="0" />
   <Message key="Trial text: trial" value="Certaines fonctions étendues de Virtual Serial Ports sont à l'essai et expireront bientôt.\n\nVous pouvez continuer à utiliser des fonctionnalités limitées ou passer à la version étendue.\nL'achat d'une fonctionnalité étendue supprimera cet écran." revision="0" />
   <Message key="Trial text: trialnotstarted" value="La version gratuite du produit présente un ensemble limité de fonctionnalités.\n\nVous pouvez continuer à utiliser les fonctionnalités limitées ou essayer les fonctionnalités étendues GRATUITEMENT pendant 14 jours." revision="0" />
   <Message key="Trial dialog title: free" value="Obtenir fonctionnalités étendues" revision="0" />
@@ -48,59 +48,59 @@
   <Message key="{6c62d1b2-e416-42c8-b5b8-f290c956737c}" value="Création de ponts locaux" revision="0" />
   <Message key="{eae873d4-7d48-4b01-a296-7ffa6a677fc8}" value="Création de ports de canalisation" revision="0" />
   <Message key="{4c9a297e-a5ae-48a1-ba7d-9178995160c3}" value="Modifier les noms des ports" revision="0" />
-  <Message key="{8d2a0127-1dc6-4d14-a907-9a690b26a56f}" value="Changement des noms d'appareils" revision="0" />
+  <Message key="{8d2a0127-1dc6-4d14-a907-9a690b26a56f}" value="Changement des noms de périphériques" revision="0" />
   <Message key="{cac61184-9e0e-4379-ae2c-c3a56977c3c9}" value="API" revision="0" />
-  <Message key="{d57683b7-9e4c-413d-8446-5ef88c05f3b2}" value="Création de multiples dispositifs" revision="0" />
+  <Message key="{d57683b7-9e4c-413d-8446-5ef88c05f3b2}" value="Création de multiples périphériques" revision="0" />
   <Message key="{ae2ceb67-4efa-46c4-a97e-18efd356d297}" value="Création de ponts à distance" revision="0" />
   <Message key="{1b7b93a4-3852-455d-b181-5049a20fed2a}" value="Création de ports de fichiers" revision="0" />
   <Message key="{2f242dbe-bdf1-43fc-8eaf-35d12c3d23eb}" value="Création de ports d'écoute" revision="0" />
   <Message key="{a4d5d4a8-8422-4427-81f3-97949dd732f1}" value="Pin-out personnalisé" revision="0" />
-  <Message key="{bec21bff-44fc-4a90-b8d0-c635384d6096}" value="Emuler un dépassement de capacité" revision="0" />
-  <Message key="{10991f32-4c08-4f28-a218-be67cd68e1c7}" value="Emuler le bruit" revision="0" />
+  <Message key="{bec21bff-44fc-4a90-b8d0-c635384d6096}" value="Émuler un dépassement de capacité" revision="0" />
+  <Message key="{10991f32-4c08-4f28-a218-be67cd68e1c7}" value="Émuler le bruit" revision="0" />
   <Message key="{06f40e2b-7073-4d4f-95fa-b1768889aad7}" value="Créer des ponts permanents" revision="0" />
-  <Message key="{633fd2b0-6de0-4d5f-98b2-7ed10fb466bb}" value="Emuler le débit en bauds" revision="0" />
+  <Message key="{633fd2b0-6de0-4d5f-98b2-7ed10fb466bb}" value="Émuler le débit en bauds" revision="0" />
   <Message key="{aae1254e-05df-4f6f-a519-a060dda04a54}" value="Création de ports distants" revision="0" />
   <Message key="{e2b40a89-739d-437b-906b-eca61ac6d5d0}" value="Modifier les noms des ports" revision="0" />
-  <Message key="{94bc24f9-b318-4d17-9c95-da25763087da}" value="Changement des noms d'appareils" revision="0" />
+  <Message key="{94bc24f9-b318-4d17-9c95-da25763087da}" value="Changement des noms de périphériques" revision="0" />
   <Message key="{9fb35f90-b1a3-4c73-9230-d9f03e2ec35a}" value="API" revision="0" />
-  <Message key="{4495d27b-9323-434e-a7e4-8f9fab9d884b}" value="Création de multiples dispositifs" revision="0" />
-  <Message key="{c55f1966-dc7d-4757-a8ef-f30f2f187b96}" value="Création de dispositifs permanents" revision="0" />
+  <Message key="{4495d27b-9323-434e-a7e4-8f9fab9d884b}" value="Création de multiples périphériques" revision="0" />
+  <Message key="{c55f1966-dc7d-4757-a8ef-f30f2f187b96}" value="Création de périphériques permanents" revision="0" />
   <Message key="{daaeafd8-9084-4a36-b4ea-81a0286d6320}" value="Création de ports partagés" revision="0" />
   <Message key="{4805406b-5e75-4d8f-b0d0-d61d8dae6eb2}" value="Modifier les noms des ports" revision="0" />
-  <Message key="{590f5d07-3520-4898-9e57-527ea667e609}" value="Changement des noms d'appareils" revision="0" />
+  <Message key="{590f5d07-3520-4898-9e57-527ea667e609}" value="Changement des noms de périphériques" revision="0" />
   <Message key="{6daaa039-952f-43ac-bbf1-a5a45271f16c}" value="API" revision="0" />
-  <Message key="{7dc52425-fca6-464b-a1f1-aa6c9da81695}" value="Création de multiples dispositifs" revision="0" />
+  <Message key="{7dc52425-fca6-464b-a1f1-aa6c9da81695}" value="Création de multiples périphériques" revision="0" />
   <Message key="{e3eceee9-26a2-437d-9c2f-bda7463943f2}" value="Remplacement des paramètres des ports partagés" revision="1" />
-  <Message key="{0f7ea848-cb98-4bd4-9016-f52dac452044}" value="Création de dispositifs permanents" revision="0" />
+  <Message key="{0f7ea848-cb98-4bd4-9016-f52dac452044}" value="Création de périphériques permanents" revision="0" />
   <Message key="{967efb2c-4841-43ce-a58f-cc7317a8c25f}" value="Création de ports alias" revision="1" />
   <Message key="{e21a9350-4fec-4461-82a7-e0f1835727e3}" value="Modifier les noms des ports" revision="0" />
-  <Message key="{e2555e0d-1c64-4592-a11c-af28f62129c5}" value="Changement des noms d'appareils" revision="0" />
+  <Message key="{e2555e0d-1c64-4592-a11c-af28f62129c5}" value="Changement des noms de périphériques" revision="0" />
   <Message key="{daff310f-6a62-4d75-adfb-842d0e2d401f}" value="API" revision="0" />
-  <Message key="{299285eb-7f87-4953-9ad0-8df31be6e5f7}" value="Création de multiples dispositifs" revision="0" />
+  <Message key="{299285eb-7f87-4953-9ad0-8df31be6e5f7}" value="Création de multiples périphériques" revision="0" />
   <Message key="{4ead1b46-5c58-4705-9406-e5b49a8ec19b}" value="Remplacement des paramètres des ports alias" revision="1" />
-  <Message key="{64561db3-0f50-4427-aef9-455ffb017084}" value="Création de dispositifs permanents" revision="0" />
+  <Message key="{64561db3-0f50-4427-aef9-455ffb017084}" value="Création de périphériques permanents" revision="0" />
   <Message key="{13fd9c7a-b3a9-4481-98c5-8fd0d70277a9}" value="Création de ports TCP" revision="1" />
   <Message key="{573d86c3-5119-416f-827c-df1411cf684a}" value="Modifier les noms des ports" revision="0" />
-  <Message key="{0b25b462-976d-4bbb-8899-8d1db3928fff}" value="Changement des noms d'appareils" revision="0" />
+  <Message key="{0b25b462-976d-4bbb-8899-8d1db3928fff}" value="Changement des noms de périphériques" revision="0" />
   <Message key="{33a0ecd5-0ea7-4b0a-b520-cf84ca81c0e9}" value="API" revision="0" />
-  <Message key="{06954e27-3908-4e76-ba45-f9df20b0b689}" value="Création de multiples dispositifs" revision="0" />
+  <Message key="{06954e27-3908-4e76-ba45-f9df20b0b689}" value="Création de multiples périphériques" revision="0" />
   <Message key="{0b33a654-b287-4dc6-8e70-bed479699058}" value="Remplacement des paramètres du port TCP/IP" revision="1" />
-  <Message key="{e2793696-aca2-4454-9059-d2b398056ec4}" value="Création de dispositifs permanents" revision="0" />
+  <Message key="{e2793696-aca2-4454-9059-d2b398056ec4}" value="Création de périphériques permanents" revision="0" />
   <Message key="{69cb835b-a1e5-405e-b3bc-35fb66352df5}" value="Création de ports de script" revision="0" />
   <Message key="{a03bb203-36d7-45be-bfcd-66c82ddd7ec6}" value="Utilisation de scripts personnalisés d'une taille supérieure à 1 Ko" revision="0" />
   <Message key="{fff1ff23-ef49-4840-9f10-dce3b0799740}" value="Modification du nom des ports" revision="0" />
-  <Message key="{b39cac81-4733-4bfe-9a98-b5a13ae91694}" value="Changement des noms d'appareils" revision="0" />
-  <Message key="{4c452ee5-d186-4cbe-a94c-81b8efa3aafd}" value="Création de plusieurs appareils" revision="0" />
+  <Message key="{b39cac81-4733-4bfe-9a98-b5a13ae91694}" value="Changement des noms de périphériques" revision="0" />
+  <Message key="{4c452ee5-d186-4cbe-a94c-81b8efa3aafd}" value="Création de plusieurs périphériques" revision="0" />
   <Message key="{4f145154-b076-441b-9a36-afec0f8084b6}" value="Remplacement des paramètres des ports de script" revision="0" />
-  <Message key="{948883a4-188c-4676-a214-2370d8c560be}" value="Création de dispositifs permanents" revision="0" />
-  <Message key="Error creating device" value="La création du dispositif a échoué avec l'erreur suivante:\r\n\n {text} ({code})" revision="0" />
+  <Message key="{948883a4-188c-4676-a214-2370d8c560be}" value="Création de périphériques permanents" revision="0" />
+  <Message key="Error creating device" value="La création du périphérique a échoué avec l'erreur suivante:\r\n\n {text} ({code})" revision="0" />
   <Message key="Error creating bridge" value="La création du pont a échoué avec l'erreur suivante:\r\n\n {text} ({code})" revision="0" />
   <Message key="error title" value="Échec de l'opération" revision="0" />
   <Message key="Custom" value="Personnalisé" revision="0" />
   <Message key="Device creation aborted" value="\n\nVous avez interrompu la création d'un périphérique. Cette opération peut avoir laissé des périphériques semi-créés non fonctionnels qui peuvent être supprimés manuellement à l'aide du Gestionnaire de périphériques de Windows." revision="0" />
-  <Message key="AppTitle" value="HHD Virtual Serial Port Tools{is free?} (Version gratuite, utilisation non commerciale){?is free}{is trial?} (Version d'essai){?is trial}{is reg noncom?} (Non-commercial){?is reg noncom}" revision="0" />
+  <Message key="AppTitle" value="HHD Virtual Serial Port Tools{is free?} (Version gratuite, utilisation non commerciale uniquement){?is free}{is trial?} (Version d'essai){?is trial}{is reg noncom?} (Utilisation non commerciale uniquement){?is reg noncom}" revision="0" />
   <Message key="ComNonComSuffix" value="\r\n{comtype}" revision="0" />
-  <Message key="LicenseFileFilter" value="Fichiers de licence|*.vsptlic|Tous les fichiers|*||" revision="1" />
+  <Message key="LicenseFileFilter" value="Fichiers de licence|*.vsptlic|Tous les fichiers|*.*||" revision="1" />
   <Message key="ScriptFileFilter" value="Fichiers de script|*.ts;*.js|Tous les fichiers|*.*||" revision="0" />
   <Message key="License has been successfully installed." value="La licence a été installée avec succès." revision="0" />
   <Message key="NewAliasPortTitle" value="Créer un alias de port" revision="0" />
@@ -111,10 +111,11 @@
   <Message key="Too few aliases" value="Vous devez ajouter au moins deux alias pour le port." revision="0" />
   <Message key="Export successful" value="La configuration sélectionnée a été placée avec succès dans le Presse-papiers." revision="0" />
   <Message key="RemoteHostCue" value="192.168.0.1 ou example.com" revision="0" />
-  <Message key="IgnoreInvalidSpecialChars" value="Les dispositifs de port série virtuels ignorent les demandes non valides qui spécifient les mêmes caractères XON et XOFF.\n\nPar défaut, une tentative de définir XON = XOFF entraîne une erreur (conformément à la spécification), ce qui peut empêcher les applications existantes d'ouvrir avec succès des ports virtuels." revision="0" />
+  <Message key="IgnoreInvalidSpecialChars" value="Les périphériques de port série virtuels ignorent les demandes non valides qui spécifient les mêmes caractères XON et XOFF.\n\nPar défaut, une tentative de définir XON = XOFF entraîne une erreur (conformément à la spécification), ce qui peut empêcher les applications existantes d'ouvrir avec succès des ports virtuels." revision="0" />
   <Message key="IgnoreTxClear" value="Les périphériques série virtuels ignorent les demandes de purge série avec l'indicateur TXCLEAR. Cela permet d'éviter un comportement indésirable si la demande est envoyée par erreur par l'application alors qu'il y a encore des données dans la file d'attente de transmission." revision="0" />
   <Message key="ForceSyncWrites" value="Garantit que toutes les requêtes d'écriture s'exécutent de manière synchrone. Cela permet de corriger les applications et bibliothèques héritées défectueuses qui émettent des requêtes d'écriture asynchrones sans jamais attendre leur achèvement, en partant du principe qu'elles s'exécutent toujours de manière synchrone. Il convient de noter que l'implémentation du port série dans la bibliothèque d'exécution VB6 présente ce type de comportement erroné." revision="0" />
   <Message key="CompatibilityGlobalNote" value="Les options configurées dans cette fenêtre s'appliqueront à tous les futurs ports série virtuels et peuvent être modifiées pour un port spécifique lors de sa création." revision="0" />
+  <Message key="CompatibilityEdit" value="Les options de compatibilité ne peuvent pas être modifiées pour un périphérique existant." revision="0" />
   <Message key="All" value="Tous" revision="0" />
   <Message key="Firewall rule" value="HHD Software Virtual Serial Port TCP {address}:{port}" revision="0" />
   <Message key="Firewall rule description" value="HHD Software Virtual Serial Port écoutant sur TCP {address}:{port}" revision="0" />
@@ -147,20 +148,20 @@
   <Message key="Add Server" value="Ajouter un serveur…" revision="0" />
   <Message key="Remove Server" value="Supprimer le serveur" revision="0" />
   <Message key="Connect" value="Connecter" revision="0" />
-  <Message key="Remote Server link" value="Pour partager des ports série, installez [[[h#[Get more information]#HHD Software Remote Serial Ports Server]]] sur un ordinateur distant." revision="0" />
+  <Message key="Remote Server link" value="Pour partager des ports série, installez [[[h#[Plus d'informations]#HHD Software Remote Serial Ports Server]]] sur un ordinateur distant." revision="0" />
   <Message key="Select remote port to connect to" value="Sélectionner le port distant auquel se connecter" revision="0" />
   <Message key="Domain or server" value="Domaine ou serveur" revision="0" />
   <Message key="Remote cred info" value="Saisissez vos identifiants ci-dessous. Ils seront utilisés à chaque fois qu'un port série local sera ouvert." revision="0" />
   <Message key="Split Port" value="Diviser le port" revision="0" />
-  <Message key="Select existing device" value="Sélectionner un dispositif existant" revision="0" />
-  <Message key="Split to (add at least 2 entries)" value="Diviser pour (ajouter au moins 2 entrées)" revision="0" />
-  <Message key="Split to" value="Diviser pour" revision="0" />
+  <Message key="Select existing device" value="Sélectionner un périphérique existant" revision="0" />
+  <Message key="Split to (add at least 2 entries)" value="Diviser en (ajouter au moins 2 entrées)" revision="0" />
+  <Message key="Split to" value="Diviser en" revision="0" />
   <Message key="Add new port" value="Ajouter un nouveau port" revision="0" />
   <Message key="Share Local Port" value="Créer un port partagé" revision="0" />
-  <Message key="Existing device" value="Dispositif existant" revision="0" />
+  <Message key="Existing device" value="Périphérique existant" revision="0" />
   <Message key="Virtual port" value="Port virtuel" revision="0" />
   <Message key="Create Script Port" value="Créer un port de script" revision="0" />
-  <Message key="Modify Script Port" value="Modificar puerto de script" revision="0" />
+  <Message key="Modify Script Port" value="Modifier le port de script" revision="0" />
   <Message key="Script file" value="Chemin d'accès au fichier de script" revision="0" />
   <Message key="Initialization value (optional)" value="Valeur d'initialisation (facultatif)" revision="0" />
   <Message key="Create Listening Port" value="Créer un port d'écoute" revision="0" />
@@ -175,18 +176,18 @@
   <Message key="Input buffer size in bytes" value="Taille du tampon d'entrée en octets" revision="0" />
   <Message key="Timeout, ms" value="Délai d'attente, ms" revision="0" />
   <Message key="Bridge Options" value="Options de pont" revision="0" />
-  <Message key="Emulate TX Queue overflow" value="Emuler un dépassement de la file d'attente TX" revision="0" />
-  <Message key="Emulate line noise" value="Emuler le bruit de la ligne" revision="0" />
+  <Message key="Emulate TX Queue overflow" value="Émuler un dépassement de la file d'attente TX" revision="0" />
+  <Message key="Emulate line noise" value="Émuler le bruit de la ligne" revision="0" />
   <Message key="Save as" value="Enregistrer sous" revision="0" />
   <Message key="Single bit crossover probability (BSCp):" value="Probabilité de croisement d'un seul bit (BSCp) :" revision="0" />
   <Message key="Pinout scheme" value="Schéma de connexion" revision="0" />
   <Message key="Emulation Options" value="Options d'émulation" revision="0" />
   <Message key="Pinout" value="Connexions" revision="0" />
-  <Message key="Emulate baud rate" value="Emuler la vitesse baud" revision="0" />
-  <Message key="Save Scheme" value="Sauvegarde du système" revision="0" />
+  <Message key="Emulate baud rate" value="Émuler la vitesse en bauds" revision="0" />
+  <Message key="Save Scheme" value="Enregistrer le schéma" revision="0" />
   <Message key="Name" value="Nom" revision="0" />
   <Message key="Shared Port Options" value="Options de port partagé" revision="0" />
-  <Message key="Override baud rate" value="Remplacer la vitesse baud" revision="0" />
+  <Message key="Override baud rate" value="Remplacer la vitesse en bauds" revision="0" />
   <Message key="Override line parameters" value="Remplacer les paramètres de la ligne" revision="0" />
   <Message key="Override flow control" value="Remplacer le contrôle de flux" revision="0" />
   <Message key="Override port timeouts" value="Remplacer les délais d'attente des ports" revision="0" />
@@ -194,17 +195,17 @@
   <Message key="Read interval timeout" value="Délai d'attente de l'intervalle de lecture" revision="0" />
   <Message key="Read total multiplier" value="Multiplicateur de lecture total" revision="0" />
   <Message key="Read total constant" value="Constante de lecture totale" revision="0" />
-  <Message key="Write total multiplier" value="Multiplicateur d'enregistrement total" revision="0" />
-  <Message key="Write total constant" value="Constante d'enregistrement totale" revision="0" />
+  <Message key="Write total multiplier" value="Multiplicateur d'écriture total" revision="0" />
+  <Message key="Write total constant" value="Constante d'écriture totale" revision="0" />
   <Message key="Invalid argument" value="Numéro invalide ou manquant." revision="0" />
   <Message key="Please Wait" value="Veuillez patienter" revision="0" />
   <Message key="Please wait while the background operation is being processed" value="Veuillez patienter pendant le traitement de l'opération en arrière-plan…" revision="0" />
-  <Message key="Device Creation Warning" value="Avertissement relatif à la création d'un dispositif" revision="0" />
-  <Message key="Create non-permanent device" value="Créer un dispositif non permanent" revision="0" />
-  <Message key="Free version does not support creation of permanent devices. Virtual serial device you create will become unusable after system restart." value="La version gratuite ne permet pas de créer des dispositifs permanents. Le dispositif sériel virtuel que vous créez devient inutilisable après le redémarrage du système." revision="0" />
+  <Message key="Device Creation Warning" value="Avertissement relatif à la création d'un périphérique" revision="0" />
+  <Message key="Create non-permanent device" value="Créer un périphérique non permanent" revision="0" />
+  <Message key="Free version does not support creation of permanent devices. Virtual serial device you create will become unusable after system restart." value="La version gratuite ne permet pas de créer des périphériques permanents. Le périphérique série virtuel que vous créez devient inutilisable après le redémarrage du système." revision="0" />
   <Message key="Export Configuration" value="Exporter configuration" revision="0" />
   <Message key="Command Line" value="Ligne de commande" revision="0" />
-  <Message key="Export all devices of the same type" value="Exporter tous les appareils du même type" revision="0" />
+  <Message key="Export all devices of the same type" value="Exporter tous les périphériques du même type" revision="0" />
   <Message key="This window allows you to export the selected configuration. Select the type of configuration you want to get" value="Cette fenêtre vous permet d'exporter la configuration sélectionnée. Sélectionnez le type de configuration que vous souhaitez obtenir" revision="0" />
   <Message key="License Management" value="Gestion des licences" revision="0" />
   <Message key="Install License..." value="Installer la licence…" revision="0" />
@@ -215,19 +216,19 @@
   <Message key="If you need to renew a license, click the &quot;Download License...&quot; button. (Requires login and password)." value="Si vous devez renouveler une licence, cliquez sur le bouton « Télécharger la licence… ». (Nécessite un ID de connexion et un mot de passe)." revision="0" />
   <Message key="If you have already received a license file, click the &quot;Install License...&quot; button." value="Si vous avez déjà reçu un fichier de licence, cliquez sur le bouton « Installer la licence… »." revision="0" />
   <Message key="Delete selected configuration" value="Supprimer la configuration sélectionnée" revision="0" />
-  <Message key="Modify device settings" value="Modifier les paramètres de l'appareil" revision="0" />
+  <Message key="Modify device settings" value="Modifier les paramètres du périphérique" revision="0" />
   <Message key="days-left" value="Il vous reste &lt;span id=&quot;trialdays&quot;&gt;7&lt;/span&gt; jours pour tester les fonctionnalités étendues du produit." revision="0" />
   <Message key="14days" value="Vous pouvez soit continuer à utiliser la version limitée, soit essayer les fonctionnalités étendues &lt;span style=&quot;white-space:nowrap&quot;&gt;pendant 14 jours&lt;/span&gt;, puis revenir à la version gratuite." revision="0" />
   <Message key="Evaluation mode timer" value="Minuterie du mode d'évaluation" revision="0" />
-  <Message key="Virtual Serial Port Tools is currently in evaluation mode." value="Virtual Serial Port Tools sont actuellement en mode d'évaluation." revision="0" />
+  <Message key="Virtual Serial Port Tools is currently in evaluation mode." value="Virtual Serial Port Tools est actuellement en mode d'évaluation." revision="0" />
   <Message key="Continue evaluation" value="Poursuivre l'évaluation" revision="0" />
   <Message key="Get extended functionality" value="Obtenir des fonctionnalités étendues" revision="0" />
   <Message key="You are currently using feature-limited FREE VERSION of the product. Full version additionally supports:" value="Vous utilisez actuellement la VERSION GRATUITE du produit, dont les fonctionnalités sont limitées. La version complète prend également en charge :" revision="0" />
-  <Message key="Permanent devices." value="Dispositifs permanents." revision="0" />
+  <Message key="Permanent devices." value="Périphériques permanents." revision="0" />
   <Message key="Remote bridges." value="Ponts à distance." revision="0" />
-  <Message key="Custom device names." value="Noms d'appareils personnalisés." revision="0" />
-  <Message key="Multiple devices of the same type." value="Multiples dispositifs du même type." revision="0" />
-  <Message key="Advanced device configuration." value="Configuration avancée des dispositifs." revision="0" />
+  <Message key="Custom device names." value="Noms de périphériques personnalisés." revision="0" />
+  <Message key="Multiple devices of the same type." value="Multiples périphériques du même type." revision="0" />
+  <Message key="Advanced device configuration." value="Configuration avancée des périphériques." revision="0" />
   <Message key="Use for commercial, government or military purposes." value="Utilisation à des fins commerciales, gouvernementales ou militaires." revision="0" />
   <Message key="And much more" value="Et bien plus encore" revision="0" />
   <Message key="Continue with limited features" value="Continuer avec des fonctions limitées" revision="0" />
@@ -242,7 +243,7 @@
   <Message key="Extend your upgrade plan" value="Prolongez votre plan de mise à niveau" revision="0" />
   <Message key="Some extended features or Virtual Serial Port Tools are trial and will expire soon." value="Certaines fonctionnalités étendues de Virtual Serial Port Tools sont à l'essai et expireront bientôt." revision="0" />
   <Message key="You may continue with limited functionality or upgrade to the extended version. Purchasing extended functionality will remove this screen." value="Vous pouvez continuer à utiliser les fonctionnalités limitées ou passer à la version étendue. L'achat de la version étendue supprimera cet écran." revision="0" />
-  <Message key="Device Compatibility" value="Compatibilité de l'appareil" revision="0" />
+  <Message key="Device Compatibility" value="Compatibilité du périphérique" revision="0" />
   <Message key="Compatibility Options" value="Options de compatibilité" revision="0" />
   <Message key="Default Compatibility Options" value="Options de compatibilité par défaut" revision="0" />
   <Message key="Ignore invalid special characters" value="Ignorer les caractères spéciaux non valides" revision="0" />
@@ -251,14 +252,14 @@
   <Message key="ScriptValidationSeeLog" value="L'exécution du script a échoué : voir le journal pour plus d'informations" revision="0" />
   <Message key="ScriptPortTooltip" value="COM{port}\nChemin de script : {path}" revision="0" />
   <Message key="No script description found" value="Aucune description n'a été trouvée dans un script." revision="0" />
-  <Message key="Device configuration changed" value="La configuration de l'appareil a été modifiée avec succès !" revision="0" />
-  <Message key="Error editing device" value="L'opération de modification du dispositif a échoué avec l'erreur suivante :\r\n\n {text} ({code})" revision="0" />
+  <Message key="Device configuration changed" value="La configuration du périphérique a été modifiée avec succès !" revision="0" />
+  <Message key="Error editing device" value="L'opération de modification du périphérique a échoué avec l'erreur suivante :\r\n\n {text} ({code})" revision="0" />
   <Message key="New" value="Nouveau" revision="0" />
-  <Message key="Device name" value="Nom de l'appareil" revision="0" />
-  <Message key="DeviceNameTemplate" value="{default name}{is legacy?} (Legacy){?is legacy}" revision="1" />
-  <Message key="DeviceNameTooLongError" value="Le nom de l'appareil ne doit pas dépasser {max} caractères." revision="0" />
-  <Message key="DeleteRebootPending" value="Le périphérique a été marqué pour la suppression, mais un redémarrage du système est nécessaire pour terminer le processus. Pour éviter de devoir redémarrer votre ordinateur lors de la suppression des ports série virtuels, veuillez vous assurer que les périphériques que vous supprimez ne sont pas utilisés par d'autres applications ou d'autres ports série virtuels [[[bouverts]]].\n\nSouhaitez-vous redémarrer votre ordinateur maintenant pour terminer la suppression du dispositif ?\n\n[[[iSi vous cliquez sur &quot;Non&quot;, les ports série virtuels risquent de ne pas fonctionner correctement jusqu'à ce que le système soit redémarré.]]]" revision="0" />
-  <Message key="ErrorDeletingDevice" value="Erreur lors de la suppression du dispositif : {error} ({code})" revision="0" />
+  <Message key="Device name" value="Nom du périphérique" revision="0" />
+  <Message key="DeviceNameTemplate" value="{default name}{is legacy?} (Héritage){?is legacy}" revision="1" />
+  <Message key="DeviceNameTooLongError" value="Le nom du périphérique ne doit pas dépasser {max} caractères." revision="0" />
+  <Message key="DeleteRebootPending" value="Le périphérique a été marqué pour la suppression, mais un redémarrage du système est nécessaire pour terminer le processus. Pour éviter de devoir redémarrer votre ordinateur lors de la suppression des ports série virtuels, veuillez vous assurer que les périphériques que vous supprimez ne sont pas utilisés par d'autres applications ou d'autres ports série virtuels [[[bouverts]]].\n\nSouhaitez-vous redémarrer votre ordinateur maintenant pour terminer la suppression du périphérique ?\n\n[[[iSi vous cliquez sur &quot;Non&quot;, les ports série virtuels risquent de ne pas fonctionner correctement jusqu'à ce que le système soit redémarré.]]]" revision="0" />
+  <Message key="ErrorDeletingDevice" value="Erreur lors de la suppression du périphérique : {error} ({code})" revision="0" />
   <Enumeration key="FileExit">
     <Item value="&amp;Quitter" revision="0" />
     <Item value="Quitter l'application" revision="0" />
@@ -268,7 +269,7 @@
     <Item value="Copier la sélection dans le presse-papiers" revision="0" />
   </Enumeration>
   <Enumeration key="MenuFile">
-    <Item value="&amp;Dispositifs" revision="0" />
+    <Item value="&amp;Périphériques" revision="0" />
     <Item value="Menu Fichier" revision="0" />
   </Enumeration>
   <Enumeration key="MenuCreate">
@@ -293,14 +294,14 @@
   </Enumeration>
   <Enumeration key="ViewCategories">
     <Item value="&amp;Catégories" revision="0" />
-    <Item value="Contrôler les catégories d'appareils visibles" revision="0" />
+    <Item value="Contrôler les catégories de périphériques visibles" revision="0" />
   </Enumeration>
   <Enumeration key="ViewShowVsp">
     <Item value="Ports Série &amp;Virtuels" revision="0" />
     <Item value="Activer les catégories de ports série virtuels" revision="0" />
   </Enumeration>
   <Enumeration key="ViewShowRsp">
-    <Item value="Ports Série à &amp;Distante" revision="0" />
+    <Item value="&amp;Ports Série à &amp;distance" revision="0" />
     <Item value="Activer les catégories de ports série distants" revision="0" />
   </Enumeration>
   <Enumeration key="ViewShowSsp">
@@ -321,7 +322,7 @@
   </Enumeration>
   <Enumeration key="ViewRefresh">
     <Item value="&amp;Actualiser" revision="0" />
-    <Item value="Actualiser la liste des appareils" revision="0" />
+    <Item value="Actualiser la liste des périphériques" revision="0" />
   </Enumeration>
   <Enumeration key="ViewOptions">
     <Item value="Options de &amp;compatibilité par défaut…" revision="1" />
@@ -332,8 +333,8 @@
     <Item value="Afficher la documentation" revision="0" />
   </Enumeration>
   <Enumeration key="HelpAbout">
-    <Item value="&amp;A propos de…" revision="0" />
-    <Item value="Afficher la boîte A propos de" revision="0" />
+    <Item value="&amp;À propos de…" revision="0" />
+    <Item value="Afficher la boîte À propos de" revision="0" />
   </Enumeration>
   <Enumeration key="HelpLicenseManagement">
     <Item value="&amp;Gestion des licences…" revision="0" />
@@ -376,7 +377,7 @@
     <Item value="Créer un alias de port" revision="0" />
   </Enumeration>
   <Enumeration key="FileCreateOpenVUSB">
-    <Item value="Partager un périphérique USB…" revision="0" />
+    <Item value="Partager ou connecter un périphérique USB…" revision="0" />
     <Item value="Lancez Virtual USB Tools pour partager ou connecter un périphérique USB sur le réseau." revision="0" />
   </Enumeration>
   <Enumeration key="FileCreateTcpPort">
@@ -389,11 +390,11 @@
   </Enumeration>
   <Enumeration key="FileTcpServer">
     <Item value="Partage de ports série locaux sur TCP/IP…" revision="0" />
-    <Item value="Lancer l'utilitaire de configuration du serveur de ports série TCP/IP" revision="0" />
+    <Item value="Lancer l'utilitaire de configuration du TCP/IP Serial Ports Server" revision="0" />
   </Enumeration>
   <Enumeration key="FileRspServer">
     <Item value="Partager les ports série locaux…" revision="0" />
-    <Item value="Lancer l'utilitaire de configuration du serveur de ports série à distance" revision="0" />
+    <Item value="Lancer l'utilitaire de configuration du Remote Serial Ports Server" revision="0" />
   </Enumeration>
   <Enumeration key="RemotePortModule">
     <Item value="Ports distants" revision="0" />
@@ -402,16 +403,16 @@
     <Item value="Créer un nouveau port série virtuel qui agira comme un autre port série physiquement connecté à un autre ordinateur." revision="0" />
   </Enumeration>
   <Enumeration key="RemotePortServerModule">
-    <Item value="Serveur de Ports Série à Distante" revision="0" />
+    <Item value="Remote Serial Ports Server" revision="0" />
     <Item value="Partager les ports COM locaux" revision="0" />
     <Item value="infographics/remote-port-server.svg" revision="0" />
-    <Item value="Configurer HHD Software Serveur de Ports Série à Distante, une application qui partage les ports série locaux sur un réseau." revision="0" />
+    <Item value="Configurer HHD Software Remote Serial Ports Server, une application qui partage les ports série locaux sur un réseau." revision="0" />
   </Enumeration>
   <Enumeration key="TcpPortServerModule">
-    <Item value="Serveur de Ports Série TCP/IP" revision="0" />
+    <Item value="RFC2217 TCP/IP Serial Ports Server" revision="0" />
     <Item value="Partager des ports COM via TCP/IP" revision="0" />
     <Item value="infographics/tcp-port-server.svg" revision="0" />
-    <Item value="Configurer HHD Software Serveur de Ports Série TCP/IP, une application qui expose les ports série locaux en tant que points d'extrémité TCP/IP à utiliser sur un réseau." revision="0" />
+    <Item value="Configurer HHD Software TCP/IP Serial Ports Server, une application qui expose les ports série locaux en tant que points d'extrémité TCP/IP à utiliser sur un réseau." revision="0" />
   </Enumeration>
   <Enumeration key="SharedPortModule">
     <Item value="Ports partagés" revision="0" />
@@ -421,18 +422,18 @@
   </Enumeration>
   <Enumeration key="SplittedPortModule">
     <Item value="Ports divisés" revision="0" />
-    <Item value="Port divisé" revision="0" />
+    <Item value="Diviser le port" revision="0" />
     <Item value="infographics/splitted-port.svg" revision="0" />
     <Item value="Diviser un port série existant en plusieurs ports série virtuels ; tous ces ports fourniront un accès partagé au port d'origine." revision="0" />
   </Enumeration>
   <Enumeration key="AliasPortModule">
-    <Item value="Alias Ports" revision="0" />
+    <Item value="Ports alias" revision="0" />
     <Item value="Créer un alias de port" revision="0" />
     <Item value="infographics/alias-port.svg" revision="0" />
     <Item value="Créer un nouveau port série virtuel qui sera un alias d'un port série existant." revision="0" />
   </Enumeration>
   <Enumeration key="VUSBAdModule">
-    <Item value="Dispositifs USB distants" revision="0" />
+    <Item value="Périphériques USB distants" revision="0" />
     <Item value="Transfert USB sur réseau" revision="0" />
     <Item value="" revision="0" />
     <Item value="Partager un périphérique USB local pour qu'il soit utilisé par des ordinateurs distants ou connecter un périphérique USB distant à cet ordinateur." revision="0" />
@@ -485,11 +486,11 @@
   </Enumeration>
   <Enumeration key="PinsHelpTooltips">
     <Item value="Terminal de données prêt" revision="0" />
-    <Item value="Jeu de données prêt" revision="0" />
+    <Item value="Data Set Ready" revision="0" />
     <Item value="Détection de porteuse de données" revision="0" />
     <Item value="Demande de transmission" revision="0" />
-    <Item value="Effacer pour envoyer" revision="0" />
-    <Item value="Indicateur d'anneau" revision="0" />
+    <Item value="Clear To Send" revision="0" />
+    <Item value="Indicateur de sonnerie" revision="0" />
     <Item value="Transmission des données" revision="0" />
     <Item value="Recevoir des données" revision="0" />
   </Enumeration>

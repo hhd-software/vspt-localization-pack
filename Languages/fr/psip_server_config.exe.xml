@@ -13,28 +13,28 @@
   <Message key="Confirm creation of time-limited shared ports." value="Confirmer la création de ports partagés à durée limitée." revision="0" />
   <Message key="FreeNotice" value="Les ports partagés avec la version gratuite ne fonctionnent que pendant 30 minutes après avoir été connectés. Passé ce délai, une connexion doit être rétablie." revision="0" />
   <Message key="Try extended functionality" value="Essayer la fonctionnalité étendue" revision="0" />
-  <Message key="Share Port" value="Partager port" revision="0" />
+  <Message key="Share Port" value="Partager un port" revision="0" />
   <Message key="Local serial port" value="Port série local" revision="0" />
   <Message key="TCP Port" value="Port TCP" revision="0" />
   <Message key="Protocol" value="Protocole" revision="0" />
   <Message key="Share New Port..." value="Partager le &amp;nouveau port…" revision="0" />
   <Message key="Stop Sharing" value="Arrêter le &amp;partage" revision="0" />
   <Message key="Remove All" value="&amp;Supprimer tout" revision="0" />
-  <Message key="About" value="&amp;A propos de" revision="0" />
+  <Message key="About" value="&amp;À propos de" revision="0" />
   <Message key="Shared serial ports" value="Ports série partagés" revision="0" />
   <Message key="Install License..." value="Installer la licence…" revision="0" />
   <Message key="Specify default port parameters" value="Spécifier les paramètres par défaut du port" revision="0" />
-  <Message key="About TCP/IP Serial Ports Server" value="A propos de TCP/IP Serial Ports Server" revision="0" />
+  <Message key="About TCP/IP Serial Ports Server" value="À propos de TCP/IP Serial Ports Server" revision="0" />
   <Enumeration key="FlowControl">
     <Item value="Aucun" revision="0" />
     <Item value="Logiciel" revision="0" />
     <Item value="Matériel" revision="0" />
   </Enumeration>
   <Enumeration key="Parity">
-    <Item />
-    <Item />
-    <Item />
-    <Item />
-    <Item />
+    <Item value="Aucun" revision="0" />
+    <Item value="Impair" revision="0" />
+    <Item value="Pair" revision="0" />
+    <Item value="Marque" revision="0" />
+    <Item value="Espace" revision="0" />
   </Enumeration>
 </Language>

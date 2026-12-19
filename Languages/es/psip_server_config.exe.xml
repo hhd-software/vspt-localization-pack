@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Language xmlns="http://www.hhdsoftware.com/schemas/langset/1.0.xsd">
-  <Message key="Invalid TCP port specified." value="Puerto TCP no válido especificado." revision="0" />
+  <Message key="Invalid TCP port specified." value="Se ha especificado un puerto TCP no válido." revision="0" />
   <Message key="UpgradeNotification" value="Está disponible la versión {major}.{minor}.{revision}.{build} del TCP/IP Serial Ports Server. ¿Quiere actualizar ahora?" revision="0" />
   <Message key="License installation was successful." value="La instalación de la licencia se ha realizado correctamente." revision="0" />
   <Message key="License Installation" value="Instalación de licencias" revision="0" />
@@ -19,7 +19,7 @@
   <Message key="Protocol" value="Protocolo" revision="0" />
   <Message key="Share New Port..." value="Compartir Puerto &amp;Nuevo…" revision="0" />
   <Message key="Stop Sharing" value="Dejar de &amp;compartir" revision="0" />
-  <Message key="Remove All" value="&amp;Eliminar Todos" revision="0" />
+  <Message key="Remove All" value="&amp;Eliminar todo" revision="0" />
   <Message key="About" value="&amp;Acerca de" revision="0" />
   <Message key="Shared serial ports" value="Puertos serie compartidos" revision="0" />
   <Message key="Install License..." value="Instalar licencia…" revision="0" />
@@ -31,10 +31,10 @@
     <Item value="Hardware" revision="0" />
   </Enumeration>
   <Enumeration key="Parity">
-    <Item />
-    <Item />
-    <Item />
-    <Item />
-    <Item />
+    <Item value="Ninguno" revision="0" />
+    <Item value="Impar" revision="0" />
+    <Item value="Par" revision="0" />
+    <Item value="Marca" revision="0" />
+    <Item value="Espacio" revision="0" />
   </Enumeration>
 </Language>

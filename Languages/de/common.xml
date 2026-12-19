@@ -9,7 +9,7 @@
   <Message key="Ignore" value="Ignorieren" revision="0" />
   <Message key="Help" value="Hilfe" revision="0" />
   <Message key="Create" value="Erstellen" revision="0" />
-  <Message key="Update" value="Aktualisierung" revision="0" />
+  <Message key="Update" value="Aktualisieren" revision="0" />
   <Message key="Options" value="Optionen…" revision="0" />
   <Message key="Delete" value="Löschen" revision="0" />
   <Message key="Add" value="Hinzufügen" revision="0" />
@@ -32,16 +32,16 @@
   <Message key="Registered License" value="Registriert auf [[[b{name}]]].{non-lu?}\nDer Upgrade-Plan {future?}läuft am [[[b{up expiration}]]]{|future}ist abgelaufen am [[[b[[[T#[#700]#{up expiration}]]]]]]{?future}.{?non-lu}" revision="0" />
   <Message key="RegExpired" value="Registriert, Upgrade Plan ist am {up expiration} abgelaufen, kostenlose Lizenz ist in Kraft." revision="0" />
   <Message key="Free license" value="Freie Lizenz" revision="0" />
-  <Message key="Trial License" value="Probe-Lizenz. {days} tage übrig." revision="0" />
+  <Message key="Trial License" value="Probe-Lizenz. {days} Tage übrig." revision="0" />
   <Message key="There was an error installing a license file." value="Bei der Installation einer Lizenzdatei ist ein Fehler aufgetreten. Die Datei ist möglicherweise beschädigt oder abgelaufen. Bitte überprüfen Sie Ihre Produktlizenz und Ihren Upgrade-Plan, melden Sie sich bei Ihrem Konto an und laden Sie eine neue Lizenzdatei herunter." revision="0" />
   <Message key="Invalid buffer size specified" value="Ungültige Puffergröße angegeben. Unterstützte Puffergröße: 4KB .. 10MB." revision="0" />
   <Message key="Buffer size hint" value="Optionale TCP-Puffergröße, in Bytes" revision="0" />
   <Message key="TCP buffer size" value="TCP-Puffergröße" revision="0" />
   <Message key="LangChanged" value="Sie müssen {name} neu starten, um die Sprachänderung anzuwenden. Möchten Sie jetzt neu starten?" revision="0" />
   <Enumeration key="InstallationStatus">
-    <Item value="Autonome Funktionsweise" revision="0" />
+    <Item value="Läuft als eigenständige Anwendung" revision="0" />
     <Item value="Nicht installiert" revision="0" />
-    <Item value="Gestoppt" revision="0" />
+    <Item value="Angehalten" revision="0" />
     <Item value="Läuft" revision="0" />
     <Item value="Unbekannt" revision="0" />
   </Enumeration>

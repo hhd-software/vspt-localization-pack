@@ -4,14 +4,14 @@
   <Message key="Cancel" value="Annulla" revision="0" />
   <Message key="Yes" value="Sì" revision="0" />
   <Message key="No" value="No" revision="0" />
-  <Message key="Retry" value="Riprovare" revision="0" />
-  <Message key="Abort" value="Interrompere" revision="0" />
-  <Message key="Ignore" value="Ignorare" revision="0" />
+  <Message key="Retry" value="Riprova" revision="0" />
+  <Message key="Abort" value="Interrompi" revision="0" />
+  <Message key="Ignore" value="Ignora" revision="0" />
   <Message key="Help" value="Guida" revision="0" />
-  <Message key="Create" value="Creare" revision="0" />
-  <Message key="Update" value="Aggiornamento" revision="0" />
+  <Message key="Create" value="Crea" revision="0" />
+  <Message key="Update" value="Aggiorna" revision="0" />
   <Message key="Options" value="Opzioni…" revision="0" />
-  <Message key="Delete" value="Eliminare" revision="0" />
+  <Message key="Delete" value="Elimina" revision="0" />
   <Message key="Add" value="Aggiungi" revision="0" />
   <Message key="Close" value="Chiudi" revision="0" />
   <Message key="Baud rate" value="Velocità in baud" revision="0" />
@@ -20,14 +20,14 @@
   <Message key="Flow control" value="Controllo del flusso" revision="0" />
   <Message key="PParity" value="Parità" revision="0" />
   <Message key="Do not display this message anymore" value="Non visualizzare più questo messaggio" revision="0" />
-  <Message key="Install" value="&amp;Installare" revision="0" />
-  <Message key="Start" value="&amp;Start" revision="0" />
+  <Message key="Install" value="&amp;Installa" revision="0" />
+  <Message key="Start" value="&amp;Avvia" revision="0" />
   <Message key="Error" value="Errore di funzionamento" revision="0" />
   <Message key="OperationError" value="Errore {message} ({code})" revision="0" />
-  <Message key="Stop" value="S&amp;top" revision="0" />
+  <Message key="Stop" value="&amp;Ferma" revision="0" />
   <Message key="About" value="&amp;Informazioni su" revision="0" />
   <Message key="Status" value="Stato" revision="0" />
-  <Message key="Apply" value="Applicare" revision="0" />
+  <Message key="Apply" value="Applica" revision="0" />
   <Message key="AboutText" value="[[[b[[[s:120:{name}]]]]]]\nVersione {major}.{minor}.{revision}.{build}\n\n{license}\n\nCopyright ©2018 - 2026 HHD Software Ltd.\nTutti i diritti riservati.\n[[[hhttps://hhdsoftware.com]]]" revision="3" />
   <Message key="Registered License" value="Registrato a [[[b{name}]]].{non-lu?}\nPiano di aggiornamento {future?}scade il [[[b{up expiration}]]]{|future}scaduto il [[[b[[[T#[#700]#{up expiration}]]]]]]{?future}.{?non-lu}" revision="0" />
   <Message key="RegExpired" value="Registrato, il piano di aggiornamento è scaduto il {up expiration}, la licenza gratuita è in vigore." revision="0" />
@@ -37,11 +37,11 @@
   <Message key="Invalid buffer size specified" value="Dimensione del buffer specificata non valida. Dimensioni del buffer supportate: 4KB .. 10MB." revision="0" />
   <Message key="Buffer size hint" value="Dimensione opzionale del buffer TCP, in byte" revision="0" />
   <Message key="TCP buffer size" value="Dimensione del buffer TCP" revision="0" />
-  <Message key="LangChanged" value="È necessario riavviare {name} per applicare la modifica della lingua. Volete ripartire ora?" revision="0" />
+  <Message key="LangChanged" value="È necessario riavviare {name} per applicare la modifica della lingua. Vuole riavviarlo ora?" revision="0" />
   <Enumeration key="InstallationStatus">
     <Item value="Esecuzione come standalone" revision="0" />
     <Item value="Non installato" revision="0" />
-    <Item value="Interrotto" revision="0" />
+    <Item value="Arrestato" revision="0" />
     <Item value="In esecuzione" revision="0" />
     <Item value="Sconosciuto" revision="0" />
   </Enumeration>
