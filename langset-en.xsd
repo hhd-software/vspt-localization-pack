@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Up-to-date schema for the original English module XML files
+  (root element: Definition, e.g. Languages\en\hexframe.exe.xml).
+  Supersedes the outdated langset.xsd: reflects the attribute set
+  actually used by current EN files (description required on strings,
+  optional/revision on strings, guard/style on Param, optional on Item).
+-->
+<xs:schema
+  targetNamespace="http://www.hhdsoftware.com/schemas/langset/1.0.xsd"
+  attributeFormDefault="unqualified"
+  elementFormDefault="qualified"
+  xmlns:xs="http://www.w3.org/2001/XMLSchema"
+  xmlns:r="http://www.hhdsoftware.com/schemas/langset/1.0.xsd">
+
+  <!-- Base for strings that carry a description (EN side) -->
+  <xs:complexType name="AbstractStringType" abstract="true">
+    <xs:sequence>
+      <xs:element name="Validate" minOccurs="0" maxOccurs="unbounded">
+        <xs:complexType>
+          <xs:attribute name="rule" type="xs:string" use="required"/>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+    <xs:attribute name="key" type="xs:string" use="required"/>
+    <xs:attribute name="description" type="xs:string" use="required"/>
+    <xs:attribute name="optional" type="xs:boolean" use="optional"/>
+    <xs:attribute name="revision" type="xs:integer" use="optional" default="0"/>
+  </xs:complexType>
+
+  <xs:complexType name="MessageType">
+    <xs:complexContent>
+      <xs:extension base="r:AbstractStringType">
+        <xs:sequence>
+          <xs:element name="Param" minOccurs="0" maxOccurs="unbounded">
+            <xs:complexType>
+              <xs:attribute name="name" type="xs:string" use="required"/>
+              <xs:attribute name="format" type="xs:string" use="optional"/>
+              <xs:attribute name="ordinal" type="xs:string" use="optional"/>
+              <xs:attribute name="guard" type="xs:string" use="optional"/>
+              <xs:attribute name="style" type="xs:string" use="optional"/>
+            </xs:complexType>
+            <xs:key name="ParamKey">
+              <xs:selector xpath="r:Param"/>
+              <xs:field xpath="@name"/>
+            </xs:key>
+          </xs:element>
+        </xs:sequence>
+        <xs:attribute name="value" type="xs:string" use="optional"/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="ItemType">
+    <xs:sequence>
+      <xs:element name="Param" minOccurs="0" maxOccurs="unbounded">
+        <xs:complexType>
+          <xs:attribute name="name" type="xs:string" use="required"/>
+          <xs:attribute name="format" type="xs:string" use="optional"/>
+          <xs:attribute name="ordinal" type="xs:string" use="optional"/>
+          <xs:attribute name="guard" type="xs:string" use="optional"/>
+          <xs:attribute name="style" type="xs:string" use="optional"/>
+        </xs:complexType>
+        <xs:key name="ItemParamKey">
+          <xs:selector xpath="r:Param"/>
+          <xs:field xpath="@name"/>
+        </xs:key>
+      </xs:element>
+    </xs:sequence>
+    <xs:attribute name="text" type="xs:string" use="optional"/>
+    <xs:attribute name="lookup" type="xs:string" use="optional"/>
+    <xs:attribute name="value" type="xs:integer" use="optional"/>
+    <xs:attribute name="optional" type="xs:boolean" use="optional"/>
+    <xs:attribute name="revision" type="xs:integer" use="optional" default="0"/>
+  </xs:complexType>
+
+  <xs:complexType name="EnumerationType">
+    <xs:complexContent>
+      <xs:extension base="r:AbstractStringType">
+        <xs:sequence>
+          <xs:element name="Item" type="r:ItemType" minOccurs="0" maxOccurs="unbounded"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <!-- English module file -->
+  <xs:element name="Definition">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Message" type="r:MessageType"/>
+        <xs:element name="Enumeration" type="r:EnumerationType"/>
+      </xs:choice>
+    </xs:complexType>
+    <xs:key name="key">
+      <xs:selector xpath="r:Message | r:Enumeration"/>
+      <xs:field xpath="@key"/>
+    </xs:key>
+  </xs:element>
+</xs:schema>

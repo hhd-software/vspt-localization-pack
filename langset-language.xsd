@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Up-to-date schema for the language pack XML files:
+    * per-language module files (root element: Language,
+      e.g. Languages\fr\hexframe.exe.xml). Enumerations carry no
+      revision here: sync is tracked per Item, and langtool's save
+      writes only key on Enumeration elements, so an enum-level
+      revision would be stripped on the next editor save;
+    * the pack descriptor itself (root element: LocalizationPack,
+      hex.xml) - now allows the Application element, which current
+      packs carry and the outdated langset.xsd rejected.
+  Supersedes the outdated langset.xsd.
+-->
+<xs:schema
+  targetNamespace="http://www.hhdsoftware.com/schemas/langset/1.0.xsd"
+  attributeFormDefault="unqualified"
+  elementFormDefault="qualified"
+  xmlns:xs="http://www.w3.org/2001/XMLSchema"
+  xmlns:r="http://www.hhdsoftware.com/schemas/langset/1.0.xsd">
+
+  <!-- Per-language string -->
+  <xs:complexType name="LanguageMessageType">
+    <xs:attribute name="key" type="xs:string" use="required"/>
+    <xs:attribute name="value" type="xs:string" use="optional"/>
+    <xs:attribute name="revision" type="xs:integer" use="optional" default="0"/>
+  </xs:complexType>
+
+  <xs:complexType name="LanguageItemType">
+    <xs:attribute name="value" type="xs:string" use="optional"/>
+    <xs:attribute name="lookup" type="xs:string" use="optional"/>
+    <xs:attribute name="revision" type="xs:integer" use="optional" default="0"/>
+  </xs:complexType>
+
+  <xs:complexType name="LanguageEnumerationType">
+    <xs:sequence>
+      <xs:element name="Item" type="r:LanguageItemType" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+    <xs:attribute name="key" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <!-- Per-language module file -->
+  <xs:element name="Language">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Message" type="r:LanguageMessageType"/>
+        <xs:element name="Enumeration" type="r:LanguageEnumerationType"/>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+
+  <!-- Pack descriptor (hex.xml) -->
+  <xs:complexType name="ValidationRuleType">
+    <xs:attribute name="name" type="xs:string" use="required"/>
+    <xs:attribute name="regexp" type="xs:string" use="required"/>
+    <xs:attribute name="message" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="LanguagePackEntryType">
+    <xs:attribute name="key" type="xs:string" use="required"/>
+    <xs:attribute name="value" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="ApplicationType">
+    <xs:sequence>
+      <xs:element name="LanguagePack" type="r:LanguagePackEntryType" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+    <xs:attribute name="id" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="ParentType">
+    <xs:attribute name="name" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="CommonParentsType">
+    <xs:sequence>
+      <xs:element name="Parent" type="r:ParentType" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:element name="LocalizationPack">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="ValidationRule" type="r:ValidationRuleType"/>
+        <xs:element name="Application" type="r:ApplicationType"/>
+        <xs:element name="CommonParents" type="r:CommonParentsType"/>
+      </xs:choice>
+      <xs:attribute name="version" type="xs:string" use="required"/>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
