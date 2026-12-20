@@ -248,6 +248,7 @@
   <Message key="Default Compatibility Options" value="Параметры совместимости по умолчанию" revision="0" />
   <Message key="Ignore invalid special characters" value="Игнорировать недопустимые специальные символы" revision="0" />
   <Message key="Ignore transmit queue clear purge requests" value="Игнорирование запросов на очистку выходного буфера" revision="0" />
+  <Message key="Force synchronous write requests" value="Принудительно выполнять запросы на запись синхронно" revision="0" />
   <Message key="ScriptValidationError" value="Проверка скрипта не удалась со следующими ошибками:\n\n{errors}" revision="0" />
   <Message key="ScriptValidationSeeLog" value="Выполнение скрипта не удалось: см. лог для более подробной информации" revision="0" />
   <Message key="ScriptPortTooltip" value="COM{port}\nПуть к скрипту: {path}" revision="0" />

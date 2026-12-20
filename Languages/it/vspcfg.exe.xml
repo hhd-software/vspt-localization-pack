@@ -248,6 +248,7 @@
   <Message key="Default Compatibility Options" value="Opzioni di compatibilità predefinite" revision="0" />
   <Message key="Ignore invalid special characters" value="Ignorare i caratteri speciali non validi" revision="0" />
   <Message key="Ignore transmit queue clear purge requests" value="Ignorare le richieste di cancellazione del buffer di uscita" revision="0" />
+  <Message key="Force synchronous write requests" value="Forzare le richieste di scrittura sincrone" revision="0" />
   <Message key="ScriptValidationError" value="La convalida dello script non è riuscita con i seguenti errori:\n\n{errors}" revision="0" />
   <Message key="ScriptValidationSeeLog" value="L'esecuzione dello script non è riuscita: vedere il log per ulteriori informazioni" revision="0" />
   <Message key="ScriptPortTooltip" value="COM{port}\nPercorso dello script: {path}" revision="0" />
