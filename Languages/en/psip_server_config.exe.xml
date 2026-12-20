@@ -16,7 +16,7 @@
 	</Message>
 
 	<Message key="No serial ports detected" description="Message: No serial ports detected"/>
-	<Message key="Raw" description="Protoco type: Raw"/>
+	<Message key="Raw" description="Protocol type: Raw"/>
 	<Message key="PortFormat" description="Shared port name template" value="COM{port} as *:{tcp port} ({is rfc?}RFC2217{|is rfc}RAW{?is rfc}{has overrides?} [{has baud?}{baud}{?has baud},{has size?}{size}{?has size},{has stop?}{stop}{?has stop},{has parity?}{parity}{?has parity},{has flow?}{flow}{?has flow}]{?has overrides})">
 		<Param name="port"/>
 		<Param name="tcp port"/>
@@ -37,7 +37,7 @@
 	<!-- Free Dialog -->
 	<Message key="Share New Port" description="Window title: Share New Port" />
 	<Message key="Confirm creation of time-limited shared ports." description="Checkbox: Confirm creation of time-limited shared ports." />
-	<Message key="FreeNotice" value="Ports shared with free version will only work for 30 minutes after being connected to. After that time, a connection must be re-established." description="Ports shared with free version will only work for 30 minutes after being connected to. After that time, a connection must be re-established." />
+	<Message key="FreeNotice" value="Ports shared with the free version will only work for 30 minutes after being connected to. After that time, a connection must be re-established." description="Ports shared with the free version will only work for 30 minutes after being connected to. After that time, a connection must be re-established." />
 	<Message key="Try extended functionality" description="Button: Try extended functionality. Keep it short: the button has limited horizontal space in the UI." />
 
 	<!-- New Port Dialog -->

@@ -238,7 +238,7 @@
 		<Item text="Splitted Ports"/>
 		<Item text="Split Port"/>
 		<Item optional="true" text="infographics/splitted-port.svg"/>
-		<Item text="Split an existing serial port into several virtual serial ports; all of them will provide shared access to original port."/>
+		<Item text="Split an existing serial port into several virtual serial ports; all of them will provide shared access to the original port."/>
 	</Enumeration>
 
 	<Enumeration key="AliasPortModule" description="Module description: Alias port">
@@ -331,7 +331,7 @@
 
 	<Message key="DownloadServer" description="Download TSP Server prompt" value="The required component is not installed. Do you want to open Setup and install the missing component?" />
 
-	<Message key="bscp out of range" description="Line noise error rate is out of range" value="BSCp must be higher or equal than 0 and less or equal than 50%."/>
+	<Message key="bscp out of range" description="Line noise error rate is out of range" value="BSCp must be greater than or equal to 0 and less than or equal to 50%."/>
 
 	<Enumeration key="PinoutsHelp" description="Pinouts help texts">
 		<Item text="Click on the pin to customize pinout settings." />
@@ -377,17 +377,17 @@
 
 	<Enumeration key="FlowControl" description="Flow control values">
 		<Item text="None"/>
-		<Item text="Software (Xon/Xoff)"/>
+		<Item text="Software (XON/XOFF)"/>
 		<Item text="Hardware"/>
 	</Enumeration>
 
 	<Message key="NagFreeTitle" description="Title: Feature Not Available" value="Feature not Available"/>
 	<Message key="Purchase extended version" description="Button text: Purchase extended version" value="Get extended version"/>
 	<Message key="Extend your plan" description="Button text: Extend upgrade plan" value="Extend your Upgrade Plan"/>
-	<Message key="FreeVersionNagText1" description="Free version nag screen text 1" value="{feature} feature is not included in the Free version.\n\nYou may continue with limited features of Free version or you may try the extended functionality for FREE during 14 days.">
+	<Message key="FreeVersionNagText1" description="Free version nag screen text 1" value="{feature} feature is not included in the Free version.\n\nYou may continue with limited features of the Free version or you may try the extended functionality for FREE during 14 days.">
 		<Param name="feature"/>
 	</Message>
-	<Message key="FreeVersionNagText2" description="Free version nag screen text 1" value="{feature} feature is not included in the Free version.\n\nYou may continue with limited features of Free version or you may upgrade to the extended version.">
+	<Message key="FreeVersionNagText2" description="Free version nag screen text 2" value="{feature} feature is not included in the Free version.\n\nYou may continue with limited features of the Free version or you may upgrade to the extended version.">
 		<Param name="feature"/>
 	</Message>
 	<Message key="PurchasedVersionNagText" description="Purchased version nag screen" value="{feature} feature is not included in the current edition.\n\nYou may continue with the features of the current edition or you may upgrade to the extended version.">
@@ -398,9 +398,9 @@
 		<Param name="feature"/>
 	</Message>
 
-	<Message key="Trial text: free" description="Trial dialog: text in free edition" value="Some extended features of Virtual Serial Ports are Trial or Expired.\n\nYou may continue with limited functionality of Free version or upgrade to the extended version.\nPurchasing extended functionality will remove this screen."/>
+	<Message key="Trial text: free" description="Trial dialog: text in free edition" value="Some extended features of Virtual Serial Ports are Trial or Expired.\n\nYou may continue with limited functionality of the Free version or upgrade to the extended version.\nPurchasing extended functionality will remove this screen."/>
 	<Message key="Trial text: trial" description="Trial dialog: text in trial mode" value="Some extended features of Virtual Serial Ports are Trial and will expire soon.\n\nYou may continue with limited functionality or upgrade to the extended version.\nPurchasing extended functionality will remove this screen."/>
-	<Message key="Trial text: trialnotstarted" description="Trial dialog: text in no trial mode started" value="Free version of the product has limited set of features.\n\nYou may continue with limited features or try the extended functionality for FREE during 14 days."/>
+	<Message key="Trial text: trialnotstarted" description="Trial dialog: text in no trial mode started" value="The Free version of the product has a limited set of features.\n\nYou may continue with limited features or try the extended functionality for FREE during 14 days."/>
 
 	<Message key="Trial dialog title: free" description="Trial dialog: title in free edition" value="Get Extended Functionality"/>
 	<Message key="Try extended version" description="Button text: Try extended version. Keep it short: the button has limited horizontal space in the UI."/>
@@ -457,8 +457,8 @@
 	<Message description="Feature: NamingDevices (TCP Serial Ports)" key="{0b25b462-976d-4bbb-8899-8d1db3928fff}" value="Changing device names" />
 	<Message description="Feature: API (TCP Serial Ports)" key="{33a0ecd5-0ea7-4b0a-b520-cf84ca81c0e9}" value="API"/>
 	<Message description="Feature: MultipleDevices (TCP Serial Ports)" key="{06954e27-3908-4e76-ba45-f9df20b0b689}" value="Creating multiple devices"/>
-	<Message description="Feature: Override  (TCP Serial Ports)Parameters" key="{0b33a654-b287-4dc6-8e70-bed479699058}" value="Overriding TCP/IP port parameters" revision="1"/>
-	<Message description="Feature: Permanent  (TCP Serial Ports)bridges" key="{e2793696-aca2-4454-9059-d2b398056ec4}" value="Creating permanent devices"/>
+	<Message description="Feature: OverrideParameters (TCP Serial Ports)" key="{0b33a654-b287-4dc6-8e70-bed479699058}" value="Overriding TCP/IP port parameters" revision="1"/>
+	<Message description="Feature: PermanentDevices (TCP Serial Ports)" key="{e2793696-aca2-4454-9059-d2b398056ec4}" value="Creating permanent devices"/>
 
 	<!-- CSP -->
 	<Message description="Feature: CreateScriptPorts (Script Serial Ports)" key="{69cb835b-a1e5-405e-b3bc-35fb66352df5}" value="Creating script ports"/>
@@ -536,7 +536,7 @@
 		<Param name="build" format="w4arf0"/>
 	</Message>
 	
-	<Message key="DownloadError" description="Upgrade downloading error" value="A following error occurred during downloading upgrade: {error} ({code}). Please try again later or visit our web site to download latest version.">
+	<Message key="DownloadError" description="Upgrade downloading error" value="The following error occurred while downloading the upgrade: {error} ({code}). Please try again later or visit our web site to download the latest version.">
 		<Param name="error"/>
 		<Param name="code" format="ub016x"/>
 	</Message>
@@ -756,6 +756,7 @@
 	<Message key="Default Compatibility Options" description="Window title: Default Compatibility Options"/>
 	<Message key="Ignore invalid special characters" description="Checkbox: Ignore invalid special characters"/>
 	<Message key="Ignore transmit queue clear purge requests" value="Ignore clear output buffer requests" description="Checkbox: Ignore transmit queue clear purge requests"/>
+	<Message key="Force synchronous write requests" description="Checkbox: Force synchronous write requests"/>
 
 	<Message key="ScriptValidationError" description="Script validation error" value="Script validation failed with following error(s):\n\n{errors}">
 		<Param name="errors" />
