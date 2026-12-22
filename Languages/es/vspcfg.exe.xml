@@ -466,7 +466,7 @@
     <Item value="Crea un nuevo puerto serie virtual en modo escucha. Aceptará conexiones entrantes para formar un puente remoto." revision="0" />
   </Enumeration>
   <Enumeration key="PipePortModule">
-    <Item value="Puertos conectados a canalizaciones" revision="0" />
+    <Item value="Puertos de canalización" revision="0" />
     <Item value="Crear puerto de canalización" revision="0" />
   <Item value=""/>
     <Item value="Crear nuevo puerto serie virtual conectado a una canalización con nombre." revision="0" />
