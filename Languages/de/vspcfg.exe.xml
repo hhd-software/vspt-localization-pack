@@ -49,7 +49,6 @@
   <Message key="{eae873d4-7d48-4b01-a296-7ffa6a677fc8}" value="Pipe-Ports erstellen" revision="0" />
   <Message key="{4c9a297e-a5ae-48a1-ba7d-9178995160c3}" value="Ändern von Portnamen" revision="0" />
   <Message key="{8d2a0127-1dc6-4d14-a907-9a690b26a56f}" value="Ändern von Gerätenamen" revision="0" />
-  <Message key="{cac61184-9e0e-4379-ae2c-c3a56977c3c9}" value="API" revision="0" />
   <Message key="{d57683b7-9e4c-413d-8446-5ef88c05f3b2}" value="Mehrere Geräte erstellen" revision="0" />
   <Message key="{ae2ceb67-4efa-46c4-a97e-18efd356d297}" value="Remote-Brücken erstellen" revision="0" />
   <Message key="{1b7b93a4-3852-455d-b181-5049a20fed2a}" value="Dateianschlüsse erstellen" revision="0" />
@@ -62,20 +61,17 @@
   <Message key="{aae1254e-05df-4f6f-a519-a060dda04a54}" value="Remote-Ports erstellen" revision="0" />
   <Message key="{e2b40a89-739d-437b-906b-eca61ac6d5d0}" value="Ändern von Portnamen" revision="0" />
   <Message key="{94bc24f9-b318-4d17-9c95-da25763087da}" value="Ändern von Gerätenamen" revision="0" />
-  <Message key="{9fb35f90-b1a3-4c73-9230-d9f03e2ec35a}" value="API" revision="0" />
   <Message key="{4495d27b-9323-434e-a7e4-8f9fab9d884b}" value="Mehrere Geräte erstellen" revision="0" />
   <Message key="{c55f1966-dc7d-4757-a8ef-f30f2f187b96}" value="Erstellen permanenter Geräte" revision="0" />
   <Message key="{daaeafd8-9084-4a36-b4ea-81a0286d6320}" value="Gemeinsame Ports erstellen" revision="0" />
   <Message key="{4805406b-5e75-4d8f-b0d0-d61d8dae6eb2}" value="Ändern von Portnamen" revision="0" />
   <Message key="{590f5d07-3520-4898-9e57-527ea667e609}" value="Ändern von Gerätenamen" revision="0" />
-  <Message key="{6daaa039-952f-43ac-bbf1-a5a45271f16c}" value="API" revision="0" />
   <Message key="{7dc52425-fca6-464b-a1f1-aa6c9da81695}" value="Mehrere Geräte erstellen" revision="0" />
   <Message key="{e3eceee9-26a2-437d-9c2f-bda7463943f2}" value="Gemeinsame Portparameter außer Kraft setzen" revision="1" />
   <Message key="{0f7ea848-cb98-4bd4-9016-f52dac452044}" value="Erstellen permanenter Geräte" revision="0" />
   <Message key="{967efb2c-4841-43ce-a58f-cc7317a8c25f}" value="Alias-Ports erstellen" revision="1" />
   <Message key="{e21a9350-4fec-4461-82a7-e0f1835727e3}" value="Ändern von Portnamen" revision="0" />
   <Message key="{e2555e0d-1c64-4592-a11c-af28f62129c5}" value="Ändern von Gerätenamen" revision="0" />
-  <Message key="{daff310f-6a62-4d75-adfb-842d0e2d401f}" value="API" revision="0" />
   <Message key="{299285eb-7f87-4953-9ad0-8df31be6e5f7}" value="Mehrere Geräte erstellen" revision="0" />
   <Message key="{4ead1b46-5c58-4705-9406-e5b49a8ec19b}" value="Alias-Portparameter außer Kraft setzen" revision="1" />
   <Message key="{64561db3-0f50-4427-aef9-455ffb017084}" value="Erstellen permanenter Geräte" revision="0" />
@@ -325,7 +321,7 @@
     <Item value="&amp;Aktualisieren" revision="0" />
     <Item value="Aktualisieren Sie die Liste der Geräte" revision="0" />
   </Enumeration>
-  <Enumeration key="ViewOptions">
+  <Enumeration key="ViewOptions" revision="1">
     <Item value="Standard-&amp;Kompatibilitätsoptionen…" revision="1" />
     <Item value="VSPT-Standardkompatibilitätsoptionen konfigurieren" revision="1" />
   </Enumeration>
@@ -400,85 +396,85 @@
   <Enumeration key="RemotePortModule">
     <Item value="Remote-Ports" revision="0" />
     <Item value="Remote-Port verbinden" revision="0" />
-    <Item value="infographics/remote-port.svg" revision="0" />
+  <Item value=""/>
     <Item value="Erstellen Sie einen neuen virtuellen seriellen Port, der als ein weiterer serieller Port fungiert, der physisch mit einem anderen Computer verbunden ist." revision="0" />
   </Enumeration>
   <Enumeration key="RemotePortServerModule">
-    <Item value="Remote Serial Ports Server" revision="0" />
+    <Item value="Remote-Anschlüsse Server" revision="0" />
     <Item value="COM-Ports gemeinsam nutzen" revision="0" />
-    <Item value="infographics/remote-port-server.svg" revision="0" />
+  <Item value=""/>
     <Item value="Konfigurieren Sie den HHD Software Remote Serial Ports Server, eine Anwendung, die lokale serielle Ports über ein Netzwerk freigibt." revision="0" />
   </Enumeration>
   <Enumeration key="TcpPortServerModule">
-    <Item value="RFC2217 TCP/IP Serial Ports Server" revision="0" />
+    <Item value="TCP/IP Serielle Anschlüsse Server" revision="0" />
     <Item value="COM-Ports über TCP/IP freigeben" revision="0" />
-    <Item value="infographics/tcp-port-server.svg" revision="0" />
+  <Item value=""/>
     <Item value="Konfigurieren Sie den HHD Software TCP/IP Serial Ports Server, eine Anwendung, die lokale serielle Ports als TCP/IP-Endpunkte für die Verwendung über ein Netzwerk bereitstellt." revision="0" />
   </Enumeration>
   <Enumeration key="SharedPortModule">
     <Item value="Gemeinsam genutzte Ports" revision="0" />
     <Item value="Gemeinsamen-Port erstellen" revision="0" />
-    <Item value="infographics/shared-port.svg" revision="0" />
+  <Item value=""/>
     <Item value="Erstellen Sie einen neuen virtuellen seriellen Port, der den gemeinsamen Zugriff auf einen lokalen seriellen Port ermöglicht." revision="0" />
   </Enumeration>
   <Enumeration key="SplittedPortModule">
     <Item value="Aufgeteilte Ports" revision="0" />
     <Item value="Port aufteilen" revision="0" />
-    <Item value="infographics/splitted-port.svg" revision="0" />
+  <Item value=""/>
     <Item value="Aufteilung eines vorhandenen seriellen Ports in mehrere virtuelle serielle Ports, die alle einen gemeinsamen Zugriff auf den ursprünglichen Port ermöglichen." revision="0" />
   </Enumeration>
   <Enumeration key="AliasPortModule">
     <Item value="Alias-Ports" revision="0" />
     <Item value="Port-Alias erstellen" revision="0" />
-    <Item value="infographics/alias-port.svg" revision="0" />
+  <Item value=""/>
     <Item value="Erstellen Sie einen neuen virtuellen seriellen Port, der ein Alias eines vorhandenen seriellen Ports sein wird." revision="0" />
   </Enumeration>
   <Enumeration key="VUSBAdModule">
-    <Item value="Entfernte USB-Geräte" revision="0" />
+    <Item value="Entfernte USB" revision="0" />
     <Item value="USB-Übertragung über Netzwerk" revision="0" />
-    <Item value="" revision="0" />
+  <Item value=""/>
     <Item value="Geben Sie ein lokales USB-Gerät frei, das von einem entfernten Computer verwendet werden soll, oder verbinden Sie ein entferntes USB-Gerät mit diesem Computer." revision="0" />
   </Enumeration>
   <Enumeration key="TcpPortModule">
     <Item value="TCP/IP-Ports (RFC2217, Raw)" revision="0" />
     <Item value="TCP/IP COM-Port erstellen" revision="0" />
-    <Item value="infographics/tcp-port.svg" revision="0" />
+  <Item value=""/>
     <Item value="Erstellen Sie einen neuen virtuellen seriellen Port, der eine Verbindung zu einem entfernten TCP/IP-Server über RFC2217 oder Raw-Protokolle herstellt" revision="0" />
   </Enumeration>
   <Enumeration key="ScriptPortModule">
     <Item value="Skript-Ports" revision="0" />
     <Item value="Skript Serieller Port erstellen" revision="0" />
-    <Item />
+  <Item value=""/>
     <Item value="Erstellen Sie einen neuen virtuellen seriellen Port, der von einer Benutzerskriptdatei (geschrieben in TypeScript oder JavaScript) unterstützt wird." revision="0" />
   </Enumeration>
   <Enumeration key="LocalBridgeModule">
     <Item value="Lokale-Brücken" revision="0" />
     <Item value="Lokale-Brücke erstellen" revision="0" />
-    <Item value="infographics/local-bridge.svg" revision="0" />
+  <Item value=""/>
     <Item value="Erstellen Sie ein Paar virtueller serieller Ports, die über ein virtuelles Nullmodemkabel miteinander verbunden sind." revision="0" />
   </Enumeration>
   <Enumeration key="RemoteBridgeModule">
     <Item value="Remote-Brücken" revision="0" />
     <Item value="Remote-Brücke erstellen" revision="0" />
-    <Item value="infographics/remote-bridge.svg" revision="0" />
+  <Item value=""/>
     <Item value="Erstellen Sie einen neuen virtuellen seriellen Port und verbinden Sie ihn mit dem entfernten Abhör-Port, so dass eine entfernte Brücke entsteht: ein Paar virtueller Ports, die über ein virtuelles Nullmodemkabel miteinander verbunden sind." revision="0" />
   </Enumeration>
   <Enumeration key="ListeningPortModule">
     <Item value="Abhör-Port" revision="0" />
     <Item value="Abhör-Port erstellen" revision="0" />
-    <Item value="infographics/listening-port.svg" revision="0" />
+  <Item value=""/>
     <Item value="Erstellen Sie einen neuen virtuellen seriellen Port im Abhörmodus. Er nimmt eingehende Verbindungen an, um eine entfernte Brücke zu bilden." revision="0" />
   </Enumeration>
   <Enumeration key="PipePortModule">
     <Item value="Mit Pipes Verbundene Ports" revision="0" />
     <Item value="Pipe-Port erstellen" revision="0" />
-    <Item value="infographics/pipe-port.svg" revision="0" />
+  <Item value=""/>
     <Item value="Erstellen eines neuen virtuellen seriellen Ports, der mit einer benannten Pipe verbunden ist." revision="0" />
   </Enumeration>
   <Enumeration key="FilesPortModule">
     <Item value="Mit Dateien verbundene Ports" revision="0" />
     <Item value="Datei-Port erstellen" revision="0" />
-    <Item value="infographics/local-bridge.svg" revision="0" />
+  <Item value=""/>
     <Item value="Erstellen Sie einen neuen virtuellen seriellen Port, der durch zwei Dateien gesichert ist." revision="0" />
   </Enumeration>
   <Enumeration key="PinoutsHelp">
@@ -512,7 +508,7 @@
     <Item value="Software (Xon/Xoff)" revision="0" />
     <Item value="Hardware" revision="0" />
   </Enumeration>
-  <Enumeration key="LicenseState">
+  <Enumeration key="LicenseState" revision="1">
     <Item value="Kostenlos, die Testphase ist noch nicht gestartet." revision="1" />
     <Item value="Kostenlos, Probezeit endet in {days} Tagen." revision="1" />
     <Item value="Kostenlos, die Probezeit ist vorbei." revision="1" />

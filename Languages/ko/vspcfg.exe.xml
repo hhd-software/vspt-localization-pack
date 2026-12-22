@@ -1,0 +1,532 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Language xmlns="http://www.hhdsoftware.com/schemas/langset/1.0.xsd">
+  <Message key="error_title" value="오류" revision="0" />
+  <Message key="Remote port is already connected." value="원격 포트가 이미 연결되어 있습니다." revision="0" />
+  <Message key="CredentialsInvalid" value="제공된 자격 증명이 잘못되었습니다: {message} ({code})\n\n그래도 사용하시겠습니까?" revision="0" />
+  <Message key="ErrorConnectingServer" value="서버 {name} 연결 중 오류 {code}: {message}" revision="0" />
+  <Message key="ErrorCreatingDevice" value="장치 생성 중 오류: {message} ({code})" revision="0" />
+  <Enumeration key="FileExit">
+    <Item value="종료" revision="0" />
+    <Item value="응용 프로그램 종료" revision="0" />
+  </Enumeration>
+  <Enumeration key="EditCopy">
+    <Item value="복사" revision="0" />
+    <Item value="선택 항목을 클립보드에 복사" revision="0" />
+  </Enumeration>
+  <Enumeration key="MenuFile">
+    <Item value="장치" revision="0" />
+    <Item value="파일 메뉴" revision="0" />
+  </Enumeration>
+  <Enumeration key="MenuCreate">
+    <Item value="만들기" revision="0" />
+    <Item value="만들기 메뉴" revision="0" />
+  </Enumeration>
+  <Enumeration key="MenuHelp">
+    <Item value="도움말" revision="0" />
+    <Item value="도움말 메뉴" revision="0" />
+  </Enumeration>
+  <Enumeration key="MenuView">
+    <Item value="보기" revision="0" />
+    <Item value="보기 메뉴" revision="0" />
+  </Enumeration>
+  <Enumeration key="ViewHideEmptyGroups">
+    <Item value="빈 그룹 숨기기" revision="0" />
+    <Item value="빈 그룹 숨기기" revision="0" />
+  </Enumeration>
+  <Enumeration key="ViewHideServers">
+    <Item value="서버 링크 숨기기" revision="0" />
+    <Item value="서버 링크 숨기기" revision="0" />
+  </Enumeration>
+  <Enumeration key="ViewCategories">
+    <Item value="분류" revision="0" />
+    <Item value="표시할 장치 분류 제어" revision="0" />
+  </Enumeration>
+  <Enumeration key="ViewShowVsp">
+    <Item value="가상 시리얼 포트" revision="0" />
+    <Item value="가상 시리얼 포트 분류 사용" revision="0" />
+  </Enumeration>
+  <Message key="open.cat.ViewShowVsp" value="가상 시리얼 포트 분류 열기" revision="0" />
+  <Enumeration key="ViewShowRsp">
+    <Item value="원격 시리얼 포트" revision="0" />
+    <Item value="원격 시리얼 포트 분류 사용" revision="0" />
+  </Enumeration>
+  <Message key="open.cat.ViewShowRsp" value="원격 시리얼 포트 분류 열기" revision="0" />
+  <Enumeration key="ViewShowSsp">
+    <Item value="공유 시리얼 포트" revision="0" />
+    <Item value="공유 시리얼 포트 분류 사용" revision="0" />
+  </Enumeration>
+  <Message key="open.cat.ViewShowSsp" value="공유 시리얼 포트 분류 열기" revision="0" />
+  <Enumeration key="ViewShowNsp">
+    <Item value="네트워크 시리얼 포트" revision="0" />
+    <Item value="네트워크 시리얼 포트 분류 사용" revision="0" />
+  </Enumeration>
+  <Message key="open.cat.ViewShowNsp" value="네트워크 시리얼 포트 분류 열기" revision="0" />
+  <Enumeration key="ViewShowCsp">
+    <Item value="사용자 정의 시리얼 포트" revision="0" />
+    <Item value="사용자 정의 시리얼 포트 분류 사용" revision="0" />
+  </Enumeration>
+  <Message key="open.cat.ViewShowCsp" value="사용자 정의 시리얼 포트 분류 열기" revision="0" />
+  <Enumeration key="ViewShowAds">
+    <Item value="관련 제품" revision="0" />
+    <Item value="관련 제품 블록" revision="0" />
+  </Enumeration>
+  <Message key="open.cat.ViewShowAds" value="관련 제품 분류 열기" revision="0" />
+  <Enumeration key="ViewRefresh">
+    <Item value="새로 고침" revision="0" />
+    <Item value="장치 목록 새로 고침" revision="0" />
+  </Enumeration>
+  <Enumeration key="ViewOptions" revision="1">
+    <Item value="기본 호환성 옵션…" revision="1" />
+    <Item value="VSPT 기본 호환성 옵션 구성" revision="1" />
+  </Enumeration>
+  <Enumeration key="HelpView">
+    <Item value="도움말 보기…" revision="0" />
+    <Item value="설명서 표시" revision="0" />
+  </Enumeration>
+  <Enumeration key="HelpAbout">
+    <Item value="정보…" revision="0" />
+    <Item value="프로그램 정보 표시" revision="0" />
+  </Enumeration>
+  <Message key="About title" value="{product} 정보" revision="0" />
+  <Enumeration key="HelpLicenseManagement">
+    <Item value="라이선스 관리…" revision="0" />
+    <Item value="설치된 라이선스 관리" revision="0" />
+  </Enumeration>
+  <Enumeration key="HelpMonitorThesePorts">
+    <Item value="이 포트 모니터링…" revision="0" />
+    <Item value="포트 모니터링 솔루션 다운로드" revision="0" />
+  </Enumeration>
+  <Enumeration key="FileCreateListeningPort">
+    <Item value="수신 대기 포트 만들기…" revision="0" />
+    <Item value="수신 대기 포트 만들기" revision="0" />
+  </Enumeration>
+  <Enumeration key="FileCreateLocalBridge">
+    <Item value="로컬 브리지 만들기…" revision="0" />
+    <Item value="로컬 브리지 만들기" revision="0" />
+  </Enumeration>
+  <Enumeration key="FileCreatePipePort">
+    <Item value="파이프 포트 만들기…" revision="0" />
+    <Item value="파이프 포트 만들기" revision="0" />
+  </Enumeration>
+  <Enumeration key="FileCreateRemoteBridge">
+    <Item value="원격 브리지 만들기…" revision="0" />
+    <Item value="원격 브리지 만들기" revision="0" />
+  </Enumeration>
+  <Enumeration key="FileCreateRemotePort">
+    <Item value="원격 포트 연결…" revision="0" />
+    <Item value="원격 포트 연결" revision="0" />
+  </Enumeration>
+  <Enumeration key="FileCreateSharedPort">
+    <Item value="공유 포트 만들기…" revision="0" />
+    <Item value="공유 포트 만들기" revision="0" />
+  </Enumeration>
+  <Enumeration key="FileCreateSplittedPort">
+    <Item value="포트 분할…" revision="0" />
+    <Item value="포트 분할" revision="0" />
+  </Enumeration>
+  <Enumeration key="FileCreateAliasPort">
+    <Item value="포트 별칭 만들기…" revision="0" />
+    <Item value="포트 별칭 만들기" revision="0" />
+  </Enumeration>
+  <Enumeration key="FileCreateOpenVUSB">
+    <Item value="USB 장치 공유 또는 연결…" revision="0" />
+    <Item value="네트워크를 통해 USB 장치를 공유하거나 연결하려면 Virtual USB Tools를 시작하세요." revision="0" />
+  </Enumeration>
+  <Enumeration key="FileCreateTcpPort">
+    <Item value="TCP/IP 시리얼 포트 만들기…" revision="0" />
+    <Item value="TCP/IP 시리얼 포트 만들기" revision="0" />
+  </Enumeration>
+  <Enumeration key="FileCreateScriptPort">
+    <Item value="스크립트 시리얼 포트 만들기…" revision="0" />
+    <Item value="스크립트 시리얼 포트 만들기" revision="0" />
+  </Enumeration>
+  <Enumeration key="FileTcpServer">
+    <Item value="TCP/IP를 통해 로컬 시리얼 포트 공유…" revision="0" />
+    <Item value="TCP/IP Serial Ports Server 구성 유틸리티 시작" revision="0" />
+  </Enumeration>
+  <Enumeration key="FileRspServer">
+    <Item value="로컬 시리얼 포트 공유…" revision="0" />
+    <Item value="Remote Serial Ports Server 구성 유틸리티 시작" revision="0" />
+  </Enumeration>
+  <Enumeration key="RemotePortModule">
+    <Item value="원격 포트" revision="0" />
+    <Item value="원격 포트 연결" revision="0" />
+  <Item value=""/>
+    <Item value="다른 컴퓨터에 물리적으로 연결된 다른 시리얼 포트처럼 작동하는 새 가상 시리얼 포트 만들기." revision="0" />
+  </Enumeration>
+  <Enumeration key="RemotePortServerModule">
+    <Item value="원격 COM 포트 서버" revision="0" />
+    <Item value="로컬 COM 포트 공유" revision="0" />
+  <Item value=""/>
+    <Item value="로컬 시리얼 포트를 네트워크를 통해 공유하는 응용 프로그램인 HHD Software Remote Serial Ports Server를 구성하세요." revision="0" />
+  </Enumeration>
+  <Enumeration key="TcpPortServerModule">
+    <Item value="TCP/IP COM 포트 서버" revision="0" />
+    <Item value="TCP/IP를 통해 로컬 COM 포트 공유" revision="0" />
+  <Item value=""/>
+    <Item value="로컬 시리얼 포트를 네트워크에서 사용할 수 있는 TCP/IP 엔드포인트로 제공하는 응용 프로그램인 HHD Software TCP/IP Serial Ports Server를 구성하세요." revision="0" />
+  </Enumeration>
+  <Enumeration key="SharedPortModule">
+    <Item value="공유 포트" revision="0" />
+    <Item value="공유 포트 만들기" revision="0" />
+  <Item value=""/>
+    <Item value="로컬 시리얼 포트에 대한 공유 액세스를 제공하는 새 가상 시리얼 포트 만들기." revision="0" />
+  </Enumeration>
+  <Enumeration key="SplittedPortModule">
+    <Item value="분할된 포트" revision="0" />
+    <Item value="포트 분할" revision="0" />
+  <Item value=""/>
+    <Item value="기존 시리얼 포트를 여러 가상 시리얼 포트로 분할합니다. 모든 포트가 원래 포트에 대한 공유 액세스를 제공합니다." revision="0" />
+  </Enumeration>
+  <Enumeration key="AliasPortModule">
+    <Item value="별칭 포트" revision="0" />
+    <Item value="포트 별칭 만들기" revision="0" />
+  <Item value=""/>
+    <Item value="기존 시리얼 포트의 별칭이 되는 새 가상 시리얼 포트 만들기." revision="0" />
+  </Enumeration>
+  <Enumeration key="VUSBAdModule">
+    <Item value="원격 USB 장치" revision="0" />
+    <Item value="네트워크를 통한 USB 장치 전송" revision="0" />
+  <Item value=""/>
+    <Item value="원격 컴퓨터에서 사용할 로컬 USB 장치를 공유하거나 원격 USB 장치를 이 컴퓨터에 연결하세요." revision="0" />
+  </Enumeration>
+  <Enumeration key="TcpPortModule">
+    <Item value="TCP/IP 포트(RFC2217, Raw)" revision="0" />
+    <Item value="TCP/IP 시리얼 포트 만들기" revision="0" />
+  <Item value=""/>
+    <Item value="RFC2217 또는 raw 프로토콜을 통해 원격 TCP/IP 서버에 연결되는 새 가상 시리얼 포트 만들기." revision="0" />
+  </Enumeration>
+  <Enumeration key="ScriptPortModule">
+    <Item value="스크립트 포트" revision="0" />
+    <Item value="스크립트 시리얼 포트 만들기" revision="0" />
+  <Item value=""/>
+    <Item value="사용자 스크립트 파일(TypeScript 또는 JavaScript로 작성)에서 지원되는 새 가상 시리얼 포트 만들기." revision="0" />
+  </Enumeration>
+  <Enumeration key="LocalBridgeModule">
+    <Item value="로컬 브리지" revision="0" />
+    <Item value="로컬 브리지 만들기" revision="0" />
+  <Item value=""/>
+    <Item value="가상 널 모뎀 케이블로 서로 연결된 가상 시리얼 포트 쌍 만들기." revision="0" />
+  </Enumeration>
+  <Enumeration key="RemoteBridgeModule">
+    <Item value="원격 브리지" revision="0" />
+    <Item value="원격 브리지 만들기" revision="0" />
+  <Item value=""/>
+    <Item value="새 가상 시리얼 포트 만들고 원격 수신 대기 포트에 연결하여 원격 브리지(가상 널 모뎀 케이블로 서로 연결된 가상 포트 쌍)를 형성하세요." revision="0" />
+  </Enumeration>
+  <Enumeration key="ListeningPortModule">
+    <Item value="수신 대기 포트" revision="0" />
+    <Item value="수신 대기 포트 만들기" revision="0" />
+  <Item value=""/>
+    <Item value="수신 대기 모드의 새 가상 시리얼 포트 만들기. 원격 브리지를 형성하기 위해 인바운드 연결을 수락합니다." revision="0" />
+  </Enumeration>
+  <Enumeration key="PipePortModule">
+    <Item value="파이프에 연결된 포트" revision="0" />
+    <Item value="파이프 포트 만들기" revision="0" />
+  <Item value=""/>
+    <Item value="명명된 파이프에 연결된 새 가상 시리얼 포트 만들기." revision="0" />
+  </Enumeration>
+  <Enumeration key="FilesPortModule">
+    <Item value="파일에 연결된 포트" revision="0" />
+    <Item value="파일 포트 만들기" revision="0" />
+  <Item value=""/>
+    <Item value="두 개의 파일에서 지원되는 새 가상 시리얼 포트 만들기." revision="0" />
+  </Enumeration>
+  <Message key="Title" value="HHD Software Virtual Serial Port Tools" revision="0" />
+  <Message key="SharedPortDescription" value="새로 만든 [[[bCOM{local port}]]]이(가) 기존 [[[b{source device}]]]처럼 작동하지만 여러 번 열 수 있습니다." revision="0" />
+  <Message key="AliasPortDescription" value="새로 만든 [[[bCOM{local port}]]]이(가) [[[b{source device}]]]의 별칭으로 작동합니다." revision="0" />
+  <Message key="CannotSharePortDescription" value="선택한 장치는 이미 [[[bCOM{port}]]](으)로 공유 중입니다." revision="0" />
+  <Message key="AlreadySharedEntry" value="{device} (COM{shared port}(으)로 공유됨)" revision="0" />
+  <Message key="Full Control" value="전체 제어" revision="0" />
+  <Message key="Connect to server" value="연결" revision="0" />
+  <Message key="Security Title" value="수신 대기 포트 보안" revision="0" />
+  <Message key="DownloadServer" value="필요한 구성 요소가 설치되어 있지 않습니다. 설치 프로그램을 열어 누락된 구성 요소를 설치하시겠습니까?" revision="0" />
+  <Message key="bscp out of range" value="BSCp는 0보다 크거나 같고 50%보다 작거나 같아야 합니다." revision="0" />
+  <Enumeration key="PinoutsHelp">
+    <Item value="핀을 클릭하여 핀아웃 설정을 사용자 정의하세요." revision="0" />
+    <Item value="갈색 핀을 클릭하여 초록색 핀으로 드래그하면 링크가 생성됩니다." revision="0" />
+  </Enumeration>
+  <Enumeration key="PinsHelpTooltips">
+    <Item value="데이터 단말 준비" revision="0" />
+    <Item value="데이터 세트 준비" revision="0" />
+    <Item value="데이터 반송파 검출" revision="0" />
+    <Item value="전송 요청" revision="0" />
+    <Item value="전송 준비" revision="0" />
+    <Item value="링 인디케이터" revision="0" />
+    <Item value="데이터 전송" revision="0" />
+    <Item value="데이터 수신" revision="0" />
+  </Enumeration>
+  <Message key="PinSchemes" value="핀아웃 구성" revision="0" />
+  <Message key="Predefined scheme can't be overwritten" value="오류: 기본 구성은 덮어쓸 수 없습니다." revision="0" />
+  <Message key="OverwriteScheme" value="구성을 {scheme}(으)로 덮어쓰시겠습니까?" revision="0" />
+  <Message key="SchemeNameTooLong" value="오류: 구성 이름이 너무 깁니다. 구성 이름의 최대 길이는 100자입니다." revision="0" />
+  <Message key="DeleteSchemeError" value="오류: 기본 구성은 삭제할 수 없습니다." revision="0" />
+  <Message key="Don't override" value="재정의하지 않음" revision="0" />
+  <Message key="Banner" value="기본값 사용" revision="0" />
+  <Message key="Pipe name banner" value="파이프 이름 형식: \\\\&lt;servername&gt;\pipe\&lt;pipename&gt;" revision="0" />
+  <Enumeration key="Parity">
+    <Item value="없음" revision="0" />
+    <Item value="홀수" revision="0" />
+    <Item value="짝수" revision="0" />
+    <Item value="마크" revision="0" />
+    <Item value="스페이스" revision="0" />
+  </Enumeration>
+  <Enumeration key="StopBits">
+    <Item value="1" revision="0" />
+    <Item value="1.5" revision="0" />
+    <Item value="2" revision="0" />
+  </Enumeration>
+  <Enumeration key="FlowControl">
+    <Item value="없음" revision="0" />
+    <Item value="소프트웨어 (XON/XOFF)" revision="0" />
+    <Item value="하드웨어" revision="0" />
+  </Enumeration>
+  <Message key="NagFreeTitle" value="기능을 사용할 수 없음" revision="0" />
+  <Message key="Purchase extended version" value="확장 버전 받기" revision="0" />
+  <Message key="Extend your plan" value="업그레이드 플랜 연장" revision="0" />
+  <Message key="FreeVersionNagText1" value="{feature} 기능은 무료 버전에 포함되지 않습니다.\n\n무료 버전의 제한된 기능으로 계속 사용하거나, 14일 동안 확장 기능을 무료로 체험해 볼 수 있습니다." revision="0" />
+  <Message key="FreeVersionNagText2" value="{feature} 기능은 무료 버전에 포함되지 않습니다.\n\n무료 버전의 제한된 기능으로 계속 사용하거나 확장 버전으로 업그레이드할 수 있습니다." revision="0" />
+  <Message key="PurchasedVersionNagText" value="{feature} 기능은 현재 에디션에 포함되지 않습니다.\n\n현재 에디션의 기능으로 계속 사용하거나 확장 버전으로 업그레이드할 수 있습니다." revision="0" />
+  <Message key="UpgradePlanExpiredNagText" value="업그레이드 플랜이 만료되었습니다. 현재 버전을 계속 사용하면 무료 에디션의 기능만 사용할 수 있습니다. {feature} 기능은 무료 에디션에 포함되지 않습니다.\n\n무료 에디션의 기능으로 계속 사용하거나 업그레이드 플랜을 연장할 수 있습니다." revision="0" />
+  <Message key="Trial text: free" value="Virtual Serial Ports의 일부 확장 기능은 체험판이거나 만료되었습니다.\n\n무료 버전의 제한된 기능으로 계속 사용하거나 확장 버전으로 업그레이드할 수 있습니다.\n확장 기능을 구매하면 이 화면이 사라집니다." revision="0" />
+  <Message key="Trial text: trial" value="Virtual Serial Ports의 일부 확장 기능은 체험판이며 곧 만료됩니다.\n\n제한된 기능으로 계속 사용하거나 확장 버전으로 업그레이드할 수 있습니다.\n확장 기능을 구매하면 이 화면이 사라집니다." revision="0" />
+  <Message key="Trial text: trialnotstarted" value="이 제품의 무료 버전은 기능 제한이 있습니다.\n\n제한된 기능으로 계속 사용하거나 14일 동안 확장 기능을 무료로 체험해 볼 수 있습니다." revision="0" />
+  <Message key="Trial dialog title: free" value="확장 기능 받기" revision="0" />
+  <Message key="Try extended version" value="확장 버전 체험" revision="0" />
+  <Message key="Try extended functionality" value="확장 기능 체험" revision="0" />
+  <Message key="Purchase extended functionality" value="확장 기능 받기" revision="0" />
+  <Message key="Close this notification" value="이 알림 닫기" revision="0" />
+  <Message key="{6c62d1b2-e416-42c8-b5b8-f290c956737c}" value="로컬 브리지 만들기" revision="0" />
+  <Message key="{eae873d4-7d48-4b01-a296-7ffa6a677fc8}" value="파이프 포트 만들기" revision="0" />
+  <Message key="{4c9a297e-a5ae-48a1-ba7d-9178995160c3}" value="포트 이름 변경" revision="0" />
+  <Message key="{8d2a0127-1dc6-4d14-a907-9a690b26a56f}" value="장치 이름 변경" revision="0" />
+  <Message key="{d57683b7-9e4c-413d-8446-5ef88c05f3b2}" value="여러 장치 만들기" revision="0" />
+  <Message key="{ae2ceb67-4efa-46c4-a97e-18efd356d297}" value="원격 브리지 만들기" revision="0" />
+  <Message key="{1b7b93a4-3852-455d-b181-5049a20fed2a}" value="파일 포트 만들기" revision="0" />
+  <Message key="{2f242dbe-bdf1-43fc-8eaf-35d12c3d23eb}" value="수신 대기 포트 만들기" revision="0" />
+  <Message key="{a4d5d4a8-8422-4427-81f3-97949dd732f1}" value="사용자 정의 핀아웃" revision="0" />
+  <Message key="{bec21bff-44fc-4a90-b8d0-c635384d6096}" value="오버플로 에뮬레이션" revision="0" />
+  <Message key="{10991f32-4c08-4f28-a218-be67cd68e1c7}" value="노이즈 에뮬레이션" revision="0" />
+  <Message key="{06f40e2b-7073-4d4f-95fa-b1768889aad7}" value="영구 브리지 만들기" revision="0" />
+  <Message key="{633fd2b0-6de0-4d5f-98b2-7ed10fb466bb}" value="전송 속도 에뮬레이션" revision="0" />
+  <Message key="{aae1254e-05df-4f6f-a519-a060dda04a54}" value="원격 포트 만들기" revision="0" />
+  <Message key="{e2b40a89-739d-437b-906b-eca61ac6d5d0}" value="포트 이름 변경" revision="0" />
+  <Message key="{94bc24f9-b318-4d17-9c95-da25763087da}" value="장치 이름 변경" revision="0" />
+  <Message key="{4495d27b-9323-434e-a7e4-8f9fab9d884b}" value="여러 장치 만들기" revision="0" />
+  <Message key="{c55f1966-dc7d-4757-a8ef-f30f2f187b96}" value="영구 장치 만들기" revision="0" />
+  <Message key="{daaeafd8-9084-4a36-b4ea-81a0286d6320}" value="공유 포트 만들기" revision="0" />
+  <Message key="{4805406b-5e75-4d8f-b0d0-d61d8dae6eb2}" value="포트 이름 변경" revision="0" />
+  <Message key="{590f5d07-3520-4898-9e57-527ea667e609}" value="장치 이름 변경" revision="0" />
+  <Message key="{7dc52425-fca6-464b-a1f1-aa6c9da81695}" value="여러 장치 만들기" revision="0" />
+  <Message key="{e3eceee9-26a2-437d-9c2f-bda7463943f2}" value="공유 포트 매개변수 재정의" revision="1" />
+  <Message key="{0f7ea848-cb98-4bd4-9016-f52dac452044}" value="영구 장치 만들기" revision="0" />
+  <Message key="{967efb2c-4841-43ce-a58f-cc7317a8c25f}" value="별칭 포트 만들기" revision="1" />
+  <Message key="{e21a9350-4fec-4461-82a7-e0f1835727e3}" value="포트 이름 변경" revision="0" />
+  <Message key="{e2555e0d-1c64-4592-a11c-af28f62129c5}" value="장치 이름 변경" revision="0" />
+  <Message key="{299285eb-7f87-4953-9ad0-8df31be6e5f7}" value="여러 장치 만들기" revision="0" />
+  <Message key="{4ead1b46-5c58-4705-9406-e5b49a8ec19b}" value="별칭 포트 매개변수 재정의" revision="1" />
+  <Message key="{64561db3-0f50-4427-aef9-455ffb017084}" value="영구 장치 만들기" revision="0" />
+  <Message key="{13fd9c7a-b3a9-4481-98c5-8fd0d70277a9}" value="TCP 포트 만들기" revision="1" />
+  <Message key="{573d86c3-5119-416f-827c-df1411cf684a}" value="포트 이름 변경" revision="0" />
+  <Message key="{0b25b462-976d-4bbb-8899-8d1db3928fff}" value="장치 이름 변경" revision="0" />
+  <Message key="{33a0ecd5-0ea7-4b0a-b520-cf84ca81c0e9}" value="API" revision="0" />
+  <Message key="{06954e27-3908-4e76-ba45-f9df20b0b689}" value="여러 장치 만들기" revision="0" />
+  <Message key="{0b33a654-b287-4dc6-8e70-bed479699058}" value="TCP/IP 포트 매개변수 재정의" revision="1" />
+  <Message key="{e2793696-aca2-4454-9059-d2b398056ec4}" value="영구 장치 만들기" revision="0" />
+  <Message key="{69cb835b-a1e5-405e-b3bc-35fb66352df5}" value="스크립트 포트 만들기" revision="0" />
+  <Message key="{a03bb203-36d7-45be-bfcd-66c82ddd7ec6}" value="1KB보다 큰 사용자 정의 스크립트 사용" revision="0" />
+  <Message key="{fff1ff23-ef49-4840-9f10-dce3b0799740}" value="포트 이름 변경" revision="0" />
+  <Message key="{b39cac81-4733-4bfe-9a98-b5a13ae91694}" value="장치 이름 변경" revision="0" />
+  <Message key="{4c452ee5-d186-4cbe-a94c-81b8efa3aafd}" value="여러 장치 만들기" revision="0" />
+  <Message key="{4f145154-b076-441b-9a36-afec0f8084b6}" value="스크립트 포트 매개변수 재정의" revision="0" />
+  <Message key="{948883a4-188c-4676-a214-2370d8c560be}" value="영구 장치 만들기" revision="0" />
+  <Message key="Error creating device" value="장치 만들기에 실패했습니다. 다음 오류:\r\n\n {text} ({code})" revision="0" />
+  <Message key="Error creating bridge" value="브리지 만들기에 실패했습니다. 다음 오류:\r\n\n {text} ({code})" revision="0" />
+  <Message key="error title" value="작업 실패" revision="0" />
+  <Message key="Custom" value="사용자 정의" revision="0" />
+  <Message key="Device creation aborted" value="\n\n장치 만들기를 중단했습니다. 이 작업으로 인해 반쯤 생성되어 사용할 수 없는 장치가 남을 수 있으며, Windows 장치 관리자를 사용하여 수동으로 삭제할 수 있습니다." revision="0" />
+  <Message key="AppTitle" value="HHD Virtual Serial Port Tools{is free?} (무료 버전, 비상업적 용도 전용){?is free}{is trial?} (체험판){?is trial}{is reg noncom?} (비상업적 용도 전용){?is reg noncom}" revision="0" />
+  <Message key="ComNonComSuffix" value="\r\n{comtype}" revision="0" />
+  <Enumeration key="LicenseState" revision="1">
+    <Item value="무료, 체험 기간이 시작되지 않았습니다." revision="1" />
+    <Item value="무료, 체험 기간이 {days}일 후 종료됩니다." revision="1" />
+    <Item value="무료, 체험 기간이 종료되었습니다." revision="1" />
+    <Item value="{edition}\r\n{user} 님에게 등록됨.{non-lu?}\r\n업그레이드 플랜 {future?}만료 예정일{|future}만료일{?future}: {up expiration}.{?non-lu}" revision="1" />
+    <Item value="업그레이드 플랜 만료됨" revision="1" />
+  </Enumeration>
+  <Enumeration key="ComNonCom">
+    <Item value="비상업적 용도로만 사용" revision="0" />
+    <Item value="상업적 사용 허용" revision="0" />
+  </Enumeration>
+  <Message key="LicenseFileFilter" value="라이선스 파일|*.vsptlic|모든 파일|*.*||" revision="1" />
+  <Message key="ScriptFileFilter" value="스크립트 파일|*.ts;*.js|모든 파일|*.*||" revision="0" />
+  <Message key="License has been successfully installed." value="라이선치가 성공적으로 설치되었습니다." revision="0" />
+  <Message key="NewAliasPortTitle" value="포트 별칭 만들기" revision="0" />
+  <Message key="UpgradePrompt" value="Virtual Serial Port Tools 버전 {major}.{minor}.{revision}.{build}을(를) 사용할 수 있습니다. 지금 업그레이드하시겠습니까?" revision="0" />
+  <Message key="DownloadError" value="업그레이드 다운로드 중 다음 오류가 발생했습니다: {error} ({code}). 나중에 다시 시도하거나 웹사이트를 방문하여 최신 버전을 다운로드하세요." revision="0" />
+  <Message key="Library creation failed" value="Virtual Serial Port Tools COM 구성 요소 연결 중 오류: {message} ({code}).\r\n\n응용 프로그램을 다시 설치해 보세요." revision="0" />
+  <Message key="Port not selected" value="분할할 기존 포트를 선택해야 합니다." revision="0" />
+  <Message key="Too few aliases" value="포트에 대해 두 개 이상의 별칭을 추가해야 합니다." revision="0" />
+  <Message key="Export successful" value="선택한 구성이 클립보드에 성공적으로 복사되었습니다." revision="0" />
+  <Message key="RemoteHostCue" value="192.168.0.1 또는 example.com" revision="0" />
+  <Message key="IgnoreInvalidSpecialChars" value="가상 시리얼 포트 장치는 동일한 XON 및 XOFF 문자를 지정하는 잘못된 요청을 무시합니다.\n\n기본적으로 XON = XOFF을 설정하려는 시도는(규격에 따라) 오류를 발생시키며, 이로 인해 레거시 응용 프로그램이 가상 포트를 열지 못할 수 있습니다." revision="0" />
+  <Message key="IgnoreTxClear" value="가상 시리얼 장치는 TXCLEAR 플래그가 있는 시리얼 퍼지 요청을 무시합니다. 이는 전송 대기열에 아직 데이터가 있는 상태에서 응용 프로그램이 요청을 실수로 보내는 경우 원치 않는 동작을 방지합니다." revision="0" />
+  <Message key="ForceSyncWrites" value="모든 쓰기 요청이 동기적으로 완료되도록 합니다. 이는 비동기 쓰기 요청을 보낸 후 완료 대기 없이 항상 동기적으로 완료되는 것으로 가정하는 잘못 알려진 레거시 응용 프로그램 및 라이브러리 문제를 수정합니다. 특히 VB6 런타임 라이브러리의 시리얼 포트 구현에 이러한 잘못된 동작이 있습니다." revision="0" />
+  <Message key="CompatibilityGlobalNote" value="이 창에서 구성된 옵션은 향후 모든 가상 시리얼 포트에 적용되며, 특정 포트 생성 시 해당 포트에 대해 재정의할 수 있습니다." revision="0" />
+  <Message key="CompatibilityEdit" value="기존 장치의 호환성 옵션은 변경할 수 없습니다." revision="0" />
+  <Enumeration key="TcpProtocols">
+    <Item value="RFC2217" revision="0" />
+    <Item value="Raw" revision="0" />
+  </Enumeration>
+  <Message key="All" value="모두" revision="0" />
+  <Message key="Firewall rule" value="HHD Software Virtual Serial Port TCP {address}:{port}" revision="0" />
+  <Message key="Firewall rule description" value="TCP {address}:{port}에서 수신 대기 중인 HHD Software Virtual Serial Port" revision="0" />
+  <Message key="Firewall group" value="HHD Software Virtual Serial Port Tools" revision="0" />
+  <Enumeration key="Timeout values">
+    <Item value="1초" revision="0" />
+    <Item value="5초" revision="0" />
+    <Item value="15초" revision="0" />
+    <Item value="30초" revision="0" />
+  </Enumeration>
+  <Message key="Create Local Bridge" value="로컬 브리지 만들기" revision="0" />
+  <Message key="First port name" value="첫 번째 포트 이름" revision="0" />
+  <Message key="Second port name" value="두 번째 포트 이름" revision="0" />
+  <Message key="Create Remote Bridge" value="원격 브리지 만들기" revision="0" />
+  <Message key="Local port name" value="로컬 포트 이름" revision="0" />
+  <Message key="Remote computer" value="원격 컴퓨터" revision="0" />
+  <Message key="Remote port name" value="원격 포트 이름" revision="0" />
+  <Message key="Permanent" value="영구" revision="0" />
+  <Message key="Login" value="로그인" revision="0" />
+  <Message key="Password" value="비밀번호" revision="0" />
+  <Message key="Domain" value="도메인" revision="0" />
+  <Message key="Create TCP/IP Serial Port" value="TCP/IP 시리얼 포트 만들기" revision="0" />
+  <Message key="Connect to remote endpoint" value="원격 엔드포인트에 연결" revision="0" />
+  <Message key="Listen for incoming connections" value="인바운드 연결 수신 대기" revision="0" />
+  <Message key="Add Firewall exception" value="방화벽 예외 추가" revision="0" />
+  <Message key="TCP Server link" value="원격 컴퓨터에 &lt;a&gt;HHD Software TCP/IP Serial Ports Server&lt;/a&gt;을(를) 다운로드하여 설치하세요.\n또한 RFC2217을 준수하는 모든 TCP/IP 서버가 지원됩니다. TCP/IP 수신 대기 모드의 가상 시리얼 포트에도 연결할 수 있습니다." revision="0" />
+  <Message key="Create local virtual port" value="로컬 가상 포트 만들기" revision="0" />
+  <Message key="Listen on local address" value="로컬 주소에서 수신 대기" revision="0" />
+  <Message key="Local TCP port" value="로컬 TCP 포트" revision="0" />
+  <Message key="Protocol" value="프로토콜" revision="0" />
+  <Message key="Remote host IP address or name" value="원격 호스트 IP 주소 또는 이름" revision="0" />
+  <Message key="Remote TCP port" value="원격 TCP 포트" revision="0" />
+  <Message key="Reconnection timeout, seconds" value="재연결 시간 제한, 초" revision="0" />
+  <Message key="Connect Remote Port" value="원격 포트 연결" revision="0" />
+  <Message key="Discover" value="검색" revision="0" />
+  <Message key="Add Server" value="서버 추가…" revision="0" />
+  <Message key="Remove Server" value="서버 제거" revision="0" />
+  <Message key="Connect" value="연결" revision="0" />
+  <Message key="Remote Server link" value="시리얼 포트를 공유하려면 원격 컴퓨터에 [[[h#[자세한 정보]#HHD Software Remote Serial Ports Server]]]을(를) 설치하세요." revision="0" />
+  <Message key="Select remote port to connect to" value="연결할 원격 포트 선택" revision="0" />
+  <Message key="Domain or server" value="도메인 또는 서버" revision="0" />
+  <Message key="Remote cred info" value="아래에 사용자 자격 증명을 입력하세요. 로컬 시리얼 포트가 열릴 때마다 사용됩니다." revision="0" />
+  <Message key="Split Port" value="포트 분할" revision="0" />
+  <Message key="Select existing device" value="기존 장치 선택" revision="0" />
+  <Message key="Split to (add at least 2 entries)" value="분할 대상(항목을 최소 2개 추가)" revision="0" />
+  <Message key="Split to" value="분할 대상" revision="0" />
+  <Message key="Add new port" value="새 포트 추가" revision="0" />
+  <Message key="Share Local Port" value="공유 포트 만들기" revision="0" />
+  <Message key="Existing device" value="기존 장치" revision="0" />
+  <Message key="Virtual port" value="가상 포트" revision="0" />
+  <Message key="Create Script Port" value="스크립트 포트 만들기" revision="0" />
+  <Message key="Modify Script Port" value="스크립트 포트 수정" revision="0" />
+  <Message key="Script file" value="스크립트 파일 경로" revision="0" />
+  <Message key="Initialization value (optional)" value="초기화 값(선택 사항)" revision="0" />
+  <Message key="Create Listening Port" value="수신 대기 포트 만들기" revision="0" />
+  <Message key="Permissions" value="권한…" revision="0" />
+  <Message key="Port name" value="포트 이름" revision="0" />
+  <Message key="Listening note" value="수신 대기 포트는 원격 브리지 생성을 가능하게 합니다. 수신 대기 포트는 브리지의 서버 측 역할을 합니다. 다른 컴퓨터에서 원격 브리지를 만들어 수신 대기 포트에 연결하세요." revision="0" />
+  <Message key="Create Pipe Port" value="파이프 포트 만들기" revision="0" />
+  <Message key="Create pipe" value="파이프 만들기" revision="0" />
+  <Message key="Pipe name" value="파이프 이름" revision="0" />
+  <Message key="Number of instances" value="인스턴스 수" revision="0" />
+  <Message key="Output buffer size in bytes" value="출력 버퍼 크기(바이트)" revision="0" />
+  <Message key="Input buffer size in bytes" value="입력 버퍼 크기(바이트)" revision="0" />
+  <Message key="Timeout, ms" value="시간 제한, ms" revision="0" />
+  <Message key="Bridge Options" value="브리지 옵션" revision="0" />
+  <Message key="Emulate TX Queue overflow" value="TX 대기열 오버플로 에뮬레이션" revision="0" />
+  <Message key="Emulate line noise" value="라인 노이즈 에뮬레이션" revision="0" />
+  <Message key="Save as" value="다른 이름으로 저장" revision="0" />
+  <Message key="Single bit crossover probability (BSCp):" value="단일 비트 교차 확률(BSCp):" revision="0" />
+  <Message key="Pinout scheme" value="핀아웃 구성" revision="0" />
+  <Message key="Emulation Options" value="에뮬레이션 옵션" revision="0" />
+  <Message key="Pinout" value="핀아웃" revision="0" />
+  <Message key="Emulate baud rate" value="전송 속도 에뮬레이션" revision="0" />
+  <Message key="Save Scheme" value="구성 저장" revision="0" />
+  <Message key="Name" value="이름" revision="0" />
+  <Message key="Shared Port Options" value="공유 포트 옵션" revision="0" />
+  <Message key="Override baud rate" value="전송 속도 재정의" revision="0" />
+  <Message key="Override line parameters" value="라인 매개변수 재정의" revision="0" />
+  <Message key="Override flow control" value="흐름 제어 재정의" revision="0" />
+  <Message key="Override port timeouts" value="포트 시간 제한 재정의" revision="0" />
+  <Message key="Override port parameters" value="포트 매개변수 재정의" revision="0" />
+  <Message key="Read interval timeout" value="읽기 간격 시간 제한" revision="0" />
+  <Message key="Read total multiplier" value="읽기 총 배수" revision="0" />
+  <Message key="Read total constant" value="읽기 총 상수" revision="0" />
+  <Message key="Write total multiplier" value="쓰기 총 배수" revision="0" />
+  <Message key="Write total constant" value="쓰기 총 상수" revision="0" />
+  <Message key="Invalid argument" value="잘못되었거나 누락된 수치입니다." revision="0" />
+  <Message key="Please Wait" value="잠시 기다려 주십시오" revision="0" />
+  <Message key="Please wait while the background operation is being processed" value="백그라운드 작업이 처리되는 동안 잠시 기다려 주십시오…" revision="0" />
+  <Message key="Device Creation Warning" value="장치 생성 경고" revision="0" />
+  <Message key="Create non-permanent device" value="비영구 장치 만들기" revision="0" />
+  <Message key="Free version does not support creation of permanent devices. Virtual serial device you create will become unusable after system restart." value="무료 버전은 영구 장치 생성을 지원하지 않습니다. 생성한 가상 시리얼 장치는 시스템 재시작 후 사용할 수 없게 됩니다." revision="0" />
+  <Message key="Export Configuration" value="구성 내보내기" revision="0" />
+  <Message key="Command Line" value="명령줄" revision="0" />
+  <Message key="Export all devices of the same type" value="동일한 형식의 모든 장치 내보내기" revision="0" />
+  <Message key="This window allows you to export the selected configuration. Select the type of configuration you want to get" value="이 창에서 선택한 구성을 내보낼 수 있습니다. 가져올 구성의 형식을 선택하세요." revision="0" />
+  <Message key="License Management" value="라이선스 관리" revision="0" />
+  <Message key="Install License..." value="라이선스 설치…" revision="0" />
+  <Message key="Download License..." value="라이선스 다운로드…" revision="0" />
+  <Message key="Remove License" value="라이선스 제거" revision="0" />
+  <Message key="Start Trial now!" value="지금 체험 시작!" revision="0" />
+  <Message key="Installed license" value="설치된 라이선스" revision="0" />
+  <Message key="If you need to renew a license, click the &quot;Download License...&quot; button. (Requires login and password)." value="라이선스를 갱신해야 하는 경우 &quot;라이선스 다운로드…&quot; 버튼을 클릭하세요. (로그인 및 비밀번호 필요)." revision="0" />
+  <Message key="If you have already received a license file, click the &quot;Install License...&quot; button." value="라이선스 파일을 이미 받은 경우 &quot;라이선스 설치…&quot; 버튼을 클릭하세요." revision="0" />
+  <Message key="Delete selected configuration" value="선택한 구성 삭제" revision="0" />
+  <Message key="Modify device settings" value="장치 설정 수정" revision="0" />
+  <Message key="days-left" value="제품의 확장 기능을 테스트할 시간이 &lt;span id=&quot;trialdays&quot;&gt;7&lt;/span&gt;일 남았습니다." revision="0" />
+  <Message key="14days" value="제한된 버전을 계속 사용하거나, &lt;span style=&quot;white-space:nowrap&quot;&gt;14일 동안&lt;/span&gt; 먼저 확장 기능을 체험한 다음 무료 버전으로 돌아가실 수 있습니다." revision="0" />
+  <Message key="Evaluation mode timer" value="평가 모드 타이머" revision="0" />
+  <Message key="Virtual Serial Port Tools is currently in evaluation mode." value="Virtual Serial Port Tools가 현재 평가 모드에 있습니다." revision="0" />
+  <Message key="Continue evaluation" value="평가 계속" revision="0" />
+  <Message key="Get extended functionality" value="확장 기능 받기" revision="0" />
+  <Message key="You are currently using feature-limited FREE VERSION of the product. Full version additionally supports:" value="현재 기능 제한이 있는 이 제품의 무료 버전을 사용 중입니다. 전체 버전은 추가로 다음을 지원합니다:" revision="0" />
+  <Message key="Permanent devices." value="영구 장치." revision="0" />
+  <Message key="Remote bridges." value="원격 브리지." revision="0" />
+  <Message key="Custom device names." value="사용자 정의 장치 이름." revision="0" />
+  <Message key="Multiple devices of the same type." value="동일한 형식의 여러 장치." revision="0" />
+  <Message key="Advanced device configuration." value="고급 장치 구성." revision="0" />
+  <Message key="Use for commercial, government or military purposes." value="상업, 정부 또는 군 목적 사용." revision="0" />
+  <Message key="And much more" value="그 외 여러 가지" revision="0" />
+  <Message key="Continue with limited features" value="제한된 기능으로 계속" revision="0" />
+  <Message key="Get extended version" value="확장 버전 받기" revision="0" />
+  <Message key="Your upgrade plan expired!" value="업그레이드 플랜이 만료되었습니다!" revision="0" />
+  <Message key="Your upgrade plan has expired. Your license does not support the product version you currently have installed. You can either revert to the previous build or extend your upgrade plan. Extending, you will get:" value="업그레이드 플랜이 만료되었습니다. 라이선스가 현재 설치된 제품 버전을 지원하지 않습니다. 이전 빌드로 돌아가거나 업그레이드 플랜을 연장할 수 있습니다. 연장하면 다음을 사용할 수 있게 됩니다:" revision="0" />
+  <Message key="Immediate access to the newest features." value="최신 기능에 대한 즉시 액세스." revision="0" />
+  <Message key="Priority support and bug fixes." value="우선 지원 및 오류 수정." revision="0" />
+  <Message key="Online license and feature management." value="온라인 라이선스 및 기능 관리." revision="0" />
+  <Message key="Access to discount programs." value="할인 프로그램 액세스." revision="0" />
+  <Message key="If you continue using this product version, only features of a Free Edition will be available for you." value="이 제품 버전을 계속 사용하면 무료 에디션의 기능만 사용할 수 있습니다." revision="0" />
+  <Message key="Extend your upgrade plan" value="업그레이드 플랜 연장" revision="0" />
+  <Message key="Some extended features or Virtual Serial Port Tools are trial and will expire soon." value="일부 확장 기능 또는 Virtual Serial Port Tools가 체험판이며 곧 만료됩니다." revision="0" />
+  <Message key="You may continue with limited functionality or upgrade to the extended version. Purchasing extended functionality will remove this screen." value="제한된 기능으로 계속 사용하거나 확장 버전으로 업그레이드할 수 있습니다. 확장 기능을 구매하면 이 화면이 사라집니다." revision="0" />
+  <Message key="Device Compatibility" value="장치 호환성" revision="0" />
+  <Message key="Compatibility Options" value="호환성 옵션" revision="0" />
+  <Message key="Default Compatibility Options" value="기본 호환성 옵션" revision="0" />
+  <Message key="Ignore invalid special characters" value="잘못된 특수 문자 무시" revision="0" />
+  <Message key="Ignore transmit queue clear purge requests" value="출력 버퍼 지우기 요청 무시" revision="0" />
+  <Message key="Force synchronous write requests" value="동기 쓰기 요청 강제" revision="0" />
+  <Message key="ScriptValidationError" value="스크립트 검증이 다음 오류로 실패했습니다:\n\n{errors}" revision="0" />
+  <Message key="ScriptValidationSeeLog" value="스크립트 실행 실패: 자세한 정보는 로그를 참조하세요" revision="0" />
+  <Message key="ScriptPortTooltip" value="COM{port}\n스크립트 경로: {path}" revision="0" />
+  <Message key="No script description found" value="스크립트에서 설명을 찾을 수 없습니다." revision="0" />
+  <Message key="Device configuration changed" value="장치 구성이 성공적으로 변경되었습니다!" revision="0" />
+  <Message key="Error editing device" value="장치 수정 작업이 다음 오류로 실패했습니다:\r\n\n {text} ({code})" revision="0" />
+  <Message key="New" value="신규" revision="0" />
+  <Message key="Device name" value="장치 이름" revision="0" />
+  <Message key="DeviceNameTemplate" value="{default name}{is legacy?} (레거시){?is legacy}" revision="1" />
+  <Message key="DeviceNameTooLongError" value="장치 이름은 {max}자를 초과할 수 없습니다." revision="0" />
+  <Message key="DeleteRebootPending" value="장치가 삭제되도록 표시되었지만, 완료하려면 시스템을 다시 시작해야 합니다. 가상 시리얼 포트 삭제 시 컴퓨터를 다시 시작해야 하는 일을 피하려면, 삭제하려는 장치가 다른 응용 프로그램이나 다른 [[[b열려 있는]]] 가상 시리얼 포트에서 사용 중이 아닌지 확인하세요.\n\n장치 삭제를 완료하기 위해 지금 컴퓨터를 다시 시작하시겠습니까?\n\n[[[i&quot;아니요&quot;를 클릭하면 시스템이 재시작될 때까지 가상 시리얼 포트가 올바르게 작동하지 않을 수 있습니다.]]]" revision="0" />
+  <Message key="ErrorDeletingDevice" value="장치 삭제 중 오류: {error} ({code})" revision="0" />
+</Language>

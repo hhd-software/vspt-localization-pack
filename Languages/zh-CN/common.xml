@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Language xmlns="http://www.hhdsoftware.com/schemas/langset/1.0.xsd">
+  <Message key="OK" value="确定" revision="0" />
+  <Message key="Cancel" value="取消" revision="0" />
+  <Message key="Yes" value="是" revision="0" />
+  <Message key="No" value="否" revision="0" />
+  <Message key="Retry" value="重试" revision="0" />
+  <Message key="Abort" value="中止" revision="0" />
+  <Message key="Ignore" value="忽略" revision="0" />
+  <Message key="Help" value="帮助" revision="0" />
+  <Message key="Create" value="创建" revision="0" />
+  <Message key="Update" value="更新" revision="0" />
+  <Message key="Options" value="选项…" revision="0" />
+  <Message key="Delete" value="删除" revision="0" />
+  <Message key="Add" value="添加" revision="0" />
+  <Message key="Close" value="关闭" revision="0" />
+  <Message key="Baud rate" value="波特率" revision="0" />
+  <Message key="Data bits" value="数据位" revision="0" />
+  <Message key="Stop bits" value="停止位" revision="0" />
+  <Message key="Flow control" value="流控制" revision="0" />
+  <Message key="PParity" value="奇偶校验" revision="0" />
+  <Message key="Do not display this message anymore" value="不再显示此消息" revision="0" />
+  <Message key="Install" value="&amp;安装" revision="0" />
+  <Message key="Start" value="&amp;启动" revision="0" />
+  <Message key="Error" value="操作错误" revision="0" />
+  <Message key="OperationError" value="错误 {message} ({code})" revision="0" />
+  <Message key="Stop" value="&amp;停止" revision="0" />
+  <Message key="About" value="&amp;关于" revision="0" />
+  <Message key="Status" value="状态" revision="0" />
+  <Message key="Apply" value="应用" revision="0" />
+  <Message key="AboutText" value="[[[b[[[s:120:{name}]]]]]]\n版本 {major}.{minor}.{revision}.{build}\n\n{license}\n\nCopyright ©2018 - 2026 HHD Software Ltd.\n保留所有权利。\n[[[hhttps://hhdsoftware.com]]]" revision="3" />
+  <Message key="Registered License" value="已注册至 [[[b{name}]]]。{non-lu?}\n升级计划{future?}将于 [[[b{up expiration}]]] 到期{|future}已于 [[[b[[[T#[#700]#{up expiration}]]]]]] 过期{?future}。{?non-lu}" revision="0" />
+  <Message key="RegExpired" value="已注册，升级计划已于 {up expiration} 过期，当前生效的是免费许可证。" revision="0" />
+  <Message key="Free license" value="免费许可证" revision="0" />
+  <Message key="Trial License" value="试用许可证。剩余 {days} 天。" revision="0" />
+  <Message key="There was an error installing a license file." value="安装许可证文件时出错。文件可能已损坏或已过期。请检查您的产品许可证和升级计划，登录您的账户并下载新的许可证文件。" revision="0" />
+  <Message key="Invalid buffer size specified" value="指定的缓冲区大小无效。支持的缓冲区大小：4KB .. 10MB。" revision="0" />
+  <Message key="Buffer size hint" value="可选的 TCP 缓冲区大小（字节）" revision="0" />
+  <Message key="TCP buffer size" value="TCP 缓冲区大小" revision="0" />
+  <Message key="LangChanged" value="需要重启 {name} 才能应用语言更改。要立即重启吗？" revision="0" />
+  <Enumeration key="InstallationStatus">
+    <Item value="以独立模式运行" revision="0" />
+    <Item value="未安装" revision="0" />
+    <Item value="已停止" revision="0" />
+    <Item value="正在运行" revision="0" />
+    <Item value="未知" revision="0" />
+  </Enumeration>
+</Language>

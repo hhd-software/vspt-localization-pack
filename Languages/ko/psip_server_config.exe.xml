@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Language xmlns="http://www.hhdsoftware.com/schemas/langset/1.0.xsd">
+  <Message key="Invalid TCP port specified." value="잘못된 TCP 포트가 지정되었습니다." revision="0" />
+  <Message key="UpgradeNotification" value="TCP/IP Serial Ports Server 버전 {major}.{minor}.{revision}.{build}을(를) 사용할 수 있습니다. 지금 업그레이드하시겠습니까?" revision="0" />
+  <Message key="License installation was successful." value="라이선치가 성공적으로 설치되었습니다." revision="0" />
+  <Message key="License Installation" value="라이선스 설치" revision="0" />
+  <Message key="License files|*.vsptlic|" value="라이선스 파일|*.vsptlic|" revision="0" />
+  <Message key="AlreadyListening" value="서버가 이미 TCP 포트 {port}에서 수신 대기하도록 구성되어 있습니다." revision="0" />
+  <Message key="No serial ports detected" value="시리얼 포트가 감지되지 않았습니다" revision="0" />
+  <Message key="Raw" value="Raw" revision="0" />
+  <Message key="PortFormat" value="COM{port}: *:{tcp port} ({is rfc?}RFC2217{|is rfc}RAW{?is rfc}{has overrides?} [{has baud?}{baud}{?has baud},{has size?}{size}{?has size},{has stop?}{stop}{?has stop},{has parity?}{parity}{?has parity},{has flow?}{flow}{?has flow}]{?has overrides})" revision="0" />
+  <Message key="Share New Port" value="새 포트 공유" revision="0" />
+  <Message key="Confirm creation of time-limited shared ports." value="시간 제한이 있는 공유 포트의 생성을 확인합니다." revision="0" />
+  <Message key="FreeNotice" value="무료 버전으로 공유된 포트는 접속 후 30분 동안만 작동합니다. 이후에는 다시 연결해야 합니다." revision="0" />
+  <Message key="Try extended functionality" value="확장 기능 체험" revision="0" />
+  <Message key="Share Port" value="포트 공유" revision="0" />
+  <Message key="Local serial port" value="로컬 시리얼 포트" revision="0" />
+  <Message key="TCP Port" value="TCP 포트" revision="0" />
+  <Message key="Protocol" value="프로토콜" revision="0" />
+  <Message key="Share New Port..." value="새 포트 공유…" revision="0" />
+  <Message key="Stop Sharing" value="공유 중지" revision="0" />
+  <Message key="Remove All" value="모두 제거" revision="0" />
+  <Message key="About" value="프로그램 정보" revision="0" />
+  <Message key="Shared serial ports" value="공유된 시리얼 포트" revision="0" />
+  <Message key="Install License..." value="라이선스 설치…" revision="0" />
+  <Enumeration key="FlowControl">
+    <Item value="없음" revision="0" />
+    <Item value="소프트웨어" revision="0" />
+    <Item value="하드웨어" revision="0" />
+  </Enumeration>
+  <Enumeration key="Parity">
+    <Item value="없음" revision="0" />
+    <Item value="홀수" revision="0" />
+    <Item value="짝수" revision="0" />
+    <Item value="마크" revision="0" />
+    <Item value="스페이스" revision="0" />
+  </Enumeration>
+  <Message key="Specify default port parameters" value="기본 포트 매개변수 지정" revision="0" />
+  <Message key="About TCP/IP Serial Ports Server" value="TCP/IP Serial Ports Server 정보" revision="0" />
+</Language>

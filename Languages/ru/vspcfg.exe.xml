@@ -49,7 +49,6 @@
   <Message key="{eae873d4-7d48-4b01-a296-7ffa6a677fc8}" value="Создание pipe-портов" revision="0" />
   <Message key="{4c9a297e-a5ae-48a1-ba7d-9178995160c3}" value="Изменение имен портов" revision="0" />
   <Message key="{8d2a0127-1dc6-4d14-a907-9a690b26a56f}" value="Изменение имён устройств" revision="0" />
-  <Message key="{cac61184-9e0e-4379-ae2c-c3a56977c3c9}" value="API" revision="0" />
   <Message key="{d57683b7-9e4c-413d-8446-5ef88c05f3b2}" value="Создание множества устройств" revision="0" />
   <Message key="{ae2ceb67-4efa-46c4-a97e-18efd356d297}" value="Создание удалённых мостов" revision="0" />
   <Message key="{1b7b93a4-3852-455d-b181-5049a20fed2a}" value="Создание файловых портов" revision="0" />
@@ -62,20 +61,17 @@
   <Message key="{aae1254e-05df-4f6f-a519-a060dda04a54}" value="Создание удалённых портов" revision="0" />
   <Message key="{e2b40a89-739d-437b-906b-eca61ac6d5d0}" value="Изменение имён портов" revision="0" />
   <Message key="{94bc24f9-b318-4d17-9c95-da25763087da}" value="Изменение имён устройств" revision="0" />
-  <Message key="{9fb35f90-b1a3-4c73-9230-d9f03e2ec35a}" value="API" revision="0" />
   <Message key="{4495d27b-9323-434e-a7e4-8f9fab9d884b}" value="Создание множества устройств" revision="0" />
   <Message key="{c55f1966-dc7d-4757-a8ef-f30f2f187b96}" value="Создание постоянных устройств" revision="0" />
   <Message key="{daaeafd8-9084-4a36-b4ea-81a0286d6320}" value="Создание расшариваемых портов" revision="0" />
   <Message key="{4805406b-5e75-4d8f-b0d0-d61d8dae6eb2}" value="Изменение имён портов" revision="0" />
   <Message key="{590f5d07-3520-4898-9e57-527ea667e609}" value="Изменение имён устройств" revision="0" />
-  <Message key="{6daaa039-952f-43ac-bbf1-a5a45271f16c}" value="API" revision="0" />
   <Message key="{7dc52425-fca6-464b-a1f1-aa6c9da81695}" value="Создание множества устройств" revision="0" />
   <Message key="{e3eceee9-26a2-437d-9c2f-bda7463943f2}" value="Переопределение параметров расшаренного порта" revision="1" />
   <Message key="{0f7ea848-cb98-4bd4-9016-f52dac452044}" value="Создание постоянных устройств" revision="0" />
   <Message key="{967efb2c-4841-43ce-a58f-cc7317a8c25f}" value="Создание портов-псевдонимов" revision="1" />
   <Message key="{e21a9350-4fec-4461-82a7-e0f1835727e3}" value="Изменение имён портов" revision="0" />
   <Message key="{e2555e0d-1c64-4592-a11c-af28f62129c5}" value="Изменение имён устройств" revision="0" />
-  <Message key="{daff310f-6a62-4d75-adfb-842d0e2d401f}" value="API" revision="0" />
   <Message key="{299285eb-7f87-4953-9ad0-8df31be6e5f7}" value="Создание множества устройств" revision="0" />
   <Message key="{4ead1b46-5c58-4705-9406-e5b49a8ec19b}" value="Переопределение параметров порта-псевдонима" revision="1" />
   <Message key="{64561db3-0f50-4427-aef9-455ffb017084}" value="Создание постоянных устройств" revision="0" />
@@ -325,7 +321,7 @@
     <Item value="&amp;Обновить" revision="0" />
     <Item value="Обновить список устройств" revision="0" />
   </Enumeration>
-  <Enumeration key="ViewOptions">
+  <Enumeration key="ViewOptions" revision="1">
     <Item value="Параметры &amp;совместимости по умолчанию…" revision="1" />
     <Item value="Настройка параметров совместимости VSPT по умолчанию" revision="1" />
   </Enumeration>
@@ -400,85 +396,85 @@
   <Enumeration key="RemotePortModule">
     <Item value="Удалённые порты" revision="0" />
     <Item value="Подключить удалённый порт" revision="0" />
-    <Item value="infographics/remote-port.svg" revision="0" />
+  <Item value=""/>
     <Item value="Создайте новый виртуальный последовательный порт, который будет действовать как другой последовательный порт, физически подключённый к другому компьютеру." revision="0" />
   </Enumeration>
   <Enumeration key="RemotePortServerModule">
-    <Item value="Remote Serial Ports Server" revision="0" />
+    <Item value="Сервер удалённых COM портов" revision="0" />
     <Item value="Расшарить локальные COM-порты" revision="0" />
-    <Item value="infographics/remote-port-server.svg" revision="0" />
+  <Item value=""/>
     <Item value="Настройте HHD Software Remote Serial Ports Server, приложение для совместного использования локальных последовательных портов по сети." revision="0" />
   </Enumeration>
   <Enumeration key="TcpPortServerModule">
-    <Item value="RFC2217 TCP/IP Serial Ports Server" revision="0" />
+    <Item value="Сервер COM портов TCP/IP" revision="0" />
     <Item value="Расшарить COM-порты по TCP/IP" revision="0" />
-    <Item value="infographics/tcp-port-server.svg" revision="0" />
+  <Item value=""/>
     <Item value="Настройте HHD Software TCP/IP Serial Ports Server, приложение, которое открывает локальные последовательные порты как конечные точки TCP/IP для использования по сети. " revision="0" />
   </Enumeration>
   <Enumeration key="SharedPortModule">
     <Item value="Расшариваемые порты" revision="0" />
     <Item value="Создать расшариваемый порт" revision="0" />
-    <Item value="infographics/shared-port.svg" revision="0" />
+  <Item value=""/>
     <Item value="Создайте новый виртуальный последовательный порт, который будет предоставлять общий доступ к локальному последовательному порту." revision="0" />
   </Enumeration>
   <Enumeration key="SplittedPortModule">
     <Item value="Разделяемые порты" revision="0" />
     <Item value="Разделить порт" revision="0" />
-    <Item value="infographics/splitted-port.svg" revision="0" />
+  <Item value=""/>
     <Item value="Разделить существующий последовательный порт на несколько виртуальных последовательных портов; все они будут предоставлять общий доступ к исходному порту." revision="0" />
   </Enumeration>
   <Enumeration key="AliasPortModule">
     <Item value="Порты-псевдонимы" revision="0" />
     <Item value="Создать псевдоним порта" revision="0" />
-    <Item value="infographics/alias-port.svg" revision="0" />
+  <Item value=""/>
     <Item value="Создайте новый виртуальный последовательный порт, который будет псевдонимом существующего последовательного порта." revision="0" />
   </Enumeration>
   <Enumeration key="VUSBAdModule">
-    <Item value="Удалённые USB-устройства" revision="0" />
+    <Item value="Удалённые USB" revision="0" />
     <Item value="Расшарить USB по сети" revision="0" />
-    <Item value="" revision="0" />
+  <Item value=""/>
     <Item value="Передайте локальное USB-устройство для использования удалёнными компьютерами или подключите удалённое USB-устройство к этому компьютеру." revision="0" />
   </Enumeration>
   <Enumeration key="TcpPortModule">
     <Item value="Порты TCP/IP (RFC2217, Raw)" revision="0" />
     <Item value="Создать COM-порт TCP/IP" revision="0" />
-    <Item value="infographics/tcp-port.svg" revision="0" />
+  <Item value=""/>
     <Item value="Создать новый виртуальный последовательный порт, который будет подключаться к удалённому TCP/IP-серверу по протоколам RFC2217 или Raw." revision="0" />
   </Enumeration>
   <Enumeration key="ScriptPortModule">
-    <Item value="Скриптовые порты" revision="0" />
+    <Item value="Скрипт-порты" revision="0" />
     <Item value="Создать скриптовый порт" revision="0" />
-    <Item />
+  <Item value=""/>
     <Item value="Создайте новый виртуальный последовательный порт, поддерживаемый пользовательским скриптом (написанным на TypeScript или JavaScript)." revision="0" />
   </Enumeration>
   <Enumeration key="LocalBridgeModule">
     <Item value="Локальные мосты" revision="0" />
     <Item value="Создать локальный мост" revision="0" />
-    <Item value="infographics/local-bridge.svg" revision="0" />
+  <Item value=""/>
     <Item value="Создать пару виртуальных последовательных портов, соединенных между собой виртуальным нуль-модемным кабелем." revision="0" />
   </Enumeration>
   <Enumeration key="RemoteBridgeModule">
     <Item value="Удалённые мосты" revision="0" />
     <Item value="Создать удалённый мост" revision="0" />
-    <Item value="infographics/remote-bridge.svg" revision="0" />
+  <Item value=""/>
     <Item value="Создать новый виртуальный последовательный порт и подключить его к удалённому слушающему порту. Это создаст удалённый мост - пару виртуальных портов, соединенных виртуальным нуль-модемным кабелем." revision="0" />
   </Enumeration>
   <Enumeration key="ListeningPortModule">
     <Item value="Слушающие порты" revision="0" />
     <Item value="Создать слушающий порт" revision="0" />
-    <Item value="infographics/listening-port.svg" revision="0" />
+  <Item value=""/>
     <Item value="Создать новый виртуальный последовательный порт в режиме прослушивания. Он будет принимать входящие соединения для создания удалённого моста." revision="0" />
   </Enumeration>
   <Enumeration key="PipePortModule">
     <Item value="Порты, связанные с именованным каналом" revision="0" />
     <Item value="Создать pipe-порт" revision="0" />
-    <Item value="infographics/pipe-port.svg" revision="0" />
+  <Item value=""/>
     <Item value="Создайте новый виртуальный последовательный порт, подключенный к именованному каналу." revision="0" />
   </Enumeration>
   <Enumeration key="FilesPortModule">
     <Item value="Порты, подключенные к файлам" revision="0" />
     <Item value="Создать файловый порт" revision="0" />
-    <Item value="infographics/local-bridge.svg" revision="0" />
+  <Item value=""/>
     <Item value="Создайте новый виртуальный последовательный порт, работающий с двумя файлами." revision="0" />
   </Enumeration>
   <Enumeration key="PinoutsHelp">
@@ -512,7 +508,7 @@
     <Item value="Программный (Xon/Xoff)" revision="0" />
     <Item value="Аппаратный" revision="0" />
   </Enumeration>
-  <Enumeration key="LicenseState">
+  <Enumeration key="LicenseState" revision="1">
     <Item value="Бесплатная, пробный период ещё не начат." revision="1" />
     <Item value="Бесплатная, пробный период заканчивается через {days} дней." revision="1" />
     <Item value="Бесплатная, пробный период закончился." revision="1" />

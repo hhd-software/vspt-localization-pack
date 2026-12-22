@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Language xmlns="http://www.hhdsoftware.com/schemas/langset/1.0.xsd">
+  <Message key="Remote Serial Ports Server Security" value="Remote Serial Ports Server 보안" revision="0" />
+  <Message key="Connect to server" value="서버에 연결" revision="0" />
+  <Message key="UpgradeNotice" value="Remote Serial Ports Server 버전 {major}.{minor}.{revision}.{build}을(를) 사용할 수 있습니다. 지금 업그레이드하시겠습니까?" revision="0" />
+  <Message key="HHD Software Remote Ports Server Control" value="HHD Software Remote Ports Server 제어" revision="0" />
+  <Message key="Settings" value="설정" revision="0" />
+  <Message key="Share all ports" value="모든 포트 공유" revision="0" />
+  <Message key="Share the following ports:" value="다음 포트 공유:" revision="0" />
+  <Message key="Enable auto-discovery" value="자동 검색 사용" revision="0" />
+  <Message key="Security..." value="보안…" revision="0" />
+  <Message key="About Remote Serial Ports Server" value="Remote Serial Ports Server 정보" revision="0" />
+</Language>

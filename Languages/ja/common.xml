@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Language xmlns="http://www.hhdsoftware.com/schemas/langset/1.0.xsd">
+  <Message key="OK" value="OK" revision="0" />
+  <Message key="Cancel" value="キャンセル" revision="0" />
+  <Message key="Yes" value="はい" revision="0" />
+  <Message key="No" value="いいえ" revision="0" />
+  <Message key="Retry" value="再試行" revision="0" />
+  <Message key="Abort" value="中断" revision="0" />
+  <Message key="Ignore" value="無視" revision="0" />
+  <Message key="Help" value="ヘルプ" revision="0" />
+  <Message key="Create" value="作成" revision="0" />
+  <Message key="Update" value="更新" revision="0" />
+  <Message key="Options" value="オプション…" revision="0" />
+  <Message key="Delete" value="削除" revision="0" />
+  <Message key="Add" value="追加" revision="0" />
+  <Message key="Close" value="閉じる" revision="0" />
+  <Message key="Baud rate" value="ボーレート" revision="0" />
+  <Message key="Data bits" value="データビット" revision="0" />
+  <Message key="Stop bits" value="ストップビット" revision="0" />
+  <Message key="Flow control" value="フロー制御" revision="0" />
+  <Message key="PParity" value="パリティ" revision="0" />
+  <Message key="Do not display this message anymore" value="このメッセージを今後表示しない" revision="0" />
+  <Message key="Install" value="インストール" revision="0" />
+  <Message key="Start" value="開始" revision="0" />
+  <Message key="Error" value="操作エラー" revision="0" />
+  <Message key="OperationError" value="エラー {message} ({code})" revision="0" />
+  <Message key="Stop" value="停止" revision="0" />
+  <Message key="About" value="バージョン情報" revision="0" />
+  <Message key="Status" value="ステータス" revision="0" />
+  <Message key="Apply" value="適用" revision="0" />
+  <Message key="AboutText" value="[[[b[[[s:120:{name}]]]]]]\nバージョン {major}.{minor}.{revision}.{build}\n\n{license}\n\nCopyright ©2018 - 2026 HHD Software Ltd.\n無断複写・転載を禁じます。\n[[[hhttps://hhdsoftware.com]]]" revision="3" />
+  <Message key="Registered License" value="[[[b{name}]]]に登録済みです。{non-lu?}\nアップグレードプランは{future?}[[[b{up expiration}]]]に有効期限が満了します{|future}[[[b[[[T#[#700]#{up expiration}]]]]]]に期限切れになりました{?future}。{?non-lu}" revision="0" />
+  <Message key="RegExpired" value="登録済みですが、アップグレードプランは{up expiration}に期限切れとなり、無料ライセンスが適用されています。" revision="0" />
+  <Message key="Free license" value="無料ライセンス" revision="0" />
+  <Message key="Trial License" value="トライアルライセンス。残り{days}日です。" revision="0" />
+  <Message key="There was an error installing a license file." value="ライセンスファイルのインストール中にエラーが発生しました。ファイルが破損しているか、有効期限が切れている可能性があります。製品ライセンスとアップグレードプランを確認し、アカウントにログインして新しいライセンスファイルをダウンロードしてください。" revision="0" />
+  <Message key="Invalid buffer size specified" value="無効なバッファサイズが指定されています。サポートされるバッファサイズ: 4KB～10MB。" revision="0" />
+  <Message key="Buffer size hint" value="TCPバッファサイズ(任意、バイト単位)" revision="0" />
+  <Message key="TCP buffer size" value="TCPバッファサイズ" revision="0" />
+  <Message key="LangChanged" value="言語変更を適用するには{name}を再起動する必要があります。今すぐ再起動しますか?" revision="0" />
+  <Enumeration key="InstallationStatus">
+    <Item value="スタンドアロンとして実行中" revision="0" />
+    <Item value="未インストール" revision="0" />
+    <Item value="停止中" revision="0" />
+    <Item value="実行中" revision="0" />
+    <Item value="不明" revision="0" />
+  </Enumeration>
+</Language>

@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Language xmlns="http://www.hhdsoftware.com/schemas/langset/1.0.xsd">
+  <Message key="OK" value="확인" revision="0" />
+  <Message key="Cancel" value="취소" revision="0" />
+  <Message key="Yes" value="예" revision="0" />
+  <Message key="No" value="아니요" revision="0" />
+  <Message key="Retry" value="다시 시도" revision="0" />
+  <Message key="Abort" value="중단" revision="0" />
+  <Message key="Ignore" value="무시" revision="0" />
+  <Message key="Help" value="도움말" revision="0" />
+  <Message key="Create" value="만들기" revision="0" />
+  <Message key="Update" value="수정" revision="0" />
+  <Message key="Options" value="옵션…" revision="0" />
+  <Message key="Delete" value="삭제" revision="0" />
+  <Message key="Add" value="추가" revision="0" />
+  <Message key="Close" value="닫기" revision="0" />
+  <Message key="Baud rate" value="전송 속도" revision="0" />
+  <Message key="Data bits" value="데이터 비트" revision="0" />
+  <Message key="Stop bits" value="정지 비트" revision="0" />
+  <Message key="Flow control" value="흐름 제어" revision="0" />
+  <Message key="PParity" value="패리티" revision="0" />
+  <Message key="Do not display this message anymore" value="이 메시지를 다시 표시하지 않음" revision="0" />
+  <Enumeration key="InstallationStatus">
+    <Item value="독립 실행 모드로 실행 중" revision="0" />
+    <Item value="설치되지 않음" revision="0" />
+    <Item value="중지됨" revision="0" />
+    <Item value="실행 중" revision="0" />
+    <Item value="알 수 없음" revision="0" />
+  </Enumeration>
+  <Message key="Install" value="설치" revision="0" />
+  <Message key="Start" value="시작" revision="0" />
+  <Message key="Error" value="작업 오류" revision="0" />
+  <Message key="OperationError" value="오류 {message} ({code})" revision="0" />
+  <Message key="Stop" value="중지" revision="0" />
+  <Message key="About" value="프로그램 정보" revision="0" />
+  <Message key="Status" value="상태" revision="0" />
+  <Message key="Apply" value="적용" revision="0" />
+  <Message key="AboutText" value="[[[b[[[s:120:{name}]]]]]]\n버전 {major}.{minor}.{revision}.{build}\n\n{license}\n\nCopyright ©2018 - 2026 HHD Software Ltd.\n모든 권리 보유.\n[[[hhttps://hhdsoftware.com]]]" revision="3" />
+  <Message key="Registered License" value="[[[b{name}]]]에게 등록됨.{non-lu?}\n업그레이드 플랜 {future?}만료 예정: [[[b{up expiration}]]]{|future}만료됨: [[[b[[[T#[#700]#{up expiration}]]]]]]{?future}.{?non-lu}" revision="0" />
+  <Message key="RegExpired" value="등록됨, 업그레이드 플랜이 {up expiration}에 만료됨. 무료 라이선스가 적용 중입니다." revision="0" />
+  <Message key="Free license" value="무료 라이선스" revision="0" />
+  <Message key="Trial License" value="체험판 라이선스. 남은 기간 {days}일." revision="0" />
+  <Message key="There was an error installing a license file." value="라이선스 파일 설치 중 오류가 발생했습니다. 파일이 손상되었거나 만료되었을 수 있습니다. 제품 라이선스와 업그레이드 플랜을 확인하고 계정에 로그인하여 새 라이선스 파일을 다운로드하세요." revision="0" />
+  <Message key="Invalid buffer size specified" value="잘못된 버퍼 크기가 지정되었습니다. 지원되는 버퍼 크기: 4KB .. 10MB." revision="0" />
+  <Message key="Buffer size hint" value="선택 사항: TCP 버퍼 크기(바이트)" revision="0" />
+  <Message key="TCP buffer size" value="TCP 버퍼 크기" revision="0" />
+  <Message key="LangChanged" value="언어 변경을 적용하려면 {name}을(를) 다시 시작해야 합니다. 지금 다시 시작하시겠습니까?" revision="0" />
+</Language>

@@ -1,0 +1,532 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Language xmlns="http://www.hhdsoftware.com/schemas/langset/1.0.xsd">
+  <Message key="error_title" value="错误" revision="0" />
+  <Message key="Remote port is already connected." value="远程端口已连接。" revision="0" />
+  <Message key="CredentialsInvalid" value="提供的凭据无效：{message} ({code})\n\n仍要使用它们吗？" revision="0" />
+  <Message key="ErrorConnectingServer" value="连接到服务器 {name} 时发生错误 {code}：{message}" revision="0" />
+  <Message key="ErrorCreatingDevice" value="创建设备时出错：{message} ({code})" revision="0" />
+  <Message key="open.cat.ViewShowVsp" value="打开虚拟串口类别" revision="0" />
+  <Message key="open.cat.ViewShowRsp" value="打开远程串口类别" revision="0" />
+  <Message key="open.cat.ViewShowSsp" value="打开共享串口类别" revision="0" />
+  <Message key="open.cat.ViewShowNsp" value="打开网络串口类别" revision="0" />
+  <Message key="open.cat.ViewShowCsp" value="打开自定义串口类别" revision="0" />
+  <Message key="open.cat.ViewShowAds" value="打开相关产品类别" revision="0" />
+  <Message key="About title" value="关于 {product}" revision="0" />
+  <Message key="Title" value="HHD Software Virtual Serial Port Tools" revision="0" />
+  <Message key="SharedPortDescription" value="新创建的 [[[bCOM{local port}]]] 的行为与现有 [[[b{source device}]]] 相同，但可以被多次打开。" revision="0" />
+  <Message key="AliasPortDescription" value="新创建的 [[[bCOM{local port}]]] 将作为 [[[b{source device}]]] 的别名。" revision="0" />
+  <Message key="CannotSharePortDescription" value="所选设备已在作为 [[[bCOM{port}]]] 共享。" revision="0" />
+  <Message key="AlreadySharedEntry" value="{device}（已作为 COM{shared port} 共享）" revision="0" />
+  <Message key="Full Control" value="完全控制" revision="0" />
+  <Message key="Connect to server" value="连接" revision="0" />
+  <Message key="Security Title" value="监听端口安全性" revision="0" />
+  <Message key="DownloadServer" value="未安装所需的组件。要打开安装程序并安装缺失的组件吗？" revision="0" />
+  <Message key="bscp out of range" value="BSCp 必须大于或等于 0 且小于或等于 50%。" revision="0" />
+  <Message key="PinSchemes" value="引脚配置" revision="0" />
+  <Message key="Predefined scheme can't be overwritten" value="错误：无法覆盖预定义方案。" revision="0" />
+  <Message key="OverwriteScheme" value="要覆盖方案 {scheme} 吗？" revision="0" />
+  <Message key="SchemeNameTooLong" value="错误：方案名称过长。方案名称的最大长度为 100 个字符。" revision="0" />
+  <Message key="DeleteSchemeError" value="错误：无法删除预定义方案。" revision="0" />
+  <Message key="Don't override" value="不覆盖" revision="0" />
+  <Message key="Banner" value="使用默认值" revision="0" />
+  <Message key="Pipe name banner" value="管道名称格式：\\\\&lt;servername&gt;\pipe\&lt;pipename&gt;" revision="0" />
+  <Message key="NagFreeTitle" value="功能不可用" revision="0" />
+  <Message key="Purchase extended version" value="获取扩展版" revision="0" />
+  <Message key="Extend your plan" value="延长升级计划" revision="0" />
+  <Message key="FreeVersionNagText1" value="{feature} 功能未包含在免费版中。\n\n您可以继续使用免费版的受限功能，也可以免费试用扩展功能 14 天。" revision="0" />
+  <Message key="FreeVersionNagText2" value="{feature} 功能未包含在免费版中。\n\n您可以继续使用免费版的受限功能，也可以升级到扩展版。" revision="0" />
+  <Message key="PurchasedVersionNagText" value="{feature} 功能未包含在当前版本中。\n\n您可以继续使用当前版本的功能，也可以升级到扩展版。" revision="0" />
+  <Message key="UpgradePlanExpiredNagText" value="您的升级计划已过期。如果您继续使用当前版本，将只能使用免费版的特性。{feature} 功能未包含在免费版中。\n\n您可以继续使用免费版的特性，也可以延长升级计划。" revision="0" />
+  <Message key="Trial text: free" value="虚拟串口的某些扩展功能处于试用状态或已过期。\n\n您可以继续使用免费版的受限功能，也可以升级到扩展版。\n购买扩展功能后将移除此屏幕。" revision="0" />
+  <Message key="Trial text: trial" value="虚拟串口的某些扩展功能处于试用状态，且即将到期。\n\n您可以继续使用受限功能，也可以升级到扩展版。\n购买扩展功能后将移除此屏幕。" revision="0" />
+  <Message key="Trial text: trialnotstarted" value="本产品的免费版具有一组有限的功能。\n\n您可以继续使用受限功能，也可以免费试用扩展功能 14 天。" revision="0" />
+  <Message key="Trial dialog title: free" value="获取扩展功能" revision="0" />
+  <Message key="Try extended version" value="试用扩展版" revision="0" />
+  <Message key="Try extended functionality" value="试用扩展功能" revision="0" />
+  <Message key="Purchase extended functionality" value="获取扩展功能" revision="0" />
+  <Message key="Close this notification" value="关闭此通知" revision="0" />
+  <Message key="{6c62d1b2-e416-42c8-b5b8-f290c956737c}" value="创建本地桥" revision="0" />
+  <Message key="{eae873d4-7d48-4b01-a296-7ffa6a677fc8}" value="创建管道端口" revision="0" />
+  <Message key="{4c9a297e-a5ae-48a1-ba7d-9178995160c3}" value="更改端口名称" revision="0" />
+  <Message key="{8d2a0127-1dc6-4d14-a907-9a690b26a56f}" value="更改设备名称" revision="0" />
+  <Message key="{d57683b7-9e4c-413d-8446-5ef88c05f3b2}" value="创建多个设备" revision="0" />
+  <Message key="{ae2ceb67-4efa-46c4-a97e-18efd356d297}" value="创建远程桥" revision="0" />
+  <Message key="{1b7b93a4-3852-455d-b181-5049a20fed2a}" value="创建文件端口" revision="0" />
+  <Message key="{2f242dbe-bdf1-43fc-8eaf-35d12c3d23eb}" value="创建监听端口" revision="0" />
+  <Message key="{a4d5d4a8-8422-4427-81f3-97949dd732f1}" value="自定义引脚定义" revision="0" />
+  <Message key="{bec21bff-44fc-4a90-b8d0-c635384d6096}" value="模拟溢出" revision="0" />
+  <Message key="{10991f32-4c08-4f28-a218-be67cd68e1c7}" value="模拟噪声" revision="0" />
+  <Message key="{06f40e2b-7073-4d4f-95fa-b1768889aad7}" value="创建永久桥" revision="0" />
+  <Message key="{633fd2b0-6de0-4d5f-98b2-7ed10fb466bb}" value="模拟波特率" revision="0" />
+  <Message key="{aae1254e-05df-4f6f-a519-a060dda04a54}" value="创建远程端口" revision="0" />
+  <Message key="{e2b40a89-739d-437b-906b-eca61ac6d5d0}" value="更改端口名称" revision="0" />
+  <Message key="{94bc24f9-b318-4d17-9c95-da25763087da}" value="更改设备名称" revision="0" />
+  <Message key="{4495d27b-9323-434e-a7e4-8f9fab9d884b}" value="创建多个设备" revision="0" />
+  <Message key="{c55f1966-dc7d-4757-a8ef-f30f2f187b96}" value="创建永久设备" revision="0" />
+  <Message key="{daaeafd8-9084-4a36-b4ea-81a0286d6320}" value="创建共享端口" revision="0" />
+  <Message key="{4805406b-5e75-4d8f-b0d0-d61d8dae6eb2}" value="更改端口名称" revision="0" />
+  <Message key="{590f5d07-3520-4898-9e57-527ea667e609}" value="更改设备名称" revision="0" />
+  <Message key="{7dc52425-fca6-464b-a1f1-aa6c9da81695}" value="创建多个设备" revision="0" />
+  <Message key="{e3eceee9-26a2-437d-9c2f-bda7463943f2}" value="覆盖共享端口参数" revision="1" />
+  <Message key="{0f7ea848-cb98-4bd4-9016-f52dac452044}" value="创建永久设备" revision="0" />
+  <Message key="{967efb2c-4841-43ce-a58f-cc7317a8c25f}" value="创建别名端口" revision="1" />
+  <Message key="{e21a9350-4fec-4461-82a7-e0f1835727e3}" value="更改端口名称" revision="0" />
+  <Message key="{e2555e0d-1c64-4592-a11c-af28f62129c5}" value="更改设备名称" revision="0" />
+  <Message key="{299285eb-7f87-4953-9ad0-8df31be6e5f7}" value="创建多个设备" revision="0" />
+  <Message key="{4ead1b46-5c58-4705-9406-e5b49a8ec19b}" value="覆盖别名端口参数" revision="1" />
+  <Message key="{64561db3-0f50-4427-aef9-455ffb017084}" value="创建永久设备" revision="0" />
+  <Message key="{13fd9c7a-b3a9-4481-98c5-8fd0d70277a9}" value="创建 TCP 端口" revision="1" />
+  <Message key="{573d86c3-5119-416f-827c-df1411cf684a}" value="更改端口名称" revision="0" />
+  <Message key="{0b25b462-976d-4bbb-8899-8d1db3928fff}" value="更改设备名称" revision="0" />
+  <Message key="{33a0ecd5-0ea7-4b0a-b520-cf84ca81c0e9}" value="API" revision="0" />
+  <Message key="{06954e27-3908-4e76-ba45-f9df20b0b689}" value="创建多个设备" revision="0" />
+  <Message key="{0b33a654-b287-4dc6-8e70-bed479699058}" value="覆盖 TCP/IP 端口参数" revision="1" />
+  <Message key="{e2793696-aca2-4454-9059-d2b398056ec4}" value="创建永久设备" revision="0" />
+  <Message key="{69cb835b-a1e5-405e-b3bc-35fb66352df5}" value="创建脚本端口" revision="0" />
+  <Message key="{a03bb203-36d7-45be-bfcd-66c82ddd7ec6}" value="使用大于 1 KB 的自定义脚本" revision="0" />
+  <Message key="{fff1ff23-ef49-4840-9f10-dce3b0799740}" value="更改端口名称" revision="0" />
+  <Message key="{b39cac81-4733-4bfe-9a98-b5a13ae91694}" value="更改设备名称" revision="0" />
+  <Message key="{4c452ee5-d186-4cbe-a94c-81b8efa3aafd}" value="创建多个设备" revision="0" />
+  <Message key="{4f145154-b076-441b-9a36-afec0f8084b6}" value="覆盖脚本端口参数" revision="0" />
+  <Message key="{948883a4-188c-4676-a214-2370d8c560be}" value="创建永久设备" revision="0" />
+  <Message key="Error creating device" value="设备创建失败，错误如下：\r\n\n {text} ({code})" revision="0" />
+  <Message key="Error creating bridge" value="桥创建失败，错误如下：\r\n\n {text} ({code})" revision="0" />
+  <Message key="error title" value="操作失败" revision="0" />
+  <Message key="Custom" value="自定义" revision="0" />
+  <Message key="Device creation aborted" value="\n\n您已中止设备创建。此操作可能留下尚未创建完成且无法使用的设备，您可以使用 Windows 设备管理器手动删除它们。" revision="0" />
+  <Message key="AppTitle" value="HHD Virtual Serial Port Tools{is free?}（免费版，仅限非商业使用）{?is free}{is trial?}（试用版）{?is trial}{is reg noncom?}（仅限非商业使用）{?is reg noncom}" revision="0" />
+  <Message key="ComNonComSuffix" value="\r\n{comtype}" revision="0" />
+  <Message key="LicenseFileFilter" value="许可证文件|*.vsptlic|所有文件|*.*||" revision="1" />
+  <Message key="ScriptFileFilter" value="脚本文件|*.ts;*.js|所有文件|*.*||" revision="0" />
+  <Message key="License has been successfully installed." value="许可证已成功安装。" revision="0" />
+  <Message key="NewAliasPortTitle" value="创建端口别名" revision="0" />
+  <Message key="UpgradePrompt" value="已有 Virtual Serial Port Tools {major}.{minor}.{revision}.{build} 版本可用。要立即升级吗？" revision="0" />
+  <Message key="DownloadError" value="下载升级包时发生以下错误：{error} ({code})。请稍后重试，或访问我们的网站下载最新版本。" revision="0" />
+  <Message key="Library creation failed" value="连接 Virtual Serial Port Tools COM 组件时出错：{message} ({code})。\r\n\n请尝试重新安装应用程序。" revision="0" />
+  <Message key="Port not selected" value="您必须选择一个要拆分的现有端口。" revision="0" />
+  <Message key="Too few aliases" value="您必须至少为该端口添加两个别名。" revision="0" />
+  <Message key="Export successful" value="所选配置已成功放入剪贴板。" revision="0" />
+  <Message key="RemoteHostCue" value="192.168.0.1 或 example.com" revision="0" />
+  <Message key="IgnoreInvalidSpecialChars" value="虚拟串口设备将忽略指定相同 XON 和 XOFF 字符的无效请求。\n\n默认情况下，尝试设置 XON = XOFF 会导致错误（根据规范），这可能会阻止旧版应用程序成功打开虚拟端口。" revision="0" />
+  <Message key="IgnoreTxClear" value="虚拟串口设备将忽略带有 TXCLEAR 标志的串口清除请求。这可以防止在发送队列中仍有数据时应用程序错误地发送此类请求而产生的不良行为。" revision="0" />
+  <Message key="ForceSyncWrites" value="确保所有写入请求同步完成。这修复了那些发出异步写入请求但从不等待其完成（假定它们始终同步完成）的旧版应用程序和库的错误行为。特别是，VB6 运行库中的串口实现就存在这种错误行为。" revision="0" />
+  <Message key="CompatibilityGlobalNote" value="在此窗口中配置的选项将影响所有后续的虚拟串口，并可在创建特定端口时对其进行单独覆盖。" revision="0" />
+  <Message key="CompatibilityEdit" value="无法更改现有设备的兼容性选项。" revision="0" />
+  <Message key="All" value="全部" revision="0" />
+  <Message key="Firewall rule" value="HHD Software Virtual Serial Port TCP {address}:{port}" revision="0" />
+  <Message key="Firewall rule description" value="HHD Software Virtual Serial Port 在 TCP {address}:{port} 上监听" revision="0" />
+  <Message key="Firewall group" value="HHD Software Virtual Serial Port Tools" revision="0" />
+  <Message key="Create Local Bridge" value="创建本地桥" revision="0" />
+  <Message key="First port name" value="第一个端口名称" revision="0" />
+  <Message key="Second port name" value="第二个端口名称" revision="0" />
+  <Message key="Create Remote Bridge" value="创建远程桥" revision="0" />
+  <Message key="Local port name" value="本地端口名称" revision="0" />
+  <Message key="Remote computer" value="远程计算机" revision="0" />
+  <Message key="Remote port name" value="远程端口名称" revision="0" />
+  <Message key="Permanent" value="永久" revision="0" />
+  <Message key="Login" value="登录名" revision="0" />
+  <Message key="Password" value="密码" revision="0" />
+  <Message key="Domain" value="域" revision="0" />
+  <Message key="Create TCP/IP Serial Port" value="创建 TCP/IP 串口" revision="0" />
+  <Message key="Connect to remote endpoint" value="连接到远程端点" revision="0" />
+  <Message key="Listen for incoming connections" value="监听传入连接" revision="0" />
+  <Message key="Add Firewall exception" value="添加防火墙例外" revision="0" />
+  <Message key="TCP Server link" value="下载并安装远程计算机上的 &lt;a&gt;HHD Software TCP/IP Serial Ports Server&lt;/a&gt;。\n此外，还支持任何符合 RFC2217 的 TCP/IP 服务器。您也可以连接到处于 TCP/IP 监听模式的虚拟串口。" revision="0" />
+  <Message key="Create local virtual port" value="创建本地虚拟端口" revision="0" />
+  <Message key="Listen on local address" value="在本地地址上监听" revision="0" />
+  <Message key="Local TCP port" value="本地 TCP 端口" revision="0" />
+  <Message key="Protocol" value="协议" revision="0" />
+  <Message key="Remote host IP address or name" value="远程主机 IP 地址或名称" revision="0" />
+  <Message key="Remote TCP port" value="远程 TCP 端口" revision="0" />
+  <Message key="Reconnection timeout, seconds" value="重新连接超时，秒" revision="0" />
+  <Message key="Connect Remote Port" value="连接远程端口" revision="0" />
+  <Message key="Discover" value="发现" revision="0" />
+  <Message key="Add Server" value="添加服务器…" revision="0" />
+  <Message key="Remove Server" value="移除服务器" revision="0" />
+  <Message key="Connect" value="连接" revision="0" />
+  <Message key="Remote Server link" value="要共享串口，请在远程计算机上安装 [[[h#[获取更多信息]#HHD Software Remote Serial Ports Server]]]。" revision="0" />
+  <Message key="Select remote port to connect to" value="选择要连接的远程端口" revision="0" />
+  <Message key="Domain or server" value="域或服务器" revision="0" />
+  <Message key="Remote cred info" value="在下方输入您的用户凭据。每次打开本地串口时都会使用这些凭据。" revision="0" />
+  <Message key="Split Port" value="拆分端口" revision="0" />
+  <Message key="Select existing device" value="选择现有设备" revision="0" />
+  <Message key="Split to (add at least 2 entries)" value="拆分至（至少添加 2 个条目）" revision="0" />
+  <Message key="Split to" value="拆分至" revision="0" />
+  <Message key="Add new port" value="添加新端口" revision="0" />
+  <Message key="Share Local Port" value="创建共享端口" revision="0" />
+  <Message key="Existing device" value="现有设备" revision="0" />
+  <Message key="Virtual port" value="虚拟端口" revision="0" />
+  <Message key="Create Script Port" value="创建脚本端口" revision="0" />
+  <Message key="Modify Script Port" value="修改脚本端口" revision="0" />
+  <Message key="Script file" value="脚本文件路径" revision="0" />
+  <Message key="Initialization value (optional)" value="初始值（可选）" revision="0" />
+  <Message key="Create Listening Port" value="创建监听端口" revision="0" />
+  <Message key="Permissions" value="权限…" revision="0" />
+  <Message key="Port name" value="端口名称" revision="0" />
+  <Message key="Listening note" value="监听端口允许创建远程桥。监听端口将充当桥的服务器端。从另一台计算机创建远程桥以连接到监听端口。" revision="0" />
+  <Message key="Create Pipe Port" value="创建管道端口" revision="0" />
+  <Message key="Create pipe" value="创建管道" revision="0" />
+  <Message key="Pipe name" value="管道名称" revision="0" />
+  <Message key="Number of instances" value="实例数" revision="0" />
+  <Message key="Output buffer size in bytes" value="输出缓冲区大小（字节）" revision="0" />
+  <Message key="Input buffer size in bytes" value="输入缓冲区大小（字节）" revision="0" />
+  <Message key="Timeout, ms" value="超时，毫秒" revision="0" />
+  <Message key="Bridge Options" value="桥选项" revision="0" />
+  <Message key="Emulate TX Queue overflow" value="模拟 TX 队列溢出" revision="0" />
+  <Message key="Emulate line noise" value="模拟线路噪声" revision="0" />
+  <Message key="Save as" value="另存为" revision="0" />
+  <Message key="Single bit crossover probability (BSCp):" value="单比特交叉概率（BSCp）：" revision="0" />
+  <Message key="Pinout scheme" value="引脚方案" revision="0" />
+  <Message key="Emulation Options" value="仿真选项" revision="0" />
+  <Message key="Pinout" value="引脚定义" revision="0" />
+  <Message key="Emulate baud rate" value="模拟波特率" revision="0" />
+  <Message key="Save Scheme" value="保存方案" revision="0" />
+  <Message key="Name" value="名称" revision="0" />
+  <Message key="Shared Port Options" value="共享端口选项" revision="0" />
+  <Message key="Override baud rate" value="覆盖波特率" revision="0" />
+  <Message key="Override line parameters" value="覆盖线路参数" revision="0" />
+  <Message key="Override flow control" value="覆盖流控制" revision="0" />
+  <Message key="Override port timeouts" value="覆盖端口超时" revision="0" />
+  <Message key="Override port parameters" value="覆盖端口参数" revision="0" />
+  <Message key="Read interval timeout" value="读取间隔超时" revision="0" />
+  <Message key="Read total multiplier" value="读取总乘数" revision="0" />
+  <Message key="Read total constant" value="读取总常数" revision="0" />
+  <Message key="Write total multiplier" value="写入总乘数" revision="0" />
+  <Message key="Write total constant" value="写入总常数" revision="0" />
+  <Message key="Invalid argument" value="数值无效或缺失。" revision="0" />
+  <Message key="Please Wait" value="请稍候" revision="0" />
+  <Message key="Please wait while the background operation is being processed" value="正在处理后台操作，请稍候…" revision="0" />
+  <Message key="Device Creation Warning" value="设备创建警告" revision="0" />
+  <Message key="Create non-permanent device" value="创建非永久设备" revision="0" />
+  <Message key="Free version does not support creation of permanent devices. Virtual serial device you create will become unusable after system restart." value="免费版不支持创建永久设备。您创建的虚拟串口设备在系统重启后将变得不可用。" revision="0" />
+  <Message key="Export Configuration" value="导出配置" revision="0" />
+  <Message key="Command Line" value="命令行" revision="0" />
+  <Message key="Export all devices of the same type" value="导出所有同类型设备" revision="0" />
+  <Message key="This window allows you to export the selected configuration. Select the type of configuration you want to get" value="此窗口允许您导出所选配置。请选择要获取的配置类型" revision="0" />
+  <Message key="License Management" value="许可证管理" revision="0" />
+  <Message key="Install License..." value="安装许可证…" revision="0" />
+  <Message key="Download License..." value="下载许可证…" revision="0" />
+  <Message key="Remove License" value="移除许可证" revision="0" />
+  <Message key="Start Trial now!" value="立即开始试用！" revision="0" />
+  <Message key="Installed license" value="已安装的许可证" revision="0" />
+  <Message key="If you need to renew a license, click the &quot;Download License...&quot; button. (Requires login and password)." value="如果需要续订许可证，请点击&quot;下载许可证…&quot;按钮。（需要登录名和密码）。" revision="0" />
+  <Message key="If you have already received a license file, click the &quot;Install License...&quot; button." value="如果您已收到许可证文件，请点击&quot;安装许可证…&quot;按钮。" revision="0" />
+  <Message key="Delete selected configuration" value="删除所选配置" revision="0" />
+  <Message key="Modify device settings" value="修改设备设置" revision="0" />
+  <Message key="days-left" value="您还有 &lt;span id=&quot;trialdays&quot;&gt;7&lt;/span&gt; 天时间来试用产品的扩展功能。" revision="0" />
+  <Message key="14days" value="您可以继续使用受限版本，也可以先试用扩展功能 &lt;span style=&quot;white-space:nowrap&quot;&gt;14 天&lt;/span&gt;，然后再切换回免费版。" revision="0" />
+  <Message key="Evaluation mode timer" value="评估模式计时器" revision="0" />
+  <Message key="Virtual Serial Port Tools is currently in evaluation mode." value="Virtual Serial Port Tools 当前处于评估模式。" revision="0" />
+  <Message key="Continue evaluation" value="继续评估" revision="0" />
+  <Message key="Get extended functionality" value="获取扩展功能" revision="0" />
+  <Message key="You are currently using feature-limited FREE VERSION of the product. Full version additionally supports:" value="您当前使用的是功能受限的产品免费版。完整版还支持：" revision="0" />
+  <Message key="Permanent devices." value="永久设备。" revision="0" />
+  <Message key="Remote bridges." value="远程桥。" revision="0" />
+  <Message key="Custom device names." value="自定义设备名称。" revision="0" />
+  <Message key="Multiple devices of the same type." value="同类型的多个设备。" revision="0" />
+  <Message key="Advanced device configuration." value="高级设备配置。" revision="0" />
+  <Message key="Use for commercial, government or military purposes." value="用于商业、政府或军事目的。" revision="0" />
+  <Message key="And much more" value="以及更多" revision="0" />
+  <Message key="Continue with limited features" value="使用受限功能继续" revision="0" />
+  <Message key="Get extended version" value="获取扩展版" revision="0" />
+  <Message key="Your upgrade plan expired!" value="您的升级计划已过期！" revision="0" />
+  <Message key="Your upgrade plan has expired. Your license does not support the product version you currently have installed. You can either revert to the previous build or extend your upgrade plan. Extending, you will get:" value="您的升级计划已过期。您的许可证不支持当前安装的产品版本。您可以恢复到以前的版本，也可以延长升级计划。延长后，您将获得：" revision="0" />
+  <Message key="Immediate access to the newest features." value="立即访问最新特性。" revision="0" />
+  <Message key="Priority support and bug fixes." value="优先支持和错误修复。" revision="0" />
+  <Message key="Online license and feature management." value="在线许可证和特性管理。" revision="0" />
+  <Message key="Access to discount programs." value="参与折扣计划的权限。" revision="0" />
+  <Message key="If you continue using this product version, only features of a Free Edition will be available for you." value="如果您继续使用该产品版本，将只能使用免费版的特性。" revision="0" />
+  <Message key="Extend your upgrade plan" value="延长升级计划" revision="0" />
+  <Message key="Some extended features or Virtual Serial Port Tools are trial and will expire soon." value="Virtual Serial Port Tools 的某些扩展功能处于试用状态，且即将到期。" revision="0" />
+  <Message key="You may continue with limited functionality or upgrade to the extended version. Purchasing extended functionality will remove this screen." value="您可以继续使用受限功能，也可以升级到扩展版。购买扩展功能后将移除此屏幕。" revision="0" />
+  <Message key="Device Compatibility" value="设备兼容性" revision="0" />
+  <Message key="Compatibility Options" value="兼容性选项" revision="0" />
+  <Message key="Default Compatibility Options" value="默认兼容性选项" revision="0" />
+  <Message key="Ignore invalid special characters" value="忽略无效特殊字符" revision="0" />
+  <Message key="Ignore transmit queue clear purge requests" value="忽略清除输出缓冲区请求" revision="0" />
+  <Message key="Force synchronous write requests" value="强制同步写入请求" revision="0" />
+  <Message key="ScriptValidationError" value="脚本验证失败，出现以下错误：\n\n{errors}" revision="0" />
+  <Message key="ScriptValidationSeeLog" value="脚本执行失败：有关详细信息，请查看日志" revision="0" />
+  <Message key="ScriptPortTooltip" value="COM{port}\n脚本路径：{path}" revision="0" />
+  <Message key="No script description found" value="未在脚本中找到说明。" revision="0" />
+  <Message key="Device configuration changed" value="设备配置更改成功！" revision="0" />
+  <Message key="Error editing device" value="设备修改操作失败，错误如下：\r\n\n {text} ({code})" revision="0" />
+  <Message key="New" value="新" revision="0" />
+  <Message key="Device name" value="设备名称" revision="0" />
+  <Message key="DeviceNameTemplate" value="{default name}{is legacy?} （旧版）{?is legacy}" revision="1" />
+  <Message key="DeviceNameTooLongError" value="设备名称长度不得超过 {max} 个字符。" revision="0" />
+  <Message key="DeleteRebootPending" value="设备已标记为删除，但需要重启系统才能完成该过程。如果您希望在删除虚拟串口时无需重启计算机，请确保要删除的设备未被其他应用程序或其他 [[[b已打开的]]] 虚拟串口使用。\n\n要立即重启计算机以完成设备删除吗？\n\n[[[i如果点击&quot;否&quot;，则在系统重启之前虚拟串口可能无法正常工作。]]]" revision="0" />
+  <Message key="ErrorDeletingDevice" value="删除设备时出错：{error} ({code})" revision="0" />
+  <Enumeration key="FileExit">
+    <Item value="&amp;退出" revision="0" />
+    <Item value="退出应用程序" revision="0" />
+  </Enumeration>
+  <Enumeration key="EditCopy">
+    <Item value="复制" revision="0" />
+    <Item value="将选定内容复制到剪贴板" revision="0" />
+  </Enumeration>
+  <Enumeration key="MenuFile">
+    <Item value="&amp;设备" revision="0" />
+    <Item value="文件菜单" revision="0" />
+  </Enumeration>
+  <Enumeration key="MenuCreate">
+    <Item value="&amp;创建" revision="0" />
+    <Item value="创建菜单" revision="0" />
+  </Enumeration>
+  <Enumeration key="MenuHelp">
+    <Item value="&amp;帮助" revision="0" />
+    <Item value="帮助菜单" revision="0" />
+  </Enumeration>
+  <Enumeration key="MenuView">
+    <Item value="&amp;视图" revision="0" />
+    <Item value="视图菜单" revision="0" />
+  </Enumeration>
+  <Enumeration key="ViewHideEmptyGroups">
+    <Item value="&amp;隐藏空组" revision="0" />
+    <Item value="隐藏空组" revision="0" />
+  </Enumeration>
+  <Enumeration key="ViewHideServers">
+    <Item value="&amp;隐藏服务器链接" revision="0" />
+    <Item value="隐藏服务器链接" revision="0" />
+  </Enumeration>
+  <Enumeration key="ViewCategories">
+    <Item value="&amp;类别" revision="0" />
+    <Item value="控制可见的设备类别" revision="0" />
+  </Enumeration>
+  <Enumeration key="ViewShowVsp">
+    <Item value="&amp;虚拟串口" revision="0" />
+    <Item value="启用虚拟串口类别" revision="0" />
+  </Enumeration>
+  <Enumeration key="ViewShowRsp">
+    <Item value="&amp;远程串口" revision="0" />
+    <Item value="启用远程串口类别" revision="0" />
+  </Enumeration>
+  <Enumeration key="ViewShowSsp">
+    <Item value="&amp;共享串口" revision="0" />
+    <Item value="启用共享串口类别" revision="0" />
+  </Enumeration>
+  <Enumeration key="ViewShowNsp">
+    <Item value="&amp;网络串口" revision="0" />
+    <Item value="启用网络串口类别" revision="0" />
+  </Enumeration>
+  <Enumeration key="ViewShowCsp">
+    <Item value="&amp;自定义串口" revision="0" />
+    <Item value="启用自定义串口类别" revision="0" />
+  </Enumeration>
+  <Enumeration key="ViewShowAds">
+    <Item value="&amp;相关产品" revision="0" />
+    <Item value="相关产品区块" revision="0" />
+  </Enumeration>
+  <Enumeration key="ViewRefresh">
+    <Item value="&amp;刷新" revision="0" />
+    <Item value="刷新设备列表" revision="0" />
+  </Enumeration>
+  <Enumeration key="ViewOptions" revision="1">
+    <Item value="&amp;默认兼容性选项…" revision="1" />
+    <Item value="配置 VSPT 默认兼容性选项" revision="1" />
+  </Enumeration>
+  <Enumeration key="HelpView">
+    <Item value="&amp;查看帮助…" revision="0" />
+    <Item value="显示文档" revision="0" />
+  </Enumeration>
+  <Enumeration key="HelpAbout">
+    <Item value="&amp;关于…" revision="0" />
+    <Item value="显示关于对话框" revision="0" />
+  </Enumeration>
+  <Enumeration key="HelpLicenseManagement">
+    <Item value="&amp;许可证管理…" revision="0" />
+    <Item value="管理已安装的许可证" revision="0" />
+  </Enumeration>
+  <Enumeration key="HelpMonitorThesePorts">
+    <Item value="监控这些端口…" revision="0" />
+    <Item value="下载端口监控解决方案" revision="0" />
+  </Enumeration>
+  <Enumeration key="FileCreateListeningPort">
+    <Item value="创建监听端口…" revision="0" />
+    <Item value="创建监听端口" revision="0" />
+  </Enumeration>
+  <Enumeration key="FileCreateLocalBridge">
+    <Item value="创建本地桥…" revision="0" />
+    <Item value="创建本地桥" revision="0" />
+  </Enumeration>
+  <Enumeration key="FileCreatePipePort">
+    <Item value="创建管道端口…" revision="0" />
+    <Item value="创建管道端口" revision="0" />
+  </Enumeration>
+  <Enumeration key="FileCreateRemoteBridge">
+    <Item value="创建远程桥…" revision="0" />
+    <Item value="创建远程桥" revision="0" />
+  </Enumeration>
+  <Enumeration key="FileCreateRemotePort">
+    <Item value="连接远程端口…" revision="0" />
+    <Item value="连接远程端口" revision="0" />
+  </Enumeration>
+  <Enumeration key="FileCreateSharedPort">
+    <Item value="创建共享端口…" revision="0" />
+    <Item value="创建共享端口" revision="0" />
+  </Enumeration>
+  <Enumeration key="FileCreateSplittedPort">
+    <Item value="拆分端口…" revision="0" />
+    <Item value="拆分端口" revision="0" />
+  </Enumeration>
+  <Enumeration key="FileCreateAliasPort">
+    <Item value="创建端口别名…" revision="0" />
+    <Item value="创建端口别名" revision="0" />
+  </Enumeration>
+  <Enumeration key="FileCreateOpenVUSB">
+    <Item value="共享或连接 USB 设备…" revision="0" />
+    <Item value="启动 Virtual USB Tools 以通过网络共享或连接 USB 设备。" revision="0" />
+  </Enumeration>
+  <Enumeration key="FileCreateTcpPort">
+    <Item value="创建 TCP/IP 串口…" revision="0" />
+    <Item value="创建 TCP/IP 串口" revision="0" />
+  </Enumeration>
+  <Enumeration key="FileCreateScriptPort">
+    <Item value="创建脚本串口…" revision="0" />
+    <Item value="创建脚本串口" revision="0" />
+  </Enumeration>
+  <Enumeration key="FileTcpServer">
+    <Item value="通过 TCP/IP 共享本地串口…" revision="0" />
+    <Item value="启动 TCP/IP Serial Ports Server 配置实用程序" revision="0" />
+  </Enumeration>
+  <Enumeration key="FileRspServer">
+    <Item value="共享本地串口…" revision="0" />
+    <Item value="启动 Remote Serial Ports Server 配置实用程序" revision="0" />
+  </Enumeration>
+  <Enumeration key="RemotePortModule">
+    <Item value="远程端口" revision="0" />
+    <Item value="连接远程端口" revision="0" />
+  <Item value=""/>
+    <Item value="创建新的虚拟串口，其作用类似于物理连接到另一台计算机的另一个串口。" revision="0" />
+  </Enumeration>
+  <Enumeration key="RemotePortServerModule">
+    <Item value="远程COM端口服务器" revision="0" />
+    <Item value="共享本地 COM 端口" revision="0" />
+  <Item value=""/>
+    <Item value="配置 HHD Software Remote Serial Ports Server，该应用程序通过网络共享本地串口。" revision="0" />
+  </Enumeration>
+  <Enumeration key="TcpPortServerModule">
+    <Item value="TCP/IP COM端口服务器" revision="0" />
+    <Item value="通过 TCP/IP 共享本地 COM 端口" revision="0" />
+  <Item value=""/>
+    <Item value="配置 HHD Software TCP/IP Serial Ports Server，该应用程序将本地串口公开为 TCP/IP 端点，以便通过网络使用。" revision="0" />
+  </Enumeration>
+  <Enumeration key="SharedPortModule">
+    <Item value="共享端口" revision="0" />
+    <Item value="创建共享端口" revision="0" />
+  <Item value=""/>
+    <Item value="创建新的虚拟串口，提供对本地串口的共享访问。" revision="0" />
+  </Enumeration>
+  <Enumeration key="SplittedPortModule">
+    <Item value="拆分的端口" revision="0" />
+    <Item value="拆分端口" revision="0" />
+  <Item value=""/>
+    <Item value="将现有串口拆分为多个虚拟串口；所有这些端口都将提供对原始端口的共享访问。" revision="0" />
+  </Enumeration>
+  <Enumeration key="AliasPortModule">
+    <Item value="别名端口" revision="0" />
+    <Item value="创建端口别名" revision="0" />
+  <Item value=""/>
+    <Item value="创建新的虚拟串口，作为现有串口的别名。" revision="0" />
+  </Enumeration>
+  <Enumeration key="VUSBAdModule">
+    <Item value="远程 USB 设备" revision="0" />
+    <Item value="通过网络传输 USB 设备" revision="0" />
+  <Item value=""/>
+    <Item value="共享本地 USB 设备供远程计算机使用，或将远程 USB 设备连接到此计算机。" revision="0" />
+  </Enumeration>
+  <Enumeration key="TcpPortModule">
+    <Item value="TCP/IP 端口 (RFC2217, Raw)" revision="0" />
+    <Item value="创建 TCP/IP 串口" revision="0" />
+  <Item value=""/>
+    <Item value="创建新的虚拟串口，通过 RFC2217 或 Raw 协议连接到远程 TCP/IP 服务器。" revision="0" />
+  </Enumeration>
+  <Enumeration key="ScriptPortModule">
+    <Item value="脚本端口" revision="0" />
+    <Item value="创建脚本串口" revision="0" />
+  <Item value=""/>
+    <Item value="创建新的虚拟串口，由用户脚本文件（用 TypeScript 或 JavaScript 编写）提供支持。" revision="0" />
+  </Enumeration>
+  <Enumeration key="LocalBridgeModule">
+    <Item value="本地桥" revision="0" />
+    <Item value="创建本地桥" revision="0" />
+  <Item value=""/>
+    <Item value="创建一对通过虚拟零调制解调器电缆相互连接的虚拟串口。" revision="0" />
+  </Enumeration>
+  <Enumeration key="RemoteBridgeModule">
+    <Item value="远程桥" revision="0" />
+    <Item value="创建远程桥" revision="0" />
+  <Item value=""/>
+    <Item value="创建新的虚拟串口并将其连接到远程监听端口，形成远程桥：一对通过虚拟零调制解调器电缆相互连接的虚拟端口。" revision="0" />
+  </Enumeration>
+  <Enumeration key="ListeningPortModule">
+    <Item value="监听端口" revision="0" />
+    <Item value="创建监听端口" revision="0" />
+  <Item value=""/>
+    <Item value="创建处于监听模式的新虚拟串口。它将接受传入连接以形成远程桥。" revision="0" />
+  </Enumeration>
+  <Enumeration key="PipePortModule">
+    <Item value="连接到管道的端口" revision="0" />
+    <Item value="创建管道端口" revision="0" />
+  <Item value=""/>
+    <Item value="创建连接到命名管道的新虚拟串口。" revision="0" />
+  </Enumeration>
+  <Enumeration key="FilesPortModule">
+    <Item value="连接到文件的端口" revision="0" />
+    <Item value="创建文件端口" revision="0" />
+  <Item value=""/>
+    <Item value="创建由两个文件支持的新虚拟串口。" revision="0" />
+  </Enumeration>
+  <Enumeration key="PinoutsHelp">
+    <Item value="点击引脚以自定义引脚设置。" revision="0" />
+    <Item value="点击棕色引脚并拖动到绿色引脚以创建链接。" revision="0" />
+  </Enumeration>
+  <Enumeration key="PinsHelpTooltips">
+    <Item value="数据终端就绪" revision="0" />
+    <Item value="数据设备就绪" revision="0" />
+    <Item value="数据载波检测" revision="0" />
+    <Item value="请求发送" revision="0" />
+    <Item value="清除发送" revision="0" />
+    <Item value="振铃指示" revision="0" />
+    <Item value="发送数据" revision="0" />
+    <Item value="接收数据" revision="0" />
+  </Enumeration>
+  <Enumeration key="Parity">
+    <Item value="无" revision="0" />
+    <Item value="奇" revision="0" />
+    <Item value="偶" revision="0" />
+    <Item value="标记" revision="0" />
+    <Item value="空格" revision="0" />
+  </Enumeration>
+  <Enumeration key="StopBits">
+    <Item value="1" revision="0" />
+    <Item value="1.5" revision="0" />
+    <Item value="2" revision="0" />
+  </Enumeration>
+  <Enumeration key="FlowControl">
+    <Item value="无" revision="0" />
+    <Item value="软件 (XON/XOFF)" revision="0" />
+    <Item value="硬件" revision="0" />
+  </Enumeration>
+  <Enumeration key="LicenseState" revision="1">
+    <Item value="免费版，试用期尚未开始。" revision="1" />
+    <Item value="免费版，试用期将在 {days} 天后结束。" revision="1" />
+    <Item value="免费版，试用期已结束。" revision="1" />
+    <Item value="{edition}\r\n已注册至 {user}。{non-lu?}\r\n升级计划{future?}将于 {up expiration} 到期{|future}已于 {up expiration} 过期{?future}。{?non-lu}" revision="1" />
+    <Item value="升级计划已过期" revision="1" />
+  </Enumeration>
+  <Enumeration key="ComNonCom">
+    <Item value="仅限非商业使用" revision="0" />
+    <Item value="允许商业使用" revision="0" />
+  </Enumeration>
+  <Enumeration key="TcpProtocols">
+    <Item value="RFC2217" revision="0" />
+    <Item value="Raw" revision="0" />
+  </Enumeration>
+  <Enumeration key="Timeout values">
+    <Item value="1 秒" revision="0" />
+    <Item value="5 秒" revision="0" />
+    <Item value="15 秒" revision="0" />
+    <Item value="30 秒" revision="0" />
+  </Enumeration>
+</Language>

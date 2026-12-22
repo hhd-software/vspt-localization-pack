@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Language xmlns="http://www.hhdsoftware.com/schemas/langset/1.0.xsd">
+  <Message key="Invalid TCP port specified." value="無効なTCPポートが指定されています。" revision="0" />
+  <Message key="UpgradeNotification" value="TCP/IP Serial Ports Serverのバージョン{major}.{minor}.{revision}.{build}が利用可能です。今すぐアップグレードしますか?" revision="0" />
+  <Message key="License installation was successful." value="ライセンスのインストールが正常に完了しました。" revision="0" />
+  <Message key="License Installation" value="ライセンスのインストール" revision="0" />
+  <Message key="License files|*.vsptlic|" value="ライセンスファイル|*.vsptlic|" revision="0" />
+  <Message key="AlreadyListening" value="サーバーはすでにTCPポート{port}でリッスンするように設定されています。" revision="0" />
+  <Message key="No serial ports detected" value="シリアルポートが検出されませんでした" revision="0" />
+  <Message key="Raw" value="Raw" revision="0" />
+  <Message key="PortFormat" value="COM{port}を*:{tcp port}として ({is rfc?}RFC2217{|is rfc}RAW{?is rfc}{has overrides?} [{has baud?}{baud}{?has baud},{has size?}{size}{?has size},{has stop?}{stop}{?has stop},{has parity?}{parity}{?has parity},{has flow?}{flow}{?has flow}]{?has overrides})" revision="0" />
+  <Message key="Share New Port" value="新しいポートを共有" revision="0" />
+  <Message key="Confirm creation of time-limited shared ports." value="時間制限付き共有ポートの作成を確認する。" revision="0" />
+  <Message key="FreeNotice" value="無料版で共有されたポートは、接続から30分間しか動作しません。それ以降は再接続が必要です。" revision="0" />
+  <Message key="Try extended functionality" value="拡張機能を試す" revision="0" />
+  <Message key="Share Port" value="ポートを共有" revision="0" />
+  <Message key="Local serial port" value="ローカルシリアルポート" revision="0" />
+  <Message key="TCP Port" value="TCPポート" revision="0" />
+  <Message key="Protocol" value="プロトコル" revision="0" />
+  <Message key="Share New Port..." value="新しいポートの共有…" revision="0" />
+  <Message key="Stop Sharing" value="共有の停止" revision="0" />
+  <Message key="Remove All" value="すべて削除" revision="0" />
+  <Message key="About" value="バージョン情報" revision="0" />
+  <Message key="Shared serial ports" value="共有シリアルポート" revision="0" />
+  <Message key="Install License..." value="ライセンスのインストール…" revision="0" />
+  <Message key="Specify default port parameters" value="デフォルトのポートパラメータを指定する" revision="0" />
+  <Message key="About TCP/IP Serial Ports Server" value="TCP/IP Serial Ports Serverについて" revision="0" />
+  <Enumeration key="FlowControl">
+    <Item value="なし" revision="0" />
+    <Item value="ソフトウェア" revision="0" />
+    <Item value="ハードウェア" revision="0" />
+  </Enumeration>
+  <Enumeration key="Parity">
+    <Item value="なし" revision="0" />
+    <Item value="奇数" revision="0" />
+    <Item value="偶数" revision="0" />
+    <Item value="マーク" revision="0" />
+    <Item value="スペース" revision="0" />
+  </Enumeration>
+</Language>

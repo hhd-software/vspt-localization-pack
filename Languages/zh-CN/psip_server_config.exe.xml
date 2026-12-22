@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Language xmlns="http://www.hhdsoftware.com/schemas/langset/1.0.xsd">
+  <Message key="Invalid TCP port specified." value="指定的 TCP 端口无效。" revision="0" />
+  <Message key="UpgradeNotification" value="已有 TCP/IP Serial Ports Server {major}.{minor}.{revision}.{build} 版本可用。要立即升级吗？" revision="0" />
+  <Message key="License installation was successful." value="许可证安装成功。" revision="0" />
+  <Message key="License Installation" value="许可证安装" revision="0" />
+  <Message key="License files|*.vsptlic|" value="许可证文件|*.vsptlic|" revision="0" />
+  <Message key="AlreadyListening" value="服务器已配置为监听 TCP 端口 {port}。" revision="0" />
+  <Message key="No serial ports detected" value="未检测到串口" revision="0" />
+  <Message key="Raw" value="Raw" revision="0" />
+  <Message key="PortFormat" value="COM{port} 作为 *:{tcp port} ({is rfc?}RFC2217{|is rfc}RAW{?is rfc}{has overrides?} [{has baud?}{baud}{?has baud},{has size?}{size}{?has size},{has stop?}{stop}{?has stop},{has parity?}{parity}{?has parity},{has flow?}{flow}{?has flow}]{?has overrides})" revision="0" />
+  <Message key="Share New Port" value="共享新端口" revision="0" />
+  <Message key="Confirm creation of time-limited shared ports." value="确认创建限时共享端口。" revision="0" />
+  <Message key="FreeNotice" value="免费版共享的端口在连接后仅能工作 30 分钟。之后必须重新建立连接。" revision="0" />
+  <Message key="Try extended functionality" value="试用扩展功能" revision="0" />
+  <Message key="Share Port" value="共享端口" revision="0" />
+  <Message key="Local serial port" value="本地串口" revision="0" />
+  <Message key="TCP Port" value="TCP 端口" revision="0" />
+  <Message key="Protocol" value="协议" revision="0" />
+  <Message key="Share New Port..." value="&amp;共享新端口…" revision="0" />
+  <Message key="Stop Sharing" value="&amp;停止共享" revision="0" />
+  <Message key="Remove All" value="&amp;全部移除" revision="0" />
+  <Message key="About" value="&amp;关于" revision="0" />
+  <Message key="Shared serial ports" value="共享串口" revision="0" />
+  <Message key="Install License..." value="安装许可证…" revision="0" />
+  <Message key="Specify default port parameters" value="指定默认端口参数" revision="0" />
+  <Message key="About TCP/IP Serial Ports Server" value="关于 TCP/IP Serial Ports Server" revision="0" />
+  <Enumeration key="FlowControl">
+    <Item value="无" revision="0" />
+    <Item value="软件" revision="0" />
+    <Item value="硬件" revision="0" />
+  </Enumeration>
+  <Enumeration key="Parity">
+    <Item value="无" revision="0" />
+    <Item value="奇" revision="0" />
+    <Item value="偶" revision="0" />
+    <Item value="标记" revision="0" />
+    <Item value="空格" revision="0" />
+  </Enumeration>
+</Language>
